@@ -169,9 +169,9 @@ class TypingApp {
         try {
             let loadedData = [];
 if (category.file === "all") {
-                // 総合判定から、特殊構造や未実装のチャレンジ枠を除外
+                // 総合力から、特殊構造や未実装のチャレンジ枠を除外
                 const fetchTasks = this.manifest.categories
-                    .filter(c => c.file !== "all" && c.id !== "roman_pure" && c.id !== "roman_complex" && c.id !== "test_5min" && c.id !== "tenkey" && c.id !== "quest" && c.id !== "zero" && c.id !== "memory")
+                    .filter(c => c.file !== "all" && c.id !== "roman_pure" && c.id !== "roman_complex" && c.id !== "test_5min" && c.id !== "tenkey" && c.id !== "zero" && c.id !== "memory")
                     .map(c => fetch(`./data/typing/${c.file}`).then(r => r.json()));
                 const results = await Promise.all(fetchTasks);
                 loadedData = results.flatMap(d => d.questions);
@@ -874,7 +874,7 @@ if (success) {
         const resRank = document.getElementById('result-rank');
 
         // 2行タイトルの自動セット
-        const groupMap = {'roman_pure':'基礎','roman_complex':'基礎','daily':'基礎','windows':'基礎','speed':'チャレンジ','renzoku':'チャレンジ','memory':'チャレンジ','quest':'チャレンジ','word':'実務','excel':'実務','business_ai':'実務','tenkey':'実務','test_5min':'実力判定','total_test':'実力判定'};
+        const groupMap = {'roman_pure':'基礎','roman_complex':'基礎','daily':'基礎','windows':'基礎','speed':'チャレンジ','renzoku':'チャレンジ','memory':'チャレンジ','word':'実務','excel':'実務','business_ai':'実務','tenkey':'実務','test_5min':'実力判定','total_test':'実力判定'};
         const resCatName = document.getElementById('result-cat-name');
         const resContentName = document.getElementById('result-content-name');
         if (resCatName) resCatName.innerText = groupMap[this.currentCategoryId] || 'タイピング練習';
