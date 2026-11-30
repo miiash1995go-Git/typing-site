@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>タイピング練習の記録表をExcelで作る｜AIに記録を見せて助言をもらう進め方｜ぱそトレ！</title>
+        <meta name="description" content="タイピング練習の記録は、Excelで十分です。結果画面の数字を写すだけの記録表の作り方と、たまった記録をAIに見せて助言をもらう進め方を、現役パソコン講師が画像つきで解説します。むずかしい計算式は使いません。">
+        <link rel="canonical" href="https://miitype.com/column-typing-record.html">
+        <link rel="icon" href="favicon.ico">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Roboto+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+        <!-- アドセンス -->
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6634013670088700" crossorigin="anonymous"></script>
+
+                <!-- 管理者除外スクリプト -->
+                <script>
+                if (localStorage.getItem('pasotore_admin') === 'true') {
+                    window['ga-disable-G-KWS4RPPBVV'] = true;
+                    console.log("GA4計測は現在オフになっています。");
+                }
+            </script>
+
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWS4RPPBVV"></script>
+                <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){dataLayer.push(arguments);}
+                gtag('js', new Date());
+                gtag('config', 'G-KWS4RPPBVV');
+            </script>
+
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/portal-shared.css">
+    </head>
+    <body class="portal-page">
+        <div id="app">
+            <!-- 統合ヘッダー -->
+            <header>
+                <div class="header-inner">
+                    <a href="./" class="header-logo-link">
+                        <img src="img/logo.png" alt="ぱそトレ！" class="header-logo-img">
+                    </a>
+                    <nav class="header-nav">
+                        <div class="nav-grid">
+                            <a href="./" class="nav-item"><img src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                            <a href="hub-typing.html" class="nav-item active"><img src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                            <a href="hub-pcskills.html" class="nav-item"><img src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                            <a href="hub-ai.html" class="nav-item"><img src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                            <a href="hub-career.html" class="nav-item"><img src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                            <a href="hub-column.html" class="nav-item"><img src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                        </div>
+                        <button class="mobile-menu-trigger" id="mobile-menu-btn">
+                            <span class="hamburger-bar"></span>
+                            <span class="hamburger-bar"></span>
+                            <span class="hamburger-bar"></span>
+                            <span class="menu-label">メニュー</span>
+                        </button>
+                    </nav>
+                </div>
+
+                <div class="mobile-nav-overlay" id="mobile-menu-overlay">
+                    <button class="menu-close-btn" id="menu-close-btn">×</button>
+                    <div class="mobile-nav-grid">
+                        <a href="./" class="mobile-nav-item"><img src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                        <a href="hub-typing.html" class="mobile-nav-item active"><img src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                        <a href="hub-pcskills.html" class="mobile-nav-item"><img src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                        <a href="hub-ai.html" class="mobile-nav-item"><img src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                        <a href="hub-career.html" class="mobile-nav-item"><img src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                        <a href="hub-column.html" class="mobile-nav-item"><img src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                    </div>
+                </div>
+            </header>
+
+            <main class="portal-main">
+                <article class="static-page">
+                    <nav class="breadcrumb" id="dynamic-breadcrumb"></nav>
+
+                    <h1 class="page-title">タイピング練習の記録表をExcelで作る｜AIに記録を見せて助言をもらう進め方</h1>
+                    <p class="page-subtitle">作って、つけて、見せて助言をもらう</p>
+
+                    <div class="content-body">
+                        <p>タイピング練習の結果は、画面を閉じたら消えます。</p>
+                        <p>スコアも正確率も、その場では見ていても、翌日には思い出せません。</p>
+                        <p>伸びたかどうかが分からないと、練習はただの繰り返しになってしまいます。</p>
+                        <br>
+                        <p>そこで、結果をExcelの表に残します。</p>
+                        <p>作り方は、むずかしくありません。</p>
+                        <p>結果画面の数字を写すだけです。計算式は、ほぼ使いません。</p>
+                        <p>しかも今は、たまった記録をAIに見せると、変化の流れを読んで、次の練習への助言までもらえます。</p>
+                        <p>この記事では、<a href="play.html">ぱそトレ！のタイピング練習</a>と<a href="play.html?cat=test_5min">5分間タイピングテスト</a>の結果を残す記録表の作り方から、AIへの見せ方までを、順に進めます。</p>
+
+                        <div class="info-note-box">
+                            <p><strong class="note-title">目次</strong></p>
+                            <ul>
+                                <li><a href="#record-merit">記録をつけると、何が変わるか</a></li>
+                                <li><a href="#record-overview">作るのは、2つのシートだけ</a></li>
+                                <li><a href="#record-practice">練習記録シートを作る</a><ul><li><a href="#practice-headers">見出しを入れる</a></li><li><a href="#practice-how">記録のつけ方</a></li></ul></li>
+                                <li><a href="#record-test">5分テスト記録シートを作る</a><ul><li><a href="#test-headers">見出しは、結果画面に出ているものだけ</a></li><li><a href="#test-goal">目標は、届きそうな数字から</a></li></ul></li>
+                                <li><a href="#record-ai">AIに記録を見せて、助言をもらう</a><ul><li><a href="#ai-project">プロジェクトを作る</a></li><li><a href="#ai-prompt">指示文を入れる</a></li><li><a href="#ai-show">記録を見せる</a></li></ul></li>
+                                <li><a href="#record-note">作るのが大変な方へ</a></li>
+                            </ul>
+                        </div>
+
+                        <hr class="section-divider">
+
+                        <h2 id="record-merit">記録をつけると、何が変わるか</h2>
+                        <p>数字で残ると、先週の自分と比べられます。</p>
+                        <p>「20文字増えた」「ミスが減った」が、目で見て分かります。</p>
+                        <p>伸びが止まったときも、止まったことが分かります。</p>
+                        <p>それは、コースを変えたり、苦手な文字を練習し直したりする合図になります。</p>
+                        <br>
+                        <p>私の教室では、練習の結果を記録表に入力するところまでを、練習の流れに入れています。</p>
+                        <p>理由は単純で、入力する作業そのものが、キーを打つ練習になるからです。</p>
+                        <p>日付を打ち、数字を打ち、メモを一言打つ。</p>
+                        <p>その数分も、指は動いています。</p>
+                        <br>
+                        <p>記録をつける時間は、</p>
+                        <p><strong><span class="marker-yellow">練習の時間そのもの</span></strong></p>
+                        <p>です。</p>
+                        <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-coffee.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                        <hr class="section-divider">
+
+                        <h2 id="record-overview">作るのは、2つのシートだけ</h2>
+                        <p>Excelのファイルは1つ、その中にシートを2枚作ります。</p>
+                        <p>1枚は、ふだんの練習を書く「練習記録」。</p>
+                        <p>もう1枚は、力試しの結果を書く「5分テスト記録」です。</p>
+                        <br>
+                        <p>分ける理由は、書く項目が違うからです。</p>
+                        <p>ふだんの練習には、コースの名前やタイムがあります。</p>
+                        <p>5分テストには、それがありません。</p>
+                        <p>1枚に混ぜると、空欄だらけの表になってしまいます。</p>
+                        <p>集計のシートや、グラフは作りません。</p>
+                        <p>記録が縦に並んでいれば、変化は目で追えます。</p>
+                        <p>細かい分析は、たまったところでAIに頼みます。</p>
+                        <p>計算式も使いません。足し算も割り算も、結果画面のほうで済んでいます。</p>
+
+                        <div class="instructor-advice">
+                            <b>💡 講師のアドバイス：最初から立派な表を作ろうとしない</b><br>
+                            <p style="margin-top: 10px;">項目は、後から足せます。</p>
+                            <p>まず見出しと、3回分の記録で十分です。</p>
+                            <p>続けることが先で、表の完成度は後からついてきます。</p>
+                        </div>
+
+                        <hr class="section-divider">
+
+                        <h2 id="record-practice">練習記録シートを作る</h2>
+                        <p>まず、ふだんの練習を書くシートから作ります。</p>
+                        <p>Excelを開いたときに最初からあるシートを、そのまま使います。</p>
+
+                        <h3 id="practice-headers">見出しを入れる</h3>
+                        <p style="margin-left: 1.5em; margin-bottom: 2em;">1. Excelで新しいブックを開きます。</p>
+                        <p style="margin-left: 1.5em; margin-bottom: 2em;">2. 1行目に、次の見出しを左から順に入れます。</p>
+                        <p style="margin-left: 1.5em; margin-bottom: 2em;">日付／コース／判定ランク／スコア／タイム／入力速度（CPM）／正確率（%）／ミス数／総タイプ数／メモ</p>
+                        <p style="margin-left: 1.5em; margin-bottom: 2em;">3. シートの名前を「練習記録」に変えます（画面の下にあるシート名をダブルクリックすると、書き換えられます）。</p>
+                        <br>
+                        <p>列の幅は、入れた文字が切れたら、その都度広げる程度で大丈夫です。</p>
+                        <p>最初からきれいに整えなくても、記録には困りません。</p>
+                        <p>見出しの行が見分けにくいと感じたら、セルに色を付けておくと分かりやすくなります。</p>
+
+                        <div class="article-image article-image--full">
+                            <img src="img/Typing/column-typing-record-practice.jpg" alt="練習記録シートの記入例。日付、コース、判定ランク、スコア、タイム、入力速度、正確率、ミス数、総タイプ数、メモの並びで、3回分の記録が入っている" width="1182" height="184" loading="lazy">
+                            <p class="small-text">▲ 練習記録シートの記入例</p>
+                        </div>
+
+                        <h3 id="practice-how">記録のつけ方</h3>
+                        <p>練習が終わったら、結果画面の数字を、そのままの並びで写します。</p>
+                        <p>日付は「2026/11/29」の形で入れると、日付として扱われます。</p>
+                        <p>数字は半角で入れます。全角の数字は、後で並べ替えや計算をするときに扱いにくくなります。</p>
+                        <p>タイムは、画面の表示どおりに書きます（例：2分55秒3）。</p>
+                        <p>最後の数字は、10ミリ秒の単位です。</p>
+                        <p>ミリ秒まで測っているので、同じくらいのタイムでも、伸びたかどうかが見えます。</p>
+                        <br>
+                        <p>メモは、一言で十分です。</p>
+                        <p>「変換ミスが多かった」「0が押しにくい」。</p>
+                        <p>その日の気づきが残ると、後で見返したときに、数字だけでは分からないことが思い出せます。</p>
+                        <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-memo.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                        <hr class="section-divider">
+
+                        <h2 id="record-test">5分テスト記録シートを作る</h2>
+                        <p>次に、力試しの結果を書くシートを作ります。</p>
+                        <p style="margin-left: 1.5em; margin-bottom: 2em;">1. 画面の下の、シート名の横にある「＋」を押して、シートを増やします。</p>
+                        <p style="margin-left: 1.5em; margin-bottom: 2em;">2. 増えたシートの名前を「5分テスト記録」に変えます。</p>
+
+                        <h3 id="test-headers">見出しは、結果画面に出ているものだけ</h3>
+                        <p>1行目の見出しは、この6つです。</p>
+                        <p style="margin-left: 1.5em; margin-bottom: 2em;">日付／入力文字数／正確率（%）／1分あたりの入力／判定ランク／メモ</p>
+                        <p>5分間タイピングテストの結果画面に出る数字は、このとおりです。</p>
+                        <br>
+                        <p>練習記録にあった「ミス数」は、ここには入れません。</p>
+                        <p>5分テストの結果画面には、ミス数が出ていないからです。</p>
+                        <p>正確率から逆算する方法もありますが、画面の正確率は小数1位までなので、計算したミス数は1つ前後ずれます。</p>
+                        <p>出ていない数字は、作らない。</p>
+                        <br>
+                        <p><strong><span class="marker-yellow">結果画面に出ているものだけを写す</span></strong></p>
+                        <p>これが、この記録表の決め事です。</p>
+
+                        <div class="article-image article-image--full">
+                            <img src="img/Typing/column-typing-record-test.jpg" alt="5分テスト記録シートの記入例。日付、入力文字数、正確率、1分あたりの入力、判定ランク、メモの並びで、3回分の記録が入っている" width="822" height="184" loading="lazy">
+                            <p class="small-text">▲ 5分テスト記録シートの記入例</p>
+                        </div>
+
+                        <h3 id="test-goal">目標は、届きそうな数字から</h3>
+                        <p>目標がないと、記録はただの数字の並びになります。</p>
+                        <p>ただ、最初から高い目標は要りません。</p>
+                        <br>
+                        <p>ぱそトレ！の5分間タイピングテストは、漢字への変換を含む形式です。</p>
+                        <p>ローマ字だけを打つ形式と比べて、数字はかなり出にくくなります。</p>
+                        <p>よくあるタイピングゲームの数字とは、直接比べないでください。</p>
+                        <p>5分で300文字（判定ランクでC-）というのは、文字入力を含む仕事や業務を目指す方の指標です。</p>
+                        <p>最初の記録が100文字に届かなくても、珍しくありません。</p>
+                        <p>それが、多くの方の出発点です。</p>
+                        <br>
+                        <p>大事なのは、届きそうな数字を目標にして、練習を続けることです。</p>
+                        <p>変換のしかたひとつで、数字は大きく変わります。</p>
+                        <p>変換のコツは、<a href="guide-typing-conversion.html">文字変換の方法の記事</a>にまとめています。</p>
+                        <div class="info-note-box">
+                            <p><strong class="note-title">文字数とランクの目安</strong></p>
+                            <p>300文字：C-／400文字：B-／500文字：A-／600文字：S</p>
+                            <p>目標に届いたら、次は50文字だけ足します。少しずつ上げるのが、続けるコツです。</p>
+                        </div>
+                        <p>まだ今の数字を測ったことがない方は、先に<a href="play.html?cat=test_5min">5分間タイピングテスト</a>で、今日の記録を1行目にしてください。</p>
+                        <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-checklist.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                        <hr class="section-divider">
+
+                        <h2 id="record-ai">AIに記録を見せて、助言をもらう</h2>
+                        <p>記録は、ためるだけでは半分です。</p>
+                        <p>AIに見せると、数字の流れを読んで、どこが伸びて、どこで止まっているかを言葉にしてくれます。</p>
+                        <p>そのための置き場を、AIの中に作ります。</p>
+
+                        <h3 id="ai-project">プロジェクトを作る</h3>
+                        <p>ChatGPTには「プロジェクト」という、話題ごとの置き場があります。</p>
+                        <p>無料のプランでも作れます。</p>
+                        <p>「タイピング練習の記録」という名前で、1つ作ってください。</p>
+                        <p>記録専用の場所にすると、ほかの相談と混ざりません。</p>
+                        <p>Claudeにも、同じようなプロジェクトの仕組みがあります。</p>
+                        <p>プロジェクトの作り方は、公式の案内にも出ています（<a href="https://help.openai.com/ja-jp/articles/10169521" target="_blank" rel="noopener">ChatGPTのヘルプ</a>／<a href="https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects" target="_blank" rel="noopener">Claudeのヘルプ（英語）</a>）。</p>
+                        <p>ChatGPTの画面の基本は、<a href="column-chatgpt-basics.html">ChatGPTの基本の記事</a>にまとめています。</p>
+
+                        <h3 id="ai-prompt">指示文を入れる</h3>
+                        <p>プロジェクトの指示の欄に、次の文をそのまま貼ります。</p>
+                        <p>これが、AIへの「記録を見て助言する係」の任命書になります。</p>
+                        <br>
+                        <div class="info-note-box">
+                            <p><strong class="note-title">AIへの指示文（そのままコピーできます）</strong></p>
+                            <p>あなたは、私のタイピング練習の記録を見て助言する係です。</p>
+                            <p>私は、ぱそトレ！（https://miitype.com/）のタイピング練習と、5分間タイピングテストで練習しています。</p>
+                            <p>私がExcelの練習記録表を貼り付けたり、スクリーンショットを送ったりしたら、次のことをしてください。</p>
+                            <p>1. 表から、直近の記録と全体の流れを読み取ること。読み取れない数字は、推測せず「読めませんでした」と言うこと</p>
+                            <p>2. 5分の文字数と正確率が、どう変わってきているかを短く伝えること</p>
+                            <p>3. 次回の練習の重点を、1つだけ提案すること</p>
+                            <p>私の目標は、5分で【300】文字です。練習は1日【15分】までです。表にない数字を作らないでください。</p>
+                        </div>
+                        <p>最後の【300】と【15分】は、自分の目標と、続けられる練習時間に書き換えてください。</p>
+                        <p>目標は、5分テスト記録の目標とそろえると、話がずれません。</p>
+
+                        <h3 id="ai-show">記録を見せる</h3>
+                        <p>見せ方は、2つあります。</p>
+                        <p>1つは、記録した範囲のセルを選んでコピーし、そのままAIに貼り付ける方法。</p>
+                        <p>もう1つは、画面のスクリーンショットを送る方法です。</p>
+                        <p style="margin-left: 1.5em; margin-bottom: 2em;">1. 記録した範囲を、ドラッグで選びます。</p>
+                        <p style="margin-left: 1.5em; margin-bottom: 2em;">2. Ctrlキーを押しながらCキーを押して、コピーします。</p>
+                        <p style="margin-left: 1.5em; margin-bottom: 2em;">3. AIの入力欄で、Ctrlキーを押しながらVキーを押して、貼り付けます。</p>
+
+                        <div class="article-image article-image--full">
+                            <img src="img/Typing/column-typing-record-copy.jpg" alt="練習記録シートで、見出しと3回分の記録の範囲を選んでいる様子。選択した範囲が点線で囲まれている" width="1182" height="184" loading="lazy">
+                            <p class="small-text">▲ 記録の範囲を選んでコピーする</p>
+                        </div>
+
+                        <p>貼り付けたら、「記録を見てください」と一言添えて送ります。</p>
+                        <p>AIが、変化の流れと、次回の重点を返してくれます。</p>
+                        <p>試しに、この記事の記入例の記録をClaudeに見せたら、こう返ってきました。</p>
+                        <div class="info-note-box">
+                            <p><strong class="note-title">AIの返答の例（Claude）</strong></p>
+                            <p>読み取りました。直近の記録は、11月28日の301文字・正確率95.4%です。</p>
+                            <p>5分の文字数は、265→288→301と、3回続けて増えています。正確率も93.6%→95.4%と、少しずつ上がっています。速さと正確さが、一緒に伸びている流れです。</p>
+                            <p>次回の重点は、1つだけ。日常会話の変換ミスを減らすことです。練習記録では、日常会話のミスが24と、いちばん多くなっています。文節ごとに区切って変換すると、変換ミスは減らせます。</p>
+                        </div>
+                        <br>
+                        <p>ここで、1つだけ注意です。</p>
+                        <p>AIは、数字を読み間違えることがあります。</p>
+                        <p><strong><span class="marker-yellow">読み取った数字を、その場で見返す</span></strong></p>
+                        <p>ところまでが、1セットです。</p>
+                        <p>違っていたら、正しい数字を伝えて、直してもらってください。</p>
+
+                        <div class="instructor-advice">
+                            <b>💡 講師のアドバイス：助言は「次回の重点を1つ」に絞らせる</b><br>
+                            <p style="margin-top: 10px;">あれこれ言われると、次に何をすればいいか、分からなくなります。</p>
+                            <p>重点が1つなら、次回の練習で試せます。</p>
+                            <p>指示文で「1つだけ」と決めてあるのは、そのためです。</p>
+                        </div>
+                        <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-magnifier.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                        <hr class="section-divider">
+
+                        <h2 id="record-note">作るのが大変な方へ</h2>
+                        <p>ここまで読んで、作るのが大変そうだと感じた方へ。</p>
+                        <p>完成した記録表のファイルも、用意しています。</p>
+                        <br>
+                        <p>中身は、この記事の2枚のシートを土台にした、4シートの完成版です。</p>
+                        <p>ミス数・1分あたりの入力・判定ランクが自動で出る計算、記録をまとめるシートとグラフ、ランク表、間違って消せないようにする保護まで付いています。</p>
+                        <p>使い方の説明と、AIへの指示文も、ファイルの中に入っています。</p>
+                        <div class="article-image article-image--full">
+                            <img src="img/Typing/column-typing-record-sample.jpg" alt="完成版の記録表ファイルの画面（使い方・練習記録・5分テスト記録・まとめの4シート）">
+                            <p class="small-text">▲ 完成版ファイルの画面（記録は例です）</p>
+                        </div>
+                        <p>ファイルは、noteの有料記事からダウンロードできます。</p>
+                        <p>先に書いておくと、リンク先は有料の記事です。ファイルは有料エリアに添付しています。</p>
+                        <p>記事の無料部分で、ファイルの中身を説明しているので、購入するかどうかは、それを読んでから決めてください。</p>
+                        <!-- 公開時に、note記事（完成版ファイルの配布記事）のURLへ差し替える -->
+                        <p><a href="https://note.com/pasotore" target="_blank" rel="noopener">完成版の記録表ファイル（noteの有料記事へ）</a></p>
+                        <p>自分で作る作業は、そのままExcelの練習になります。</p>
+                        <p>時間がある方は、この記事の手順で作ってみてください。</p>
+                        <p>早く記録を始めたい方は、完成版からどうぞ。</p>
+
+                        <hr class="section-divider">
+
+                        <div class="summary-box">
+                            <h2 class="section-title--summary">まとめ</h2>
+                            <ul>
+                                <li>記録表は、Excelのシート2枚（練習記録と5分テスト記録）で足りる</li>
+                                <li>計算式は使わない。結果画面の数字を、そのまま写す</li>
+                                <li>記録を入力する時間も、タイピング練習のうち</li>
+                                <li>5分テストの目標は、届きそうな数字から。届いたら50文字ずつ足す</li>
+                                <li>たまった記録は、AIのプロジェクトに見せると、流れを読んで助言がもらえる</li>
+                                <li>AIが読み取った数字は、その場で見返す</li>
+                                <li>完成版のファイルは、noteの有料記事からダウンロードできる</li>
+                            </ul>
+                        </div>
+
+                        <hr class="section-divider">
+
+                        <h2>この記事について</h2>
+                        <p>この記事は、パソコンスクールのインストラクターとして、タイピングを教えてきた経験をもとに書いています。</p>
+                        <p>授業では、練習の結果を記録表に入力するところまでを、練習の流れに入れています。</p>
+                        <p>AIの機能や、無料で使える範囲は変わっていくので、使うときは各サービスの公式の案内も見てください（2026年11月に確認）。</p>
+                        <p>運営者については<a href="about.html">運営者情報</a>のページをご覧ください。</p>
+
+                        <div class="article-footer-nav">
+                            <p class="article-footer-nav__text">記録表ができたら、まず1回分を書いてみる</p>
+                            <div class="summary-nav">
+                                <a href="play.html?cat=test_5min" class="btn-main">5分間タイピングテストへ</a>
+                                <a href="hub-typing.html" class="summary-btn">タイピングガイドへ</a>
+                                <a href="./" class="summary-btn">ホームへ戻る</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </main>
+
+            <footer>
+                <div class="footer-links">
+                    <a href="privacy.html">プライバシーポリシー</a>
+                    <a href="contact.html">お問い合わせ</a>
+                    <a href="about.html">運営者情報</a>
+                </div>
+                <p>&copy; 2026 ぱそトレ！ Produced by miitype - All Rights Reserved.</p>
+            </footer>
+        </div>
+        <a href="#" id="back-to-top" class="back-to-top">↑</a>
+        <script src="js/main.js"></script>
+                </body>
+                </html>
