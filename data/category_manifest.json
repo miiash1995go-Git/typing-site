@@ -7,12 +7,11 @@
     {"id": "speed", "name": "スピード", "file": "speed.json"},
     {"id": "renzoku", "name": "れんぞく", "file": "renzoku_01.json"},
     {"id": "memory", "name": "きおく", "file": "pasotore_memory_01.json"},
-    {"id": "quest", "name": "クエスト", "file": "quest.json"},
     {"id": "word", "name": "Word", "file": "word_basic.json"},
     {"id": "excel", "name": "Excel", "file": "excel_basic.json"},
     {"id": "business_ai", "name": "ビジネスAI", "file": "ai_terms.json"},
     {"id": "tenkey", "name": "テンキー", "file": "tenkey_practice.json"},
     {"id": "test_5min", "name": "5分間タイピングテスト", "file": "test_5min.json"},
-    {"id": "total_test", "name": "ぱそトレ！総合判定", "file": "all"}
+    {"id": "total_test", "name": "ぱそトレ！総合力", "file": "all"}
   ]
 }
