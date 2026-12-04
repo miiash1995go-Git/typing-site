@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excel関数は、立場で覚えるものが変わる｜入力する人・作る人・修正する人｜ぱそトレ！</title>
+    <meta name="description" content="「どういうときに、どういう関数を使えばいいか分からない」。Excelの関数で足が止まるのは、だいたいここです。でも、覚える関数は仕事での立場で変わります。入力する人・作る人・修正する人、それぞれに要るものが違う理由を、パソコン講師が書きました。">
+    <meta property="og:image" content="https://miitype.com/img/og-image.jpg">
+    <link rel="canonical" href="https://miitype.com/column-excel-functions-by-role.html">
+    <link rel="icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Roboto+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+    <!-- アドセンス -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6634013670088700" crossorigin="anonymous"></script>
+
+    <!-- 管理者除外スクリプト -->
+    <script>
+        if (localStorage.getItem('pasotore_admin') === 'true') {
+            window['ga-disable-G-KWS4RPPBVV'] = true;
+            console.log("【ぱそトレ！管理者モード】GA4計測は現在オフになっています。");
+        }
+    </script>
+     
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWS4RPPBVV"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-KWS4RPPBVV');
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/portal-shared.css">
+</head>
+<body class="portal-page">
+    <div id="app">
+        <!-- 統合ヘッダー -->
+        <header>
+            <div class="header-inner">
+                <a href="./" class="header-logo-link">
+                    <img src="img/logo.png" alt="ぱそトレ！" class="header-logo-img">
+                </a>
+                <nav class="header-nav">
+                    <div class="nav-grid">
+                        <a href="./" class="nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                        <a href="hub-typing.html" class="nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                        <a href="hub-pcskills.html" class="nav-item"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                        <a href="hub-ai.html" class="nav-item"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                        <a href="hub-career.html" class="nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                        <a href="hub-column.html" class="nav-item active"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                    </div>
+                    <button class="mobile-menu-trigger" id="mobile-menu-btn">
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="menu-label">メニュー</span>
+                    </button>
+                </nav>
+            </div>
+
+            <div class="mobile-nav-overlay" id="mobile-menu-overlay">
+                <button class="menu-close-btn" id="menu-close-btn">×</button>
+                <div class="mobile-nav-grid">
+                    <a href="./" class="mobile-nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                    <a href="hub-typing.html" class="mobile-nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                    <a href="hub-pcskills.html" class="mobile-nav-item"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                    <a href="hub-ai.html" class="mobile-nav-item"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                    <a href="hub-career.html" class="mobile-nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                    <a href="hub-column.html" class="mobile-nav-item active"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                </div>
+            </div>
+        </header>
+
+        <main class="portal-main">
+            <article class="static-page">
+                <nav class="breadcrumb" id="dynamic-breadcrumb"></nav>
+
+                <h1 class="page-title">Excel関数は、立場で覚えるものが変わる｜入力する人・作る人・修正する人</h1>
+                <p class="page-subtitle">関数の「使いどころ」が分からない人へ</p>
+
+                <div class="content-body">
+                    <p>「どういうときに、どういう関数を使えばいいか分からない」</p>
+                    <p>Excelの関数を習い始めて、しばらくした頃に出てくる言葉です。</p>
+                    <p>授業では、SUM、AVERAGEと、順番に関数を覚えていきます。</p>
+                    <p>覚えること自体はできても、「使いどころ」が分からないのです。</p>
+                    <p>そこでネットで調べると、「仕事で使う関数5選」「まず覚える10個」といった一覧が出てきます。</p>
+                    <p>でも、一覧ごとに書いてある関数が違います。</p>
+                    <p>どれが正しいのか分からなくて、結局、全部覚えなければいけないような気になってきます。</p>
+                    <br>
+                    <p>先に結論を書きます。</p>
+                    <p><strong><span class="marker-yellow">覚える関数は、仕事での立場で変わります。</span></strong></p>
+                    <p>会社で関数を書いたり修正したりするのは、表を作った人です。</p>
+                    <p>多くの人は、出来上がった表に数字や文字を入力する側です。</p>
+                    <br>
+                    <p><strong>入力する人</strong>は、出来上がった表に、数字や文字を入れる人です。</p>
+                    <p><strong>作る人</strong>は、自分の表を、自分で作る人です。</p>
+                    <p><strong>修正する人</strong>は、作られた表を引き継いで、数式を修正する人です。</p>
+                    <br>
+                    <p>入力する人と、作る人と、修正する人では、覚えるものが違います。</p>
+                    <p>この記事では、関数の使い方ではなく、「自分はどこまで覚えればいいか」の目安を、立場ごとに分けて説明します。</p>
+                    <p>関数という言葉に身構えなくて大丈夫です。</p>
+                    <p>むずかしい計算の話はしません。</p>
+
+                    <div class="info-note-box">
+                        <strong class="note-title">目次</strong>
+                        <ul>
+                            <li><a href="#what">関数とは？</a></li>
+                            <li><a href="#reality">実際の会社では、関数を書いて修正するのは「作った人」</a></li>
+                            <li><a href="#input">入力する人に要るのは「壊さない・読める」</a></li>
+                            <li><a href="#create">自分で作る人は、まずΣの5つから</a></li>
+                            <li><a href="#fix">修正する人は、人の数式を読む</a></li>
+                            <li><a href="#mos">資格の階段は「作る人」の階段</a></li>
+                            <li><a href="#faq">よくある質問</a></li>
+                        </ul>
+                    </div>
+
+                    <hr class="section-divider">
+
+                    <h2 id="what">関数とは？</h2>
+                    <p>最初に、関数そのものの説明をします。</p>
+                    <p>関数というのは、Excelに計算をお願いするための、決まった書き方のことです。</p>
+                    <p>たとえば、たくさんのセルに入った数字を全部足したいとき。</p>
+                    <p>1つずつ「+」でつないでいくのは大変です。</p>
+                    <p>関数を使えば、「この範囲を合計して」と、短い書き方でお願いできます。</p>
+                    <br>
+                    <p>書き方には、決まった形があります。</p>
+
+                    <div class="info-note-box">
+                        <strong class="note-title">数式の例：合計を出す</strong>
+                        <p style="font-size: 1.1em;"><strong>=SUM(A1:A10)</strong></p>
+                        <p>最初の「=」は、「これから計算します」という合図です。</p>
+                        <p>SUMは関数の名前で、「合計」という意味です。</p>
+                        <p>括弧の中は計算の材料で、A1:A10は「A1からA10までの範囲」という書き方です。</p>
+                    </div>
+
+                    <p>関数を使った計算式のことを、「数式」と呼びます。</p>
+                    <p>セルに数式を入れておくと、材料になる数字が変わったとき、結果も自動で変わります。</p>
+                    <p>会社の表で、数字を入力しただけで合計が変わるのは、中に数式が入っているからです。</p>
+                    <br>
+                    <p>関数の名前は英語で、記号も出てくるので、難しそうに見えます。</p>
+                    <p>でも、中身は「合計して」「平均して」「数えて」という、普通のお願いです。</p>
+                    <p><strong>この記事に出てくる関数は、名前と意味だけ分かれば十分です。</strong></p>
+                    <br>
+                    <p>教室では、ときどき逆に聞きます。</p>
+                    <p>「COUNT関数は、何をする関数ですか」</p>
+                    <p>返ってくるのは、「なんか、数えるやつ」という答えです。</p>
+                    <p>曖昧ですが、それでいいのです。</p>
+                    <p>初心者ほど、「COUNT」という英字の名前で覚えようとします。</p>
+                    <p>でも、覚えるべきは名前ではなく、日本語での意味のほうです。</p>
+                    <p>意味で覚えていくと、関数はだんだん怖くなくなります。</p>
+                    <hr class="section-divider">
+
+                    <h2 id="reality">実際の会社では、関数を書いて修正するのは「作った人」</h2>
+                    <p>まず、職場のExcelについて、受講生や、働き始めた方から聞く話をもとに書きます。</p>
+                    <p>請求書の帳票、売上や在庫の集計表、出勤の管理表。</p>
+                    <p>会社で使われている表の多くは、誰かが先に作ったものです。</p>
+                    <p>計算の仕組みも、その作った人が中に入れています。</p>
+                    <br>
+                    <p>働き始めた人が毎日触るのは、その出来上がった表です。</p>
+                    <p>仕事は、決められた欄に数字や文字を入力すること。</p>
+                    <p>表の作りを変えたり、計算を修正したりするのは、作った人や、その表を管理している人の担当です。</p>
+                    <p>つまり、会社に入ったばかりの人が、いきなり関数を書く場面は、あまり多くありません。</p>
+                    <p>ネットの「仕事で使う関数」の一覧は、たいてい「表を作る人」の目線で書かれています。</p>
+                    <p>だから、入力する側の人が読むと、「こんなに覚えるのか」と重く感じます。</p>
+                    <p>一覧が間違っているのではありません。</p>
+                    <p><strong>想定している立場が、自分と違うだけです。</strong></p>
+
+                    <hr class="section-divider">
+
+                    <h2 id="input">入力する人に要るのは「壊さない・読める」</h2>
+                    <p>入力する立場でいちばん大事なのは、関数を書く力ではありません。</p>
+                    <p><strong><span class="marker-yellow">表を壊さないことと、数式の結果が読めることです。</span></strong></p>
+                    <p>数式が入っているセルは、見た目は普通の数字と変わりません。</p>
+                    <p>でも、そのセルに数字を上書きしてしまうと、中の計算が消えて、表全体の合計が狂います。</p>
+                    <br>
+                    <p>見分け方は難しくありません。</p>
+                    <p>セルを選んだとき、画面の上の「数式バー」に「=SUM」から始まるような書き方が出ていれば、それは数式のセルです。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Column/column-excel-functions-by-role-formula-bar.jpg" alt="Excelの数式バーに数式「=SUM(A1:A10)」が表示されている例" width="465" height="386" loading="lazy">
+                        <p class="small-text">▲ 数式バーには、そのセルの数式が表示されます（写真は、合計の数式を入力しているところです）</p>
+                    </div>
+                    <p>数式のセルは、入力する場所ではありません。</p>
+                    <p>たとえば、合計のセルに直接「50000」と打ち込んでしまうと、それ以降、材料の数字を直しても、合計は変わらなくなります。</p>
+                    <p>気づいたら、すぐに「元に戻す（Ctrl+Z）」で戻してください。</p>
+                    <p>戻らなければ、自分で修正しようとせず、作った人に伝えるのが先です。</p>
+                    <p>入力欄は、数式が入っていないセルです。</p>
+                    <p>この区別がつくだけで、入力の仕事はぐっと安全になります。</p>
+                    <p>そして、数式のセルを見て、「これは、ここの合計だな」「これは平均だな」と、何を計算した数字か読めること。</p>
+                    <p>合計を出すSUM、平均を出すAVERAGEといった、よく出る関数の意味が分かれば、入力する立場では、まず十分です。</p>
+                    <p>Excelの基本操作から確認したい方は、<a href="guide-excel-basics.html">Excelの使い方・基本操作</a>の記事も参考にしてください。</p>
+
+                    <div class="instructor-advice instructor-advice--column">
+                        <b>💡 講師のアドバイス：入力の仕事で評価されるのは、速さより壊さないことです</b><br>
+                        <p style="margin-top: 10px;">表を壊してしまうと、修正するのは作った人の仕事になります。</p>
+                        <p>入力欄と数式のセルを見分けられる人は、それだけで現場で安心して任せてもらえます。</p>
+                    </div>
+
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-laptop.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <hr class="section-divider">
+
+                    <h2 id="create">自分で作る人は、まずΣの5つから</h2>
+                    <p>自分の表を自分で作る立場になると、関数を自分で入れる場面が出てきます。</p>
+                    <p>最初に覚えるのは、Excelが「基本」として用意している5つで十分です。</p>
+                    <p>ホームタブの右端にある「Σ（オートSUM）」の、右側の小さな▼を押すと、5つの関数が並びます。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">1つ目は<strong>合計（SUM）</strong>です。範囲の数字を全部足します。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">2つ目は<strong>平均（AVERAGE）</strong>です。範囲の平均を出します。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">3つ目は<strong>数値の個数（COUNT）</strong>です。数字が入っているセルの数を数えます。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">4つ目は<strong>最大値（MAX）</strong>です。範囲の中でいちばん大きい数字を出します。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">5つ目は<strong>最小値（MIN）</strong>です。範囲の中でいちばん小さい数字を出します。</p>
+                    <p>この5つは、Excelの画面に最初から並んでいる、いわば公式の基本です。</p>
+                    <p>MOSのアソシエイトの範囲に入っているのも、この顔ぶれです。</p>
+                    <p>ボタンを押せば、計算する範囲はExcelが推測して入れてくれます。</p>
+                    <p>書き方を暗記していなくても、ここからなら始められます。</p>
+                    <br>
+                    <p>作る人の中にも、幅があります。</p>
+                    <p>自分の作業のために、基本の関数で表を作る人。</p>
+                    <p>仕事のやり方を改善するために、他の人が使う表を作る人。</p>
+                    <p>この2つでは、要るものがかなり違います。</p>
+                    <p>この記事で「作る人」と言うときは、前のほう（自分の表を基本の関数で作る人）の話です。</p>
+                    <p>業務改善のために作る側は、このあとの「修正する人」の世界に近くなります。</p>
+                    <br>
+                    <p>その先は、立場で変わります。</p>
+                    <p>条件に合うものを数えたい、別の表から値を持ってきたい——作る仕事が増えるほど、要る関数は増えていきます。</p>
+                    <p>その先で中心になるのは、このあたりです。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;"><strong>IF</strong>。「もし〜なら」で、表示や計算を分けます。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;"><strong>COUNTIFS</strong>。「担当が佐藤さんで、4月のもの」のように、条件に合うものの数を数えます。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;"><strong>VLOOKUP</strong>。商品コードを入れると、別の表から商品名や単価を持ってきます。</p>
+                    <p>この先は、必要になったときに調べるもので、最初から覚えるものではありません。</p>
+                    <p>この記事では、まず「基本はΣの5つ」というところまでで止めておきます。</p>
+                    <br>
+                    <p>なお、表は関数だけで作るものではありません。</p>
+                    <p>作り始める前に「何のための表か」を確認する段取りは、<a href="column-excel-matomete.html">「Excelでまとめて」と言われたら、まず確認する5つのこと</a>の記事にまとめています。</p>
+                    <p>作る立場になったら、あわせて読んでください。</p>
+
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-memo.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <hr class="section-divider">
+
+                    <h2 id="fix">修正する人は、人の数式を読む</h2>
+                    <p>もう1つ上の立場が、表を管理して、修正する人です。</p>
+                    <p>作った本人が異動や退職でいなくなったあと、表の手入れを引き継ぐ人です。</p>
+                    <p>この立場の仕事は、自分で関数を書くことより、<strong>人が書いた数式を読んで、修正すること</strong>が中心になります。</p>
+                    <p>IFが何重にも重なった数式。</p>
+                    <p>VLOOKUPとIFの組み合わせで、未入力を空白にする数式。</p>
+                    <p>条件を複数重ねて数えるCOUNTIFS。</p>
+                    <p>条件を複数重ねて合計するSUMIFS。</p>
+                    <p>こうした関数が何重にも組み合わさった数式が登場するのは、この立場になってからです。</p>
+                    <br>
+                    <p>大事なのは、順番です。</p>
+                    <p>修正する人の道具を、入力の立場のうちから覚える必要はありません。</p>
+                    <p>職場でも、関数の修正を任されるのは、表の作りに詳しい一部の人です（これは、講師の見方です）。</p>
+                    <p>自分がその立場になったときに、覚えれば間に合います。</p>
+
+                    <hr class="section-divider">
+
+                    <h2 id="mos">資格の階段は「作る人」の階段</h2>
+                    <p>資格の話も、立場で見ると整理できます。</p>
+                    <p>Excelの代表的な資格、MOS（Microsoft Office Specialist）には2つの段階があります。</p>
+                    <p>下の段階（アソシエイト）の関数は、SUMやIFなど、入力と基礎の計算が中心です。</p>
+                    <p>条件に合う数を数えるCOUNTIFSや、別の表から持ってくるVLOOKUPは、上の段階（エキスパート）の範囲に入っています。</p>
+                    <br>
+                    <p>つまりMOSの階段は、「表を作る人」になるための階段として組まれています。</p>
+                    <p>だから、入力の仕事を目指す段階では、アソシエイトの範囲がちょうどいい目安になります。</p>
+                    <p>作る側・修正する側を目指すようになったら、その先を見ればいいのです。</p>
+                    <p>出題範囲は、MOSの公式サイトで公開されている日本語のPDF（<a href="https://mos.odyssey-com.co.jp/outline/excel365.pdf" target="_blank" rel="noopener">アソシエイト</a>／<a href="https://mos.odyssey-com.co.jp/outline/excel365_ex.pdf" target="_blank" rel="noopener">エキスパート</a>）で確認できます。</p>
+                    <p>MOSの全体像は、<a href="column-mos365.html">MOS 365とは？</a>の記事にまとめています。</p>
+                    <p>また、面接で「パソコンはどのくらいできますか」と聞かれたときの答え方は、<a href="column-pc-skills.html">事務職に必要なPCスキルとは？</a>の記事で、段階に分けて説明しています。</p>
+
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-coffee.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <hr class="section-divider">
+
+                    <h2 id="faq">よくある質問</h2>
+
+                    <div class="faq-box">
+                        <div class="faq-list">
+                            <div class="faq-list-item">
+                                <p class="faq-q">関数を何も知らなくても、事務の仕事はできますか？</p>
+                                <p class="faq-a">入力が中心の仕事なら、できます。会社で使われている表の多くは作られたもので、働く人の仕事は決められた欄への入力です。入力の立場で大事なのは、関数を書くことより、数式のセルを上書きして表を壊さないことと、数式で出ている数字が何を計算したものか読めることです。その区別がつけば、まず現場で困りません。</p>
+                            </div>
+                            <div class="faq-list-item">
+                                <p class="faq-q">数式を壊してしまったら、どうなりますか？</p>
+                                <p class="faq-a">合計が狂ったり、エラーが表示されたりします。気づいた時点で、自分で修正しようとせず、表を作った人や管理している人に伝えてください。修正するのは、その立場の人の仕事です。やってしまったことより、黙って放置することのほうが問題になります。入力の前に、数式のセルと入力欄を見分ける習慣をつけると、壊すこと自体を減らせます。</p>
+                            </div>
+                            <div class="faq-list-item">
+                                <p class="faq-q">結局、どの関数から覚えればいいですか？</p>
+                                <p class="faq-a">立場で変わります。入力の仕事を目指すなら、合計を出すSUMのような、よく出る数式の意味が読めることが先です。自分で表を作る機会があるなら、まずホームタブのΣにある5つ（合計・平均・数値の個数・最大値・最小値）です。その先は、IF・COUNTIFS・VLOOKUPあたりが中心になりますが、必要になったときに調べれば間に合います。</p>
+                            </div>
+                            <div class="faq-list-item">
+                                <p class="faq-q">MOSは取ったほうがいいですか？</p>
+                                <p class="faq-a">就職や転職で「基礎ができます」と示す材料にはなります。MOSのアソシエイトは入力と基礎の計算が中心で、目指す仕事が入力中心なら、ちょうどいい目安です。ただし、資格の範囲と実務で使う関数は重ならない部分もあります。資格は基礎の証明として割り切って、実務の中心はその先にあると知っておくと、取ったあとに戸惑いません。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-box">
+                        <h2 class="section-title--summary">まとめ｜覚える関数は、立場で決まる</h2>
+                        <ul>
+                            <li>会社で関数を書いたり修正したりするのは、表を作った人や管理する人。多くの人は、出来上がった表に入力する側</li>
+                            <li>入力する人に要るのは「壊さない・読める」。数式のセルと入力欄を見分け、数式で出ている数字が何を計算したものか読めれば、まず十分</li>
+                            <li>自分で作る人は、まずΣの5つ（合計・平均・数値の個数・最大値・最小値）から。その先は、IF・COUNTIFS・VLOOKUPが中心になる</li>
+                            <li>修正する人は、人の数式を読む立場。その道具は、その立場になってから覚えれば間に合う</li>
+                            <li>「仕事で使う関数」の一覧は、書いた人の立場で作られている。自分の立場に合わない一覧で、焦らなくていい</li>
+                        </ul>
+                        <p>「どの関数を覚えればいいですか」の答えは、あなたの立場の中にあります。</p>
+                        <p>まず自分が、入力する人なのか、作る人なのか、修正する人なのか。</p>
+                        <p>そこが決まれば、覚えるものは自然と絞れます。</p>
+                    </div>
+
+                    <h2>この記事について</h2>
+                    <p>この記事は、パソコン講師が、就職を目指す方に向けて書きました。</p>
+                    <p>関数の範囲（MOSの出題範囲など）は、Microsoftの公開資料と、一般的な教科書の目次をもとに確認しています。</p>
+                    <p>Excelの画面やボタンの名称は、バージョン（Microsoft 365、2021など）で変わる場合があります。</p>
+                    <p>実際の職場では、会社のルールと、表を作った人の決めた使い方が最優先です。</p>
+                    <p>運営者情報は<a href="about.html">運営者情報</a>のページをご覧ください。</p>
+
+                    <div class="article-footer-nav">
+                        <p class="article-footer-nav__text">自分の「できること」の段階は、こちらで確かめられます</p>
+                        <div class="summary-nav">
+                            <a href="column-pc-skills.html" class="btn-main">事務職に必要なPCスキルとは？へ</a>
+                            <a href="hub-column.html" class="summary-btn">現場コラムへ</a>
+                            <a href="./" class="summary-btn">ホームへ戻る</a>
+                        </div>
+                    </div>
+
+                </div>
+            </article>
+        </main>
+
+        <footer>
+            <div class="footer-links">
+                <a href="privacy.html">プライバシーポリシー</a>
+                <a href="contact.html">お問い合わせ</a>
+                <a href="about.html">運営者情報</a>
+            </div>
+            <p>&copy; 2026 ぱそトレ！ Produced by miitype - All Rights Reserved.</p>
+        </footer>
+    </div>
+    <a href="#" id="back-to-top" class="back-to-top">↑</a>
+    <script src="js/main.js"></script>
+</body>
+</html>
