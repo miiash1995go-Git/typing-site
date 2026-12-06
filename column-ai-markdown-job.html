@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>「AIに仕事を奪われる」は本当か｜手順は任せても、判断は残る｜ぱそトレ！</title>
+    <meta name="description" content="「仕事の手順をファイルに書けたら、その仕事はAIに代わられる」。そんな言葉が話題です。でも、自分の仕事のルールを実際にファイルに書いて、AIに手伝ってもらっている講師の実感は、少し違いました。手順にできる部分と、どうしても残る部分を、現役パソコン講師が初心者向けに解説します。">
+    <meta property="og:image" content="https://miitype.com/img/og-image.jpg">
+    <link rel="canonical" href="https://miitype.com/column-ai-markdown-job.html">
+    <link rel="icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Roboto+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+    <!-- アドセンス -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6634013670088700" crossorigin="anonymous"></script>
+
+    <!-- 管理者除外スクリプト -->
+    <script>
+        if (localStorage.getItem('pasotore_admin') === 'true') {
+            window['ga-disable-G-KWS4RPPBVV'] = true;
+            console.log("【ぱそトレ！管理者モード】GA4計測は現在オフになっています。");
+        }
+    </script>
+     
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWS4RPPBVV"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-KWS4RPPBVV');
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/portal-shared.css">
+</head>
+<body class="portal-page">
+    <div id="app">
+        <!-- 統合ヘッダー -->
+        <header>
+            <div class="header-inner">
+                <a href="./" class="header-logo-link">
+                    <img src="img/logo.png" alt="ぱそトレ！" class="header-logo-img">
+                </a>
+                <nav class="header-nav">
+                    <div class="nav-grid">
+                        <a href="./" class="nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                        <a href="hub-typing.html" class="nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                        <a href="hub-pcskills.html" class="nav-item"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                        <a href="hub-ai.html" class="nav-item active"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                        <a href="hub-career.html" class="nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                        <a href="hub-column.html" class="nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                    </div>
+                    <button class="mobile-menu-trigger" id="mobile-menu-btn">
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="menu-label">メニュー</span>
+                    </button>
+                </nav>
+            </div>
+
+            <div class="mobile-nav-overlay" id="mobile-menu-overlay">
+                <button class="menu-close-btn" id="menu-close-btn">×</button>
+                <div class="mobile-nav-grid">
+                    <a href="./" class="mobile-nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                    <a href="hub-typing.html" class="mobile-nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                    <a href="hub-pcskills.html" class="mobile-nav-item"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                    <a href="hub-ai.html" class="mobile-nav-item active"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                    <a href="hub-career.html" class="mobile-nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                    <a href="hub-column.html" class="mobile-nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                </div>
+            </div>
+        </header>
+
+        <main class="portal-main">
+            <article class="static-page">
+                <nav class="breadcrumb" id="dynamic-breadcrumb"></nav>
+
+                <h1 class="page-title">「AIに仕事を奪われる」は本当か｜手順は任せても、判断は残る</h1>
+                <p class="page-subtitle">手順は書けても、判断はまだ書けない</p>
+
+                <div class="content-body">
+
+                <div class="article-body">
+                    <p>AIの話題の中で、こんな言葉を見かけました。</p>
+                    <p>「仕事の手順を、ファイルに書いて説明できるなら、その仕事はAIに代わられる」</p>
+                    <p>強い言い方では、「Markdown（マークダウン）化したらクビ」という言葉まであります。</p>
+                    <p>初めて聞くと、ドキッとする言葉です。</p>
+                    <br>
+                    <p>でも私は、その「ファイルに書く」ことを、毎日の仕事でやっています。</p>
+                    <p>仕事の進め方や決まりごとは、ファイルに書いてあります。</p>
+                    <p>私はそれをAIに読ませて、準備や整理を手伝ってもらっています。</p>
+                    <p>AI任せ、ではありません。</p>
+                    <p>手伝ってもらうのは準備と整理までで、仕事をするのも、決めるのも私です。</p>
+                    <p>ただ、ファイルに書けたのは、仕事の全部ではありませんでした。</p>
+                    <br>
+                    <p><strong><span class="marker-yellow">手順は書けました。でも、今のところ判断は書けませんでした。</span></strong></p>
+                    <br>
+                    <p>この記事では、その実感から、「AIに仕事を奪われる」は本当なのかをほどいていきます。</p>
+                    <p>怖がらせるための話ではありません。</p>
+                    <p>これから仕事を探す人が、自分の仕事をどう見ればいいか、という話です。</p>
+
+                    <div class="info-note-box">
+                        <strong class="note-title">目次</strong>
+                        <ul>
+                            <li><a href="#words">まず言葉の説明｜AIが読む「指示書」のファイル</a></li>
+                            <li><a href="#ai-can-do">手順にできる仕事は、AIが本当に得意です</a></li>
+                            <li><a href="#not-writable">それでも、ファイルに書けなかった部分</a></li>
+                            <li><a href="#what-matters">これから大事になるのは、判断と「相手を見ること」</a>
+                                <ul>
+                                    <li><a href="#judge">結果を見て、直して、決める</a></li>
+                                    <li><a href="#people">目の前の相手に合わせて動く</a></li>
+                                    <li><a href="#create">手順を「作れる」ことも力になる</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#faq">よくある質問</a></li>
+                        </ul>
+                    </div>
+
+                    <h2 id="words">まず言葉の説明｜AIが読む「指示書」のファイル</h2>
+                    <p>最近のAIは、質問に答えるだけではなく、指示を受けて自分で作業を進めるものが出てきました。</p>
+                    <p>こうしたAIは「AIエージェント」と呼ばれます。</p>
+                    <p>そのAIへの頼み方の一つが、あらかじめ「指示書」のファイルを用意しておく方法です。</p>
+                    <br>
+                    <p>ファイルの名前は、AGENTS.md（エージェンツ）やSKILL.md（スキル）などです。</p>
+                    <p>AGENTS.mdは仕事全体の進め方と決まり、SKILL.mdは作業ごとの手順書、という分け方です。</p>
+                    <p>会社でいえば、就業規則と業務マニュアルの違いに近いものです。</p>
+                    <p>中身は、仕事のルール、手順、そして「やってはいけないこと」です。</p>
+                    <p>名前の後ろの「.md」は、Markdownという文書の書き方の印です。</p>
+                    <p>Markdownは、文字だけで書ける、シンプルな書き方です。</p>
+                    <p>特別なソフトは要らず、メモ帳のようなものでも書けます。</p>
+                    <br>
+                    <p>中身は、こんなふうです。</p>
+                    <p>「#」は見出し、「-」は箇条書きの印です。</p>
+                    <p>難しいプログラムではありません。</p>
+                    <p>普通の文章に、少し記号が付いただけです。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/AI/column-ai-markdown-job-sample.jpg" alt="AIへの指示書ファイル（AGENTS.md）の中身の例" width="1200" height="1023" loading="lazy">
+                        <p class="small-text">▲ 指示書ファイルの中身の例です。普通の文章に、見出しや箇条書きの記号が付いただけです</p>
+                    </div>
+                    <br>
+                    <p>昔は、新人が入ってきたら、先輩がマニュアルを渡して読んでもらいました。</p>
+                    <p>今は、そのマニュアルをAIが読む時代に入りつつあります。</p>
+                    <p>私の仕事でも、形はまったく同じです。</p>
+                    <p>記事の書き方、確認の順番、やってはいけないこと。</p>
+                    <p>全部をファイルに書いておくと、AIはそれを読んで、私の仕事を手伝ってくれます。</p>
+                    <br>
+                    <p>書いておくと、作業のたびに決まりを説明し直さなくて済みます。</p>
+                    <p>確認の順番も決めてあるので、抜けが減ります。</p>
+                    <p>あくまで、ファイルは手伝ってもらうときの決まりです。</p>
+                    <p>仕事そのものは、私がやります。</p>
+                    <br>
+                    <p>決まりは、最初から全部そろっていたわけではありません。</p>
+                    <p>うまくいかなかったことがあるたびに、「次はこうする」と1項目ずつ足してきました。</p>
+                    <p>ファイルの中身は、私の仕事の失敗と工夫の記録でもあります。</p>
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-memo.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 id="ai-can-do">手順にできる仕事は、AIが本当に得意です</h2>
+                    <p>話題の言葉には、「半分本当」の部分があります。</p>
+                    <p>決まった形式で送るメール。</p>
+                    <p>決まった欄へのデータ入力。</p>
+                    <p>決まった項目のチェック。</p>
+                    <p>こうした仕事は、手順を言葉で言い切ることができます。</p>
+                    <p>そして、手順が言い切れる仕事ほど、AIは正確に、速く再現できます。</p>
+                    <p>一度手順を渡せば、同じ品質で、何度でも繰り返せます。</p>
+                    <p>人は疲れますが、AIは疲れません。</p>
+                    <p>量が多い作業ほど、この差が出ます。</p>
+                    <br>
+                    <p>ただ、ここは「仕事が消える」とだけ聞く必要はありません。</p>
+                    <p>同じことは、裏返すとこうなります。</p>
+                    <br>
+                    <p><strong>面倒な定型作業は、AIに手伝ってもらえるようになる。</strong></p>
+                    <br>
+                    <br>
+                    <p>教室でも、文章の下書きや、書いたものの整理にAIを使う場面が増えています。</p>
+                    <p>下準備にAIの手伝いを使って、人は中身に時間を使う働き方です。</p>
+                    <p>AIは文章を作るものではなく、自分が書いたものを整理するもの、という話は、<a href="column-ai-own-words.html">自分の言葉で書く大切さの記事</a>でも書きました。</p>
+                    <p>文章をうまく作れずに困っている受講生には、「AIに手伝ってもらってみるといいよ」と声をかけることもあります。</p>
+                    <p>ただし、それは下書きの助けです。</p>
+                    <p>最後に読んで、直して、自分の言葉にするのは本人です。</p>
+                    <br>
+                    <p>ただ、正直に書いておきます。</p>
+                    <p>こうした「手順だけで成り立つ仕事」は、これから少しずつ減っていく可能性があります。</p>
+                    <p>人がやる場面が減り、AIと、AIを使う少数の人に任される、という形です。</p>
+                    <br>
+                    <p>だから、これから仕事を探す人にとって大事なのは、「AIに代わられるかどうか」を心配することではありません。</p>
+                    <p>手順だけの仕事で終わらず、手順の外にある部分を持てるかどうか。</p>
+                    <p>その部分を、次に見ていきます。</p>
+
+                    <div class="instructor-advice instructor-advice--ai">
+                        <b>💡 講師のアドバイス：手順を言葉にできるのは、弱点ではありません</b><br>
+                        <p style="margin-top: 10px;">自分の仕事を、順番に言葉にして書き出せる。</p>
+                        <p>これは、AIに手伝ってもらうときの頼み方、そのものです。</p>
+                        <p>手順を書き出せる人は、AIに代わられる側ではなく、AIを使いこなす側に回れます。</p>
+                    </div>
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-coffee.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 id="not-writable">それでも、ファイルに書けなかった部分</h2>
+                    <p>私の仕事のルールは、かなり細かく書いてあります。</p>
+                    <p>記事の書き方だけでも、決まりは数十項目あります。</p>
+                    <p>手伝ってもらう範囲も、私が決めています。</p>
+                    <p>手伝ってもらった部分も、そのままにはしません。</p>
+                    <p>毎回私が読んで、直すところは直しますし、今回は出すか出さないかも、私が決めます。</p>
+                    <br>
+                    <p>ファイルに書けるのは、「いつもの決まり」までです。</p>
+                    <p>「今回はこうする」という判断は、その場の状況を見て決めるしかありません。</p>
+                    <br>
+                    <p>教室では、この差がもっとはっきりします。</p>
+                    <p>受講生のつまずき方は、一人ひとり違います。</p>
+                    <p>昨日できたことが、今日は止まることもあります。</p>
+                    <p>その日の様子を見て、教える順番を変えたり、今日はここまでにしたりします。</p>
+                    <p>「こういうときは、こうする」と一般論までは書けても、目の前の一人への判断は、書けませんでした。</p>
+                    <br>
+                    <p>たとえば、腕が疲れると相談してきた受講生がいました。</p>
+                    <p>様子を見ると、上段のキーを打つたびに、手首ごと前に動かしていました。</p>
+                    <p>手首の位置と指の置き方を直しただけで、その人はタッチタイピングのコツをつかんでいきました。</p>
+                    <p>「手首の位置を見る」という一般論は書けても、この人の疲れの原因が手首だと見抜くのは、その場で見ていたからです。</p>
+                    <br>
+                    <p>料理のレシピは、誰でも見ることができます。</p>
+                    <p>それでも、料理人の仕事はなくなりません。</p>
+                    <p>材料の状態も、食べる人も、その場ごとに違うからです。</p>
+                    <br>
+                    <p><strong>手順を知っていることと、目の前の相手に合わせて動けることは、別の力です。</strong></p>
+                    <br>
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-bulb.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 id="what-matters">これから大事になるのは、判断と「相手を見ること」</h2>
+                    <p>私の答えは、こうです。</p>
+                    <p>手順にできる部分は、AIに手伝ってもらう。</p>
+                    <p>それは避けられませんし、悪いことでもありません。</p>
+                    <p>人に残るのは、主に次の力です。</p>
+                    <br>
+                    <h3 id="judge">結果を見て、直して、決める</h3>
+                    <p>AIに手伝ってもらった結果が合っているかを見て、直して、出すかどうかを決める力です。</p>
+                    <p>そのためには、土台になる知識と経験が要ります。</p>
+                    <p>結果を見分けられないと、判断はできません。</p>
+                    <br>
+                    <p>面接の練習でも、似た場面があります。</p>
+                    <p>AIに作らせた自己PRを、そのまま覚えて臨む人が増えています。</p>
+                    <p>でも、自分の言葉でない文章は、途中で言葉に詰まると、そこから立て直せません。</p>
+                    <p>AIが出したものを「おかしい」と気づけるかどうか。</p>
+                    <p>そして、自分の言葉に直せるかどうか。</p>
+                    <p>ここで差が出ます。</p>
+                    <br>
+                    <h3 id="people">目の前の相手に合わせて動く</h3>
+                    <p>相手の状態を見て、言い方や進め方を変える力です。</p>
+                    <p>相手が分かっていない顔をしていたら、言い方を変える。</p>
+                    <p>急いでいる人には、結論から話す。</p>
+                    <p>こうした動きは、相手を見ていないとできません。</p>
+                    <p>仕事の多くは、人の相手をすることでもあります。</p>
+                    <p>ここは、ファイルには書けない部分でした。</p>
+                    <br>
+                    <h3 id="create">手順を「作れる」ことも力になる</h3>
+                    <p>自分の仕事を順番に言葉にして、手順にまとめられる力です。</p>
+                    <p>この力がある人は、AIへの指示もできますし、仕事の無駄に気づいて直すこともできます。</p>
+                    <p>手順を書き出すと、「この確認は要るのか」「この順番でいいのか」が見えてきます。</p>
+                    <p>書き出す作業そのものが、仕事の見直しになります。</p>
+                    <p>AIに何を聞いて、人に何を聞くか、という分け方の話は、<a href="column-ai-ask-ai-or-person.html">AIに聞くか人に聞くかの記事</a>でも書きました。</p>
+                    <br>
+                    <p>就職を目指している方へ、お伝えしたいことがあります。</p>
+                    <p>パソコンの基本操作やタイピングを学ぶことは、この「土台づくり」です。</p>
+                    <p>AIに手伝ってもらう時代でも、操作ができて、出てきたものを見分けられる人のほうが、AIを使いこなせます。</p>
+                    <p>キーボードが打てれば、AIへの指示も、考えを止めずに入力できます。</p>
+                    <p>基本を学ぶことは、遠回りではありません。</p>
+                    <br>
+                    <p>まず自分の入力の力を知りたい方は、<a href="hub-typing.html">タイピング練習・上達ガイド</a>から、<a href="play.html?cat=test_5min">5分間タイピングテスト</a>で現在地を確認できます。</p>
+                    <p>面接で聞かれやすいポイントは、<a href="column-interview.html">面接のタイピングテスト対策の記事</a>にまとめています。</p>
+
+                    <div class="instructor-advice instructor-advice--ai">
+                        <b>💡 講師のアドバイス：不安になったら、仕事を2つに分けてみてください</b><br>
+                        <p style="margin-top: 10px;">「手順で言える部分」と「その場で判断している部分」です。</p>
+                        <p>後者が、あなたの仕事の核です。</p>
+                        <p>面接で自分の仕事を説明するときも、この分け方がそのまま使えます。</p>
+                    </div>
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-laptop.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 id="faq">よくある質問</h2>
+                    <div class="faq-box">
+                        <div class="faq-list-item">
+                            <div class="faq-q">仕事の手順をマニュアルにしたら、AIに代わられてしまいますか？</div>
+                            <div class="faq-a">
+                                <p>手順の部分は、AIが手伝えるようになります。ただ、マニュアルに書けるのは「いつもの決まり」までです。その場の判断や、相手に合わせた動きは残ります。手順を書き出せること自体、仕事が整理されている証拠でもあります。</p>
+                            </div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">Markdown（マークダウン）は、覚えないといけませんか？</div>
+                            <div class="faq-a">
+                                <p>一般の仕事で、今すぐ必須というものではありません。AIへの指示書は、普通の文章でも書けます。形式よりも、自分の仕事を順番に言葉にできることのほうが大事です。</p>
+                            </div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">AIに仕事を頼むのが上手な人は、何が違うのですか？</div>
+                            <div class="faq-a">
+                                <p>自分の仕事を、順番に言葉にできる人です。手順を書き出せる人は、AIへの指示も具体的にできます。逆に、手順が頭の中だけにあると、AIにも人にも伝えられません。</p>
+                            </div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">AIが広がると、パソコンの勉強は無駄になりますか？</div>
+                            <div class="faq-a">
+                                <p>なりません。AIの答えが合っているかを見分けるには、土台の操作と知識が要ります。基本ができる人ほど、AIを仕事に使えます。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h2 class="section-title--summary">まとめ｜手順はAIへ、判断は人に残る</h2>
+                    <div class="summary-box">
+                        <p>「AIに仕事を奪われる」という言葉を、私自身の仕事の進め方から見てきました。</p>
+                        <ul>
+                            <li>AIは、ファイルに書かれた指示書を読んで動くようになってきた</li>
+                            <li>手順にできる仕事はAIが得意で、手伝ってもらえる</li>
+                            <li>手順だけの仕事は減る可能性があり、手順の外を持つことが大事</li>
+                            <li>判断と、相手を見て動く部分は、書いても残りやすい</li>
+                            <li>土台の基本と、手順を言葉にする力が大事になる</li>
+                        </ul>
+                        <p>言い過ぎな言葉に振り回される必要はありません。自分の仕事の、どこが手順で、どこが判断かを知っておくことが、これからの助けになります。</p>
+                    </div>
+
+                    <h2>この記事について</h2>
+                    <p>この記事は、パソコン講師としての指導経験と、私自身の仕事の進め方をもとに書いています。</p>
+                    <p>私の仕事では、記事づくりのルールや確認手順をファイルにまとめ、AIに準備や整理を手伝ってもらう形をとっています。</p>
+                    <p>その実体験から感じたことを書きました。</p>
+                    <p>この記事の問いは、AIの話題の中で見かけた「手順を書けたら、AIに代わられる」という言い方から来ています。特定の企業やサービスの見解ではありません。</p>
+                    <p>AIの仕様や使い方は変わっていくため、最新の情報は各サービスの公式案内でご確認ください。</p>
+
+                </div>
+
+                    <div class="article-footer-nav">
+                        <p class="article-footer-nav__text">AIの使い方の全体像は、こちらから</p>
+                        <div class="summary-nav">
+                            <a href="ai-tools.html" class="btn-main">生成AIの使い方へ</a>
+                            <a href="hub-ai.html" class="summary-btn">生成AIガイドへ</a>
+                            <a href="./" class="summary-btn">ホームへ戻る</a>
+                        </div>
+                    </div>
+
+                </div>
+            </article>
+        </main>
+
+        <footer>
+            <div class="footer-links">
+                <a href="privacy.html">プライバシーポリシー</a>
+                <a href="contact.html">お問い合わせ</a>
+                <a href="about.html">運営者情報</a>
+            </div>
+            <p>&copy; 2026 ぱそトレ！ Produced by miitype - All Rights Reserved.</p>
+        </footer>
+    </div>
+    <a href="#" id="back-to-top" class="back-to-top">↑</a>
+    <script src="js/main.js"></script>
+</body>
+</html>
