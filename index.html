@@ -101,9 +101,9 @@
 
                 <!-- アクションエリア：1024pxの画像キャンバスに対し px で物理配置 -->
                 <div class="index-hero__action-area">
-                    <a href="play.html" class="hero-cta-btn">
+                    <a href="play.html" class="hero-cta-btn" aria-label="タイピング練習を始める">
                         <span class="hero-cta-btn__icon">⌨</span>
-                        <span class="hero-cta-btn__text">タイピング練習を始める</span>
+                        <span class="hero-cta-btn__text" aria-hidden="true"><span class="cta-char">タ</span><span class="cta-char">イ</span><span class="cta-char">ピ</span><span class="cta-char">ン</span><span class="cta-char">グ</span><span class="cta-char">練</span><span class="cta-char">習</span><span class="cta-char">を</span><span class="cta-char">始</span><span class="cta-char">め</span><span class="cta-char">る</span></span>
                         <span class="hero-cta-btn__arrow">→</span>
                     </a>
                     
@@ -114,6 +114,15 @@
                     </div>
                 </div>
             </section>
+
+            <!-- スマホ用CTA：ヒーロー内のボタンはスマホ幅で非表示になるため、ヒーロー直下にスマホ用のボタンを出す。練習はスマホではできないので、文言とリンク先はタイピングガイドへ変更 -->
+            <div class="index-mobile-cta">
+                <a href="hub-typing.html" class="hero-cta-btn" aria-label="タイピングの基本から学ぶ">
+                    <span class="hero-cta-btn__icon">⌨</span>
+                    <span class="hero-cta-btn__text" aria-hidden="true"><span class="cta-char">タ</span><span class="cta-char">イ</span><span class="cta-char">ピ</span><span class="cta-char">ン</span><span class="cta-char">グ</span><span class="cta-char">の</span><span class="cta-char">基</span><span class="cta-char">本</span><span class="cta-char">か</span><span class="cta-char">ら</span><span class="cta-char">学</span><span class="cta-char">ぶ</span></span>
+                    <span class="hero-cta-btn__arrow">→</span>
+                </a>
+            </div>
 
             <!-- News1件目を自動抽出するお知らせバー -->
             <div id="new-article-announce" class="new-article-announce hidden"></div>
@@ -130,6 +139,30 @@
                         <span style="font-size: 0.9rem; font-weight: 800; color: #2c3e50;"><span style="color:var(--accent); margin-right:5px;">✔</span>実務で使えるスキルが身につく</span>
                         <span style="font-size: 0.9rem; font-weight: 800; color: #2c3e50;"><span style="color:var(--accent); margin-right:5px;">✔</span>就職・転職・仕事で役立つAI活用</span>
                     </div>
+                </div>
+            </section>
+
+            <hr class="section-divider">
+
+                        <!-- はじめての方へ：進む順番の案内 -->
+            <section class="section-container">
+                <h2 class="section-title" style="margin-bottom: 5px; border-bottom-style: none;">はじめての方へ</h2>
+                <p style="text-align: left; font-size: 0.95rem; font-weight: 800; color: #94a3b8; margin-top: 0px; margin-right: 0px; margin-bottom: 25px; margin-left: 0px;">
+                    まずはこの順番で進めるのがおすすめです。登録は不要で、すべて無料です。
+                </p>
+                <div class="quick-custom-grid">
+                    <a href="test.html" class="q-card q-card--step">
+                        <span class="q-title"><span class="step-badge">STEP 1</span>まず、今の実力を測る</span>
+                        <span class="q-sub">5分間タイピングテストで、打てる文字数と正確さを確認できます <span class="q-arrow">→</span></span>
+                    </a>
+                    <a href="play.html" class="q-card q-card--step">
+                        <span class="q-title"><span class="step-badge">STEP 2</span>練習する</span>
+                        <span class="q-sub">自分に合ったコースで、タイピングを練習できます <span class="q-arrow">→</span></span>
+                    </a>
+                    <a href="#purpose" class="q-card q-card--wide q-card--step">
+                        <span class="q-title"><span class="step-badge">STEP 3</span>読んで学ぶ</span>
+                        <span class="q-sub">タイピング・パソコン操作・生成AI・就職の記事を、今の悩みから探せます <span class="q-arrow">→</span></span>
+                    </a>
                 </div>
             </section>
 
