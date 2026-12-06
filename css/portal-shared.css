@@ -3422,3 +3422,6 @@ body.portal-page article.static-page .hub-article-h2::after {
     margin-left: 0px !important;
     line-height: 1.4 !important;
 }
+/* --- トップ改修（2026-12-06）：「はじめての方へ」ステップカード用 --- */
+.q-card--step::before { background-color: #1a365d; }
+.step-badge { display: inline-block; background-color: #1a365d; color: #ffffff; font-size: 0.72rem; font-weight: 900; padding: 3px 9px; border-radius: 999px; margin-right: 9px; vertical-align: 2px; letter-spacing: 0.04em; }
