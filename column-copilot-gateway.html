@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CopilotとChatGPTの違いは何か｜中身は同じ系統なのに、窓口が別にある理由｜ぱそトレ！</title>
+    <meta name="description" content="CopilotとChatGPTは、何が違うのか。中身は同じ系統のAIなのに、なぜ別の窓口が用意されているのか。現役パソコン講師が、エンジンと運転席のたとえで、AIの「入口」の話を初心者向けに解説します。">
+    <meta property="og:image" content="https://miitype.com/img/og-image.jpg">
+    <link rel="canonical" href="https://miitype.com/column-copilot-gateway.html">
+    <link rel="icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Roboto+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+    <!-- アドセンス -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6634013670088700" crossorigin="anonymous"></script>
+
+    <!-- 管理者除外スクリプト -->
+    <script>
+        if (localStorage.getItem('pasotore_admin') === 'true') {
+            window['ga-disable-G-KWS4RPPBVV'] = true;
+            console.log("【ぱそトレ！管理者モード】GA4計測は現在オフになっています。");
+        }
+    </script>
+     
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWS4RPPBVV"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-KWS4RPPBVV');
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/portal-shared.css">
+</head>
+<body class="portal-page">
+    <div id="app">
+        <!-- 統合ヘッダー -->
+        <header>
+            <div class="header-inner">
+                <a href="./" class="header-logo-link">
+                    <img src="img/logo.png" alt="ぱそトレ！" class="header-logo-img">
+                </a>
+                <nav class="header-nav">
+                    <div class="nav-grid">
+                        <a href="./" class="nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                        <a href="hub-typing.html" class="nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                        <a href="hub-pcskills.html" class="nav-item"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                        <a href="hub-ai.html" class="nav-item active"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                        <a href="hub-career.html" class="nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                        <a href="hub-column.html" class="nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                    </div>
+                    <button class="mobile-menu-trigger" id="mobile-menu-btn">
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="menu-label">メニュー</span>
+                    </button>
+                </nav>
+            </div>
+
+            <div class="mobile-nav-overlay" id="mobile-menu-overlay">
+                <button class="menu-close-btn" id="menu-close-btn">×</button>
+                <div class="mobile-nav-grid">
+                    <a href="./" class="mobile-nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                    <a href="hub-typing.html" class="mobile-nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                    <a href="hub-pcskills.html" class="mobile-nav-item"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                    <a href="hub-ai.html" class="mobile-nav-item active"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                    <a href="hub-career.html" class="mobile-nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                    <a href="hub-column.html" class="mobile-nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                </div>
+            </div>
+        </header>
+
+        <main class="portal-main">
+            <article class="static-page">
+                <nav class="breadcrumb" id="dynamic-breadcrumb"></nav>
+
+                <h1 class="page-title">CopilotとChatGPTの違いは何か｜中身は同じ系統なのに、窓口が別にある理由</h1>
+                <p class="page-subtitle">違いは「性能」ではなく「場所」です</p>
+
+                <div class="content-body">
+
+                <div class="article-body">
+                    <p>AIといえばChatGPT、という人は多いはずです。</p>
+                    <p>ところが、会社で使うAIは「Copilot」という名前だったりします。</p>
+                    <p>就職や転職の準備でAIを調べ始めた人も、名前の多さに戸惑うところです。</p>
+                    <p>「これ、ChatGPTと何が違うの？」</p>
+                    <br>
+                    <p>実は、中身のAIは同じ系統です。</p>
+                    <p>それなのにMicrosoftは、ChatGPTをそのまま使わせず、Copilotという別の窓口を用意しました。</p>
+                    <p>なぜなのか。</p>
+                    <br>
+                    <p>理由は、AIの性能競争とは別のところにあります。</p>
+                    <p><strong><span class="marker-yellow">争っているのは、中身ではなく「入口」です。</span></strong></p>
+                    <br>
+                    <p>この記事では、その入口をめぐる話を、車のたとえで整理します。</p>
+
+                    <div class="info-note-box">
+                        <strong class="note-title">目次</strong>
+                        <ul>
+                            <li><a href="#inside">中身のAIは、ChatGPTと「親戚」です</a></li>
+                            <li><a href="#seat">エンジンと運転席、という関係</a></li>
+                            <li><a href="#reason">なぜMicrosoftは、入口を他社に任せないのか</a>
+                                <ul>
+                                    <li><a href="#reason-risk">1社のAIに依存する危うさ</a></li>
+                                    <li><a href="#reason-safe">会社が安心して入れられる形にするため</a></li>
+                                    <li><a href="#reason-company">会社が、社員の入口を決めたがる理由</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#browser">昔の「ブラウザ戦争」と同じ構図</a></li>
+                            <li><a href="#others">入口を持っているのは、Microsoftだけではない</a></li>
+                            <li><a href="#beginner">初心者は、何を覚えればいいか</a></li>
+                            <li><a href="#next">慣れてきたら、AIの違いを知る</a></li>
+                            <li><a href="#faq">よくある質問</a></li>
+                        </ul>
+                    </div>
+
+                    <h2 id="inside">中身のAIは、ChatGPTと「親戚」です</h2>
+                    <p>Copilotの回答を作っているのは、主にOpenAIのGPT系のAIです。</p>
+                    <p>ChatGPTも、同じGPT系で動いています。</p>
+                    <p>兄弟のような関係、と捉えると分かりやすいです。</p>
+                    <p>最近は、画面によってClaudeなど、別の会社のAIを選べる場面も出てきました。</p>
+                    <p>中身は、1社のAIに固定されなくなってきています。</p>
+                    <p>もともとMicrosoftは、OpenAIに大規模な出資をしてきた、深い提携関係にあります。</p>
+                    <p>それほど近い関係でも、自前の窓口は別に作る。</p>
+                    <p>ここに、入口へのこだわりが見えます。</p>
+                    <br>
+                    <p>では、同じ質問をすれば、ChatGPTとCopilotで同じ答えが返るのでしょうか。</p>
+                    <p>同じとは限りません。</p>
+                    <p>モデルの世代、検索を使うかどうか、会社のデータを参照するかどうかで、答えは変わります。</p>
+                    <p>エンジンが同じ系統でも、入口が違えば、出てくるものは違うのです。</p>
+                    <p>窓口と中身を分けておくと、新しいAIが出たときに、中身だけを取り替えることができます。</p>
+                    <p>Copilotで複数のモデルを選べる形になっているのは、その表れです。</p>
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-laptop.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 id="seat">エンジンと運転席、という関係</h2>
+                    <p>車にたとえると、GPTやClaudeは「エンジン」です。</p>
+                    <p>Copilotは、ハンドルやメーターのある「運転席」にあたります。</p>
+                    <p>車を使う人は、エンジン単体を使いたいのではありません。</p>
+                    <p>運転席に座って、目的地へ行くことが目的です。</p>
+                    <br>
+                    <p>AIも同じです。</p>
+                    <p>使う人が毎日触るのは、モデルの名前ではなく、開く画面のほうです。</p>
+                    <br>
+                    <p><strong><span class="marker-yellow">どのAIを使うかより、どこから使うか。</span></strong></p>
+                    <br>
+                    <p>運転席には、エンジン以外のものも付いています。</p>
+                    <p>鍵（ログイン）、利用のルール、会社のデータとの接続です。</p>
+                    <p>エンジンが同じでも、運転席が違えば、別の「車」になります。</p>
+                    <p>入口が違えば、体験も変わります。</p>
+                    <p>ChatGPTは、質問を持っていく場所です。</p>
+                    <p>Copilotは、WordやExcelなど、仕事をしている場所そのものにいます。</p>
+                    <p>わざわざ質問しに行かなくていい。この「いる場所」の違いが、入口の価値です。</p>
+                    <p>Microsoftが大事にしているのは、この「開く場所」です。</p>
+                    <p>だからこそ、入口の画面や置き場所は、少しずつ変わり続けています。</p>
+                    <p>使う側からすると「また変わった」と感じる変化の多くは、この入口の整備です。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/AI/column-copilot-gateway-seat.jpg" alt="使う人から入口のCopilot（運転席）を経て、中身のGPT・Claude（エンジン）へつながる関係を示した図" width="1200" height="560" loading="lazy">
+                        <p class="small-text">▲ 入口（運転席）と中身（エンジン）の関係</p>
+                    </div>
+
+                    <h2 id="reason">なぜMicrosoftは、入口を他社に任せないのか</h2>
+                    <p>理由は、大きく2つあります。</p>
+                    <br>
+                    <h3 id="reason-risk">1社のAIに依存する危うさ</h3>
+                    <p>もし入口の中身が、OpenAIのChatGPTだけだったとします。</p>
+                    <p>その場合、料金の変更も、提携の方針も、サービスの変更も、すべて相手の都合で決まります。</p>
+                    <p>自分の会社の製品の運命を、他社の判断に委ねる形です。</p>
+                    <p>大きな企業ほど、この形は避けたいところです。</p>
+                    <p>実際に、AIの料金や提供の条件は、この数年で何度も変わってきました。</p>
+                    <p>評判のよいAIも、モデルが新しくなるたびに入れ替わってきました。</p>
+                    <p>中身を入れ替えられる窓口を持てば、どのAIが伸びても、入口は自分たちのものとして残ります。</p>
+                    <br>
+                    <h3 id="reason-safe">会社が安心して入れられる形にするため</h3>
+                    <p>会社の仕事で使う入口には、もう1つ条件があります。</p>
+                    <p>入力した内容が、AIの学習に使われないことです。</p>
+                    <p>会社のCopilotには「エンタープライズデータ保護」という仕組みがあり、入力した内容や回答が、AIの基礎モデルの学習には使われない決まりになっています（<a href="https://learn.microsoft.com/ja-jp/copilot/plan/enterprise-data-protection" target="_blank" rel="noopener">Microsoft Learn：エンタープライズデータ保護</a>）。</p>
+                    <p>契約や管理の窓口も、会社はMicrosoftに一本化できます。</p>
+                    <p>社員が個人のChatGPTを、そのまま仕事に使うのとは、ここが違います。</p>
+                    <br>
+                    <h3 id="reason-company">会社が、社員の入口を決めたがる理由</h3>
+                    <p>視点を変えると、会社側にも入口を決める理由があります。</p>
+                    <p>社員がそれぞれバラバラのAIを使えば、データの守り方もバラバラになります。</p>
+                    <p>どのAIに、会社の何を入れてよいのか。</p>
+                    <p>それを会社が管理するには、入口を統一するのが確実です。</p>
+                    <p>入社すると、使うAIが最初から決まっている会社が多いのは、このためです。</p>
+                    <p>配られたCopilotは、「会社が決めた入口」なのだ、と捉えると分かりやすいです。</p>
+                    <p>入口を決めることは、社員を縛るためだけではありません。</p>
+                    <p>守り方の決まった場所で、安心して使えるようにするためでもあります。</p>
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-memo.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 id="browser">昔の「ブラウザ戦争」と同じ構図</h2>
+                    <p>インターネットの初期にも、同じ争いがありました。</p>
+                    <p>Internet Explorer、Chrome、Firefoxといったブラウザが競っていた時代です。</p>
+                    <p>あのとき大事だったのは、「どのサイトを見るか」ではありませんでした。</p>
+                    <br>
+                    <p><strong><span class="marker-yellow">どのブラウザを最初に開くか、でした。</span></strong></p>
+                    <br>
+                    <p>最初に開く場所が決まれば、その先の使い方も、そこを中心に回っていきます。</p>
+                    <p>検索の入口を思い出してください。</p>
+                    <p>昔はYahoo!を開く人が多く、今はGoogleが中心です。</p>
+                    <p>入口には、人が集まり、お金も集まります。</p>
+                    <p>だから各社は、入口の座を譲りません。</p>
+                    <p>スマホでも同じです。最初から入っているアプリが、結局いちばん使われます。</p>
+                    <p>入口とは、「最初からそこにある場所」のことです。</p>
+                    <p>そして、入口の主役はずっと同じではありません。</p>
+                    <p>Yahoo!からGoogleへ移ったように、時代で入れ替わります。</p>
+                    <p>面白いのは、今のYahoo! JAPANの検索の中身が、Googleのエンジンだということです。</p>
+                    <p>2010年から、Yahoo!は検索の仕組みをGoogleから借りています。</p>
+                    <p>入口はYahoo!、中身はGoogle。</p>
+                    <p>入口と中身が分かれている、身近な実例です。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/AI/column-copilot-gateway-search.jpg" alt="検索の入口がYahoo!からGoogleへ移ったことと、今のYahoo! JAPANの検索の中身がGoogleのエンジンであることを示した図" width="1200" height="640" loading="lazy">
+                        <p class="small-text">▲ 検索の入口の移り変わりと、Yahoo!の中身</p>
+                    </div>
+                    <p>今の入口の争いは、その途中の風景です。</p>
+                    <p>AIでも、同じことが起き始めています。</p>
+                    <p>各社が競っているのは、モデルの賢さだけではありません。</p>
+                    <p>「AIを使うとき、最初に開く場所」をめぐる争いです。</p>
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-coffee-orange.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 id="others">入口を持っているのは、Microsoftだけではない</h2>
+                    <p>同じ動きは、他の会社にもあります。</p>
+                    <p>Googleは、検索の入口にGeminiを組み込み始めています。</p>
+                    <p>Appleは、iPhoneの中に「Apple Intelligence」というAIを入れ始めています。</p>
+                    <p>どの会社も、自分の「いつもの場所」からAIを使ってもらいたいのです。</p>
+                    <p>日本では、LINEヤフーが「Agent i」というAIを、LINEやYahoo! JAPANの中に入れ始めています。</p>
+                    <br>
+                    <p>新しいスマホを買うと、最初から各社のアプリやAIが入っています。</p>
+                    <p>あれも、入口の陣取りの1つです。</p>
+                    <p>新しいAIの名前を聞くたびに、入口が増えていくように感じるのは、このためです。</p>
+                    <p>実際は、各社が「自分の入口に来てほしい」と競っているだけです。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/AI/column-copilot-gateway-entrances.jpg" alt="MicrosoftのCopilot、GoogleのGemini、AppleのApple Intelligence、LINEヤフーのAgent iという、各社が持つAIの入口を並べた図" width="1200" height="660" loading="lazy">
+                        <p class="small-text">▲ 各社が持つ、それぞれの入口</p>
+                    </div>
+                    <p>使う側は、その全部に応えなくて大丈夫です。</p>
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-chat.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 id="beginner">初心者は、何を覚えればいいか</h2>
+                    <p>ここまでの話は企業の戦略ですが、使う側の私たちにも関係があります。</p>
+                    <p>結論は、むしろ気が楽になる話です。</p>
+                    <br>
+                    <p>1つ目。モデルの名前を、全部追いかける必要はありません。</p>
+                    <p>GPT、Claude、Gemini。中身はこれからも入れ替わり、名前も増えていきます。</p>
+                    <p>入口が1つ決まっていれば、中身が賢くなる恩恵は、その入口から受けられます。</p>
+                    <br>
+                    <p>2つ目。自分の「入口」を、1つ決めることです。</p>
+                    <p>会社の仕事なら、会社が用意したAI。個人の調べものなら、自分が毎日開くAI。</p>
+                    <p>あちこち渡り歩くより、1つの入口に慣れるほうが、仕事は速くなります。</p>
+                    <br>
+                    <p>3つ目。大事なのは、入口の先で何をするかです。</p>
+                    <p>入口がどこであっても、頼み方の基本は変わりません。</p>
+                    <p>大きな仕事をそのまま投げず、小さく分けて頼む。この頼み方は、どのAIでも使えます。</p>
+                    <p>入口の先の使い方の一例として、Copilotでの仕事の頼み方を<a href="column-copilot-work-use.html">別の記事</a>に書いています。</p>
+                    <div class="info-note-box">
+                        <strong class="note-title">入口を決める目安</strong>
+                        <ul>
+                            <li>仕事で使うなら、会社が用意した入口（データの守り方の決まりがあるため）</li>
+                            <li>個人で使うなら、自分が毎日開くアプリの中にある入口</li>
+                            <li>どの入口でも、頼み方の基本は同じ。特定のサービスでなければならないことはない</li>
+                        </ul>
+                    </div>
+                    <div class="instructor-advice instructor-advice--ai">
+                        <p><b>💡 講師からのアドバイス：新しいAIのニュースを見たら、「中身が新しくなった話か、入口の話か」で分けてみてください</b><br>
+                        入口の話は、自分の使う場所が変わる話です。中身の話は、放っておいても、やがて自分の入口に届きます。追いかけるのは、入口の話だけで十分です。</p>
+                    </div>
+                    <p>たとえば、ニュースの見出しで分けてみます。</p>
+                    <p>「新しいAIモデルが発表された」は、中身の話です。</p>
+                    <p>「スマホにAIが標準で入るようになった」は、入口の話です。</p>
+                    <p>自分の使う場所に関係するのは、入口の話のほうです。</p>
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-bulb.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 id="next">慣れてきたら、AIの違いを知る</h2>
+                    <p>入口を1つに決めるのは、あくまで最初の段階の話です。</p>
+                    <p>慣れてきたら、次に大事になるのが、複数のAIの違いを知ることです。</p>
+                    <p>AIごとに、得意なことが違います。</p>
+                    <p>文章を作るのが得意なもの。調べものが速いもの。表やデータの分析が得意なもの。</p>
+                    <p>答え方の癖も、それぞれ違います。</p>
+                    <br>
+                    <p>違いが分かると、「この仕事は、こちらのAI」と使い分けられるようになります。</p>
+                    <p>違いを知ることは、入口を乗り換えることとは違います。</p>
+                    <p>今の入口のままでも、他のAIを試すことはできます。</p>
+                    <p>入口を増やすのではなく、道具の選び方が増える、という感覚です。</p>
+                    <br>
+                    <p>順番が大事です。</p>
+                    <p>最初から違いを追いかけると、迷って手が止まります。</p>
+                    <p>まず1つの入口に慣れる。違いを知るのは、そのあとで十分です。</p>
+                    <p>AIごとの違いと選び方は、<a href="ai-tools.html">AIツールの使い分けの記事</a>で整理しました。</p>
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-magnifier.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 id="faq">よくある質問</h2>
+                    <div class="faq-box">
+                        <div class="faq-list-item">
+                            <div class="faq-q">CopilotとChatGPTは、どちらのほうが賢いのですか？</div>
+                            <div class="faq-a">
+                                <p>中身は同じ系統のAIで、時期や画面によって入れ替わります。賢さで比べるより、「会社のデータとつながる入口か」「自分が毎日開く入口か」という違いで捉えると、分かりやすいです。中身を取り替える自由も、入口を持っている側に残ります。</p>
+                            </div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">ChatGPTを直接使ったほうが、新しいAIを早く使えますか？</div>
+                            <div class="faq-a">
+                                <p>そういう場合はあります。新しいモデルは、作った会社のサービスに先に届くことがあります。ただし会社の仕事では、データの守り方の決まっている、会社の入口を使うのが原則です。</p>
+                            </div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">無料のChatGPTだけでは、ダメなのですか？</div>
+                            <div class="faq-a">
+                                <p>ダメではありません。これは入口の違いの話で、優劣の話ではないからです。個人の調べものや文章の相談なら、無料のChatGPTでも十分に使えます。会社の仕事に使うときだけ、会社の入口の決まりに従ってください。</p>
+                            </div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">これからAIの入口は、1つに決まってしまいますか？</div>
+                            <div class="faq-a">
+                                <p>決まりきってはいません。ブラウザでも、時代によって主役は入れ替わりました。使う側は「今の自分の入口」を決めて慣れるのが先で、入口が変わったら、そのときに乗り換えれば大丈夫です。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h2 class="section-title--summary">まとめ｜入口が決まれば、中身はついてくる</h2>
+                    <div class="summary-box">
+                        <p>この記事の要点です。</p>
+                        <ul>
+                            <li>Copilotの中身は、ChatGPTと同じ系統のAI</li>
+                            <li>Microsoftが作ったのは、中身ではなく「入口」</li>
+                            <li>入口を握れば、中身が入れ替わっても主導権は残る</li>
+                            <li>入口をめぐる争いは、Microsoft以外の会社でも起きている</li>
+                            <li>初心者は、モデルの名前より「自分の入口を1つ決める」ことが先</li>
+                            <li>慣れてきたら、AIごとの違いを知ると使い分けられる</li>
+                        </ul>
+                        <p>モデルの名前は、これからも増えていきます。迷ったら、自分の入口に戻ってください。</p>
+                    </div>
+
+                    <h2>この記事について</h2>
+                    <p>この記事は、パソコン講師としての指導経験をもとに、CopilotとChatGPTの関係を、初心者向けに整理したものです。</p>
+                    <p>企業戦略の部分は、公開されている各社の動きから読み取れる構図として書いています。</p>
+                    <p>AIのモデルや機能は変更されることがあります。最新の情報は、各サービスの公式案内でご確認ください。</p>
+                    <p>特定の企業やサービスの講座・提案を紹介する記事ではありません。</p>
+
+
+                </div>
+
+                    <div class="article-footer-nav">
+                        <p class="article-footer-nav__text">AIの使い方の全体像は、こちらから</p>
+                        <div class="summary-nav">
+                            <a href="ai-tools.html" class="btn-main">生成AIの使い方へ</a>
+                            <a href="hub-ai.html" class="summary-btn">生成AIガイドへ</a>
+                            <a href="./" class="summary-btn">ホームへ戻る</a>
+                        </div>
+                    </div>
+
+                </div>
+            </article>
+        </main>
+
+        <footer>
+            <div class="footer-links">
+                <a href="privacy.html">プライバシーポリシー</a>
+                <a href="contact.html">お問い合わせ</a>
+                <a href="about.html">運営者情報</a>
+            </div>
+            <p>&copy; 2026 ぱそトレ！ Produced by miitype - All Rights Reserved.</p>
+        </footer>
+    </div>
+    <a href="#" id="back-to-top" class="back-to-top">↑</a>
+    <script src="js/main.js"></script>
+</body>
+</html>
