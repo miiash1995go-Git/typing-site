@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- 1. 主要エントリー -->
-  <url><loc>https://miitype.com/</loc><lastmod>2026-11-29</lastmod><priority>1.0</priority><!-- [INDEX] ホーム | none --></url>
+  <url><loc>https://miitype.com/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority><!-- [INDEX] ホーム | none --></url>
   <url><loc>https://miitype.com/play.html</loc><lastmod>2026-11-13</lastmod><priority>0.9</priority><!-- [INDEX] タイピング練習画面 | typing --></url>
   <url><loc>https://miitype.com/test.html</loc><lastmod>2026-10-22</lastmod><priority>0.8</priority><!-- [INDEX] 5分間タイピングテスト | typing --></url>
 
@@ -10,7 +10,7 @@
   <url><loc>https://miitype.com/hub-pcskills.html</loc><lastmod>2026-10-05</lastmod><priority>0.9</priority><!-- [INDEX] PCスキル基礎・実務ガイド | pcskills --></url>
   <url><loc>https://miitype.com/hub-ai.html</loc><lastmod>2026-11-28</lastmod><priority>0.9</priority><!-- [INDEX] 生成AI活用ガイド | ai --></url>
   <url><loc>https://miitype.com/hub-career.html</loc><lastmod>2026-11-23</lastmod><priority>0.9</priority><!-- [INDEX] 就職・転職支援ガイド | career --></url>
-  <url><loc>https://miitype.com/hub-column.html</loc><lastmod>2026-12-03</lastmod><priority>0.9</priority><!-- [INDEX] 現場コラム・知見集 | column --></url>
+  <url><loc>https://miitype.com/hub-column.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority><!-- [INDEX] 現場コラム・知見集 | column --></url>
 
   <!-- 3. タイピング記事 -->
   <url><loc>https://miitype.com/guide-typing.html</loc><lastmod>2026-10-07</lastmod><priority>0.8</priority><!-- [INDEX] タイピングの基本と上達のコツ｜ぱそトレ式の練習方法 | typing --></url>
@@ -72,6 +72,7 @@
   <url><loc>https://miitype.com/column-copilot-work-use.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority><!-- [INDEX] Copilotは『調べもの』だけではもったいない｜会社が求める本当の使い方 | ai --></url>
   <url><loc>https://miitype.com/column-copilot-gateway.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority><!-- [INDEX] CopilotとChatGPTの違いは何か｜中身は同じ系統なのに、窓口が別にある理由 | ai --></url>
   <url><loc>https://miitype.com/column-portal-ai.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority><!-- [INDEX] LINE・Yahoo!のAIが物足りない理由｜入口のAIと専用AIの違い | ai --></url>
+  <url><loc>https://miitype.com/column-how-to-ask.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority><!-- [INDEX] ビジネスでの質問の仕方｜「分かりました」で終わらせない聞き方のコツと例文 | column --></url>
 
 
 
