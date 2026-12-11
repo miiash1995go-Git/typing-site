@@ -1,0 +1,549 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordトラブル解決｜文字が消える？勝手に箇条書き？白紙ページが消えない？｜ぱそトレ！</title>
+    <meta name="description" content="Wordで打つと後ろの文字が消える、行頭に勝手に番号が付く、最後の白紙ページが消えない。3つの「勝手に変わった」を、見分け方と戻す順番で整理しました。現役パソコン講師が、応募書類を壊さず直すための確認の仕方まで書いています。">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Wordトラブル解決｜文字が消える？勝手に箇条書き？白紙ページが消えない？">
+    <meta property="og:description" content="Wordで打つと後ろの文字が消える、行頭に勝手に番号が付く、最後の白紙ページが消えない。3つの「勝手に変わった」を、見分け方と戻す順番で整理しました。現役パソコン講師が、応募書類を壊さず直すための確認の仕方まで書いています。">
+    <meta property="og:url" content="https://miitype.com/guide-word-auto-change-troubles.html">
+    <meta property="og:image" content="https://miitype.com/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://miitype.com/guide-word-auto-change-troubles.html">
+    <link rel="icon" href="favicon.ico">
+
+    <!-- 1. アドセンス（審査合格のための最重要武装） -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6634013670088700" crossorigin="anonymous"></script>
+
+    <!-- 2. 管理者除外スクリプト -->
+    <script>
+        if (localStorage.getItem('pasotore_admin') === 'true') {
+            window['ga-disable-G-KWS4RPPBVV'] = true;
+            console.log("【ぱそトレ！管理者モード】GA4計測はオフです。");
+        }
+    </script>
+
+    <!-- 3. Googleアナリティクス（GA4） -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWS4RPPBVV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-KWS4RPPBVV');
+    </script>
+
+    <!-- 4. CSS資産の同期（正典・非要約） -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/portal-shared.css">
+    <style>
+        /* v19.9.143 タイトル余白の最適化 */
+        body.portal-page article.static-page h1.page-title {
+            margin-top: 40px !important;
+            margin-right: 0px !important;
+            margin-bottom: 15px !important;
+            margin-left: 0px !important;
+        }
+
+        /* v19.9.153 テーブル専用調整：列幅を固定し縦伸びを防止 */
+        body.portal-page .content-body table.setup-table {
+            width: 100%;
+            table-layout: fixed;
+            border-collapse: separate;
+            margin-top: 30px;
+            margin-right: 0px;
+            margin-bottom: 30px;
+            margin-left: 0px;
+        }
+        body.portal-page .content-body table.setup-table th.col-item {
+            width: 160px;
+            background-color: #f1f5f9;
+            text-align: center;
+        }
+        body.portal-page .content-body table.setup-table th.row-label {
+            width: 160px;
+            background-color: #fcfcfc;
+            color: #2c3e50;
+            font-weight: 900;
+            text-align: center;
+            vertical-align: middle;
+            padding-top: 15px;
+            padding-right: 10px;
+            padding-bottom: 15px;
+            padding-left: 10px;
+            border-right-width: 1px;
+            border-right-style: solid;
+            border-right-color: #eeeeee;
+            line-height: 1.4;
+        }
+        body.portal-page .content-body table.setup-table td {
+            padding-top: 20px;
+            padding-right: 20px;
+            padding-bottom: 20px;
+            padding-left: 20px;
+            vertical-align: middle;
+            line-height: 1.8;
+            text-align: left;
+        }
+/* --- スマホ表示の最適化：表を完全に分解し、文字を自動改行させる --- */
+        @media (max-width: 768px) {
+            /* 1. 表の構造を強制解体し、ただの「箱」にする */
+            body.portal-page .content-body table.setup-table,
+            body.portal-page .content-body table.setup-table thead,
+            body.portal-page .content-body table.setup-table tbody,
+            body.portal-page .content-body table.setup-table tr,
+            body.portal-page .content-body table.setup-table th,
+            body.portal-page .content-body table.setup-table td {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                box-sizing: border-box !important;
+                /* 文字の突き抜けを防止する重要設定 */
+                white-space: normal !important; 
+                word-break: break-all !important;
+                overflow-wrap: break-word !important;
+            }
+
+            /* 2. PC用の横幅固定設定（table-layout）を物理的に解除 */
+            body.portal-page .content-body table.setup-table {
+                table-layout: auto !important;
+                border-top-style: none !important;
+                border-right-style: none !important;
+                border-bottom-style: none !important;
+                border-left-style: none !important;
+            }
+
+            /* 3. ヘッダーを非表示 */
+            body.portal-page .content-body table.setup-table thead {
+                display: none !important;
+            }
+
+            /* 4. 項目名ラベルの装飾 */
+            body.portal-page .content-body table.setup-table th.row-label {
+                background-color: #f1f5f9 !important;
+                border-top-width: 1px !important;
+                border-top-style: solid !important;
+                border-top-color: #e2e8f0 !important;
+                border-bottom-width: 1px !important;
+                border-bottom-style: solid !important;
+                border-bottom-color: #e2e8f0 !important;
+                padding-top: 15px !important;
+                padding-right: 15px !important;
+                padding-bottom: 15px !important;
+                padding-left: 15px !important;
+                text-align: left !important;
+                color: var(--primary) !important;
+            }
+            /* 項目名ラベル内の改行（brタグ）をスマホでは無効化して1行に戻す */
+            body.portal-page .content-body table.setup-table th.row-label br {
+                display: none !important;
+            }
+
+            /* 5. 説明文エリアの余白と改行の保証 */
+            body.portal-page .content-body table.setup-table td {
+                padding-top: 15px !important;
+                padding-right: 15px !important;
+                padding-bottom: 35px !important;
+                padding-left: 15px !important;
+                line-height: 1.7 !important;
+                background-color: #ffffff !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="portal-page">
+<div id="app">
+        <header>
+            <div class="header-inner">
+                <!-- 左：ロゴ（バッジ込み） -->
+                <a href="./" class="header-logo-link">
+                    <img src="img/logo.png" alt="ぱそトレ！" class="header-logo-img">
+                </a>
+
+                <!-- 右：ナビ -->
+                <nav class="header-nav">
+                    <div class="nav-grid">
+                        <!-- 上段3つ -->
+                        <a href="./" class="nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                        <a href="hub-typing.html" class="nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                        <a href="hub-pcskills.html" class="nav-item active"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                        <!-- 下段3つ -->
+                        <a href="hub-ai.html" class="nav-item"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                        <a href="hub-career.html" class="nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                        <a href="hub-column.html" class="nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                    </div>
+
+                    <!-- スマホ用メニューボタン：ハンバーガー ＋ メニューラベル -->
+                    <button class="mobile-menu-trigger" id="mobile-menu-btn">
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="menu-label">メニュー</span>
+                    </button>
+                </nav>
+            </div>
+
+            <!-- スマホ全画面メニュー本体：初期状態はCSSで非表示 -->
+            <div class="mobile-nav-overlay" id="mobile-menu-overlay">
+                <button class="menu-close-btn" id="menu-close-btn">×</button>
+                <div class="mobile-nav-grid">
+                    <a href="./" class="mobile-nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                    <a href="hub-typing.html" class="mobile-nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                    <a href="hub-pcskills.html" class="mobile-nav-item active"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                    <a href="hub-ai.html" class="mobile-nav-item"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                    <a href="hub-career.html" class="mobile-nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                    <a href="hub-column.html" class="mobile-nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                </div>
+            </div>
+        </header>
+
+        <main class="portal-main">
+            <article class="static-page"><nav class="breadcrumb" id="dynamic-breadcrumb"></nav>
+
+                <h1 class="page-title">Wordトラブル解決｜文字が消える？勝手に箇条書き？白紙ページが消えない？</h1>
+                <p class="page-subtitle">壊れていません。戻せます</p>
+
+                <div class="content-body">
+                    <div class="article-body">
+                    <p>履歴書や職務経歴書を直しているときに、こんなことが起きます。</p>
+                    <p>文字を打つと、後ろの文字が1字ずつ消えていく。</p>
+                    <p>行の頭に、頼んでいない番号や「・」が勝手に付く。</p>
+                    <p>最後に白紙のページが残って、どうしても消えない。</p>
+                    <br>
+                    <p>どれも「Wordが壊れた」と感じやすい場面です。</p>
+                    <p>ですが、実際は壊れていません。</p>
+                    <br>
+                    <p><strong><span class="marker-yellow">Wordは、設定と記号の通りに動いているだけです。</span></strong></p>
+                    <br>
+                    <p>この記事では、3つの症状それぞれについて、見分け方と戻す順番を整理します。</p>
+                    <p>文書を直している最中の方は、目次から自分の症状の節へ跳んでください。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Word/guide-word-auto-change-troubles-symptoms.jpg" alt="「打つと文字が消える」「勝手に箇条書きになる」「白紙ページが消えない」というWordの3つの症状を表したイメージ図" width="1200" height="466" loading="lazy">
+                        <p class="small-text">▲ Wordが「勝手に変わった」と感じる3つの場面（イメージ図）</p>
+                    </div>
+                    <div class="info-note-box">
+                        <strong class="note-title">目次</strong>
+                        <ul>
+                            <li><a href="#common">まず共通の作法｜編集記号を表示してから直す</a></li>
+                            <li><a href="#overwrite">打つと後ろの文字が消えるとき｜上書きモード</a>
+                                <ul>
+                                    <li><a href="#overwrite-check">見分け方</a></li>
+                                    <li><a href="#overwrite-fix">戻し方</a></li>
+                                    <li><a href="#overwrite-prevent">二度と起きないようにする</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#autolist">勝手に箇条書き・段落番号になるとき</a>
+                                <ul>
+                                    <li><a href="#autolist-now">その場だけ止める</a></li>
+                                    <li><a href="#autolist-setting">設定で止める</a></li>
+                                    <li><a href="#autolist-manual">手で打った記号とのケンカ</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#blankpage">最後の白紙ページが消えないとき</a>
+                                <ul>
+                                    <li><a href="#blankpage-cause">原因は、残っている記号</a></li>
+                                    <li><a href="#blankpage-fix">直し方</a></li>
+                                    <li><a href="#blankpage-resume">職務経歴書のページの収め方</a></li>
+                                    <li><a href="#blankpage-check">提出前の確認順</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#opinion">「勝手に変わる」はWordの仕事のうち</a></li>
+                            <li><a href="#faq">よくある質問</a></li>
+                        </ul>
+                    </div>
+
+                    <h2 id="common">まず共通の作法｜編集記号を表示してから直す</h2>
+                    <p>3つの症状に共通する、最初の作法があります。</p>
+                    <p>直す前に、編集記号を表示することです。</p>
+                    <br>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">1. 「ホーム」タブを開きます。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">2. 「段落」グループの右上にある、矢印が2つ向かい合ったボタン（編集記号の表示/非表示）を押します。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">3. 改ページやセクション区切りなど、普段は見えない記号が表示されます。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Word/guide-word-auto-change-troubles-edit-marks.jpg" alt="Wordの「ホーム」タブで、「段落」グループ右上の編集記号の表示/非表示ボタンに赤い枠が付いた画面" width="950" height="180" loading="lazy">
+                        <p class="small-text">▲ 赤い枠が、編集記号の表示/非表示ボタン</p>
+                    </div>
+                    <p>段落記号 <img src="img/Common/common-paragraph-mark.png" alt="段落記号" width="24" height="20" style="vertical-align: middle;"> はいつも見えていますが、タブやセクション区切りは、この表示で初めて見えるようになります。</p>
+                    <br>
+                    <p>記号が見えるようになると、白紙ページの原因はたいてい目で分かります。</p>
+                    <p>箇条書きの範囲も、どこまでが1つのまとまりか見えてきます。</p>
+                    <p>編集記号は画面だけの表示で、印刷には出ません。</p>
+                    <p>表示したまま作業して、提出前に消せば大丈夫です。</p>
+                    <br>
+                    <p>何が残っているか分からないまま消そうとするから、余計に崩れるのです。</p>
+                    <p>まず見える状態にするのが、教室で最初に伝える順番です。</p>
+                    <br>
+                    <div class="instructor-advice">
+                        <b>💡 講師からのアドバイス：直す前に「元に戻す」で戻れるか確かめる</b><br>
+                        おかしくなった直後なら、Ctrl＋Z（元に戻す）で1つ前の状態に戻れます。慌てて打ち直さないでください。消えた文字と新しい文字が混ざると、どこが正しい文なのか分からなくなります。まず止まって、戻れるかどうかを確かめるのが先です。
+                    </div>
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-magnifier.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 id="overwrite">打つと後ろの文字が消えるとき｜上書きモード</h2>
+                    <p>教室でWordの文章を編集していると、こんな声が上がることがあります。</p>
+                    <br>
+                    <p>「先生、文字が消えていくんです」</p>
+                    <p>「文字がうまく入らない」</p>
+                    <br>
+                    <p>原因は、だいたい決まっています。</p>
+                    <p>Deleteキーなどの押しミスで、Insキーを誤って押してしまったことです。</p>
+                    <p>特にノートパソコンでは、キーが小さい分、このミスがより増える傾向があります。</p>
+                    <br>
+                    <p>文章の途中に言葉を書き足そうとしたら、後ろの文字が1字ずつ消えていく。</p>
+                    <p>これは「上書きモード」になっている状態です。</p>
+                    <br>
+                    <p>普段の入力は、後ろの文字を右へ送りながら文字を足す「挿入モード」です。</p>
+                    <p>上書きモードでは、打った文字がカーソルの右の文字と置き換わります。</p>
+                    <br>
+                    <h3 id="overwrite-check">見分け方</h3>
+                    <p>打った分だけ右の文字が消えるなら、上書きモードです。</p>
+                    <p>画面の一番下の帯（ステータスバー）で、いまの状態を確認することもできます。</p>
+                    <p>ただし、初期設定では表示されていません。</p>
+                    <br>
+                    <p>表示させるには、下の画面のようにステータスバーの空いた所を右クリックします。</p>
+                    <p>一覧の中の「上書き入力」にチェックを入れると、「挿入モード」か「上書きモード」かが表示されるようになります。</p>
+                    <p>表示が出たら、その文字をクリックするだけでも切り替えられます。</p>
+                    <div class="article-image article-image--full" style="max-width: 420px; margin: 0 auto;">
+                        <img src="img/Word/guide-word-auto-change-troubles-statusbar.jpg" alt="Wordのステータスバーのユーザー設定メニューで、「上書き入力」の項目に赤い枠が付き、右側に「挿入モード」と表示された画面" width="425" height="809" loading="lazy">
+                        <p class="small-text">▲ 「上書き入力」の項目。右側に現在の状態が出る</p>
+                    </div>
+                    <br>
+                    <p>日本語入力では、変換して確定したときに、確定した文字数分だけ後ろが置き換わります。</p>
+                    <p>1文打って確定したら、後ろの1文が消えていた、という形で気づくこともあります。</p>
+                    <br>
+                    <h3 id="overwrite-fix">戻し方</h3>
+                    <p>戻し方は簡単です。</p>
+                    <p>キーボードのInsertキーを、もう一度押してください。</p>
+                    <br>
+                    <p>Insertキーは、DeleteキーやBackspaceキーの近くにあることが多いキーです。</p>
+                    <p>押すたびに、挿入モードと上書きモードが入れ替わります。</p>
+                    <p>うっかり触ってしまう場所にあるので、知らないうちに切り替わっていた、というのが一番多い原因です。</p>
+                    <br>
+                    <p>ノートパソコンでは、Fnキーを押しながらInsertキーを押す機種もあります。</p>
+                    <p>キーの刻印が「Ins」と省略されている場合もあります。</p>
+                    <br>
+                    <h3 id="overwrite-prevent">二度と起きないようにする</h3>
+                    <p>何度も起きるなら、切り替え自体を止めてしまうのが確実です。</p>
+                    <br>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">1. 「ファイル」から「オプション」を開きます。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">2. 左側で「詳細設定」を選びます。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">3. 「編集オプション」にある「上書き入力モードの切り替えにInsキーを使用する」のチェックを外します。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">4. 「OK」を押します。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Word/guide-word-auto-change-troubles-overwrite-setting.jpg" alt="Wordのオプション画面で、「詳細設定」と、「編集オプション」の中の「上書き入力モードの切り替えにInsキーを使用する」「上書き入力モードで入力する」のチェック項目に赤い枠が付いた画面" width="985" height="613" loading="lazy">
+                        <p class="small-text">▲ 「詳細設定」の「編集オプション」で、「Insキーを使用する」のチェックを外す</p>
+                    </div>
+                    <p>これで、Insertキーを押しても上書きモードにはならなくなります。</p>
+                    <p>それでも上書きのまま直らない場合は、もう一度この画面を開いてください。</p>
+                    <p>上のチェックを外すと、下の「上書き入力モードで入力する」が押せるようになるので、そちらのチェックも外します。</p>
+                    <p>項目の名前や場所は、Wordのバージョン（Microsoft 365、2021など）で変わる場合があります。</p>
+                    <br>
+                    <p>すでに消えてしまった文字は、Ctrl＋Zで戻せます。</p>
+                    <p>戻しすぎたら、Ctrl＋Yでやり直せます。</p>
+                    <br>
+                    <p>もう1つ、似た症状があります。</p>
+                    <p>文字の範囲を選んだまま入力すると、選んだ部分が丸ごと置き換わります。</p>
+                    <p>これは上書きモードではなく、通常の動きです。</p>
+                    <br>
+                    <p>打った分だけ1字ずつ消えるのか、選んだ範囲がまとめて消えるのか。</p>
+                    <p>消え方で、原因の切り分けができます。</p>
+                    <p>まとめて消えた場合も、直後ならCtrl＋Zで戻せます。</p>
+
+                    <h2 id="autolist">勝手に箇条書き・段落番号になるとき</h2>
+                    <p>行の頭に「・」や「1.」と打って改行したら、次の行にも記号が自動で付いてきた。</p>
+                    <p>これは、入力オートフォーマットという自動整形の働きです。</p>
+                    <br>
+                    <p>止め方は2段構えです。</p>
+                    <p>その場だけ止める方法と、設定で止める方法があります。</p>
+                    <br>
+                    <h3 id="autolist-now">その場だけ止める</h3>
+                    <p>記号が出た直後なら、Backspaceキーを1回押してください。</p>
+                    <p>自動で付いた記号だけが消えて、普通の行に戻ります。</p>
+                    <br>
+                    <p>番号が勝手に続いてしまう場合も、同じです。</p>
+                    <p>新しい番号が出たところでBackspaceを押せば、番号は止まります。</p>
+                    <br>
+                    <p>行の近くに小さな稲妻のマークが出る場合は、そこから「元に戻す」も選べます。</p>
+                    <p>まずはBackspace、と覚えておけば十分です。</p>
+                    <br>
+                    <p>番号の続き方で困る場面もあります。</p>
+                    <p>別の項目のつもりなのに、前の番号の続きから始まってしまう場合です。</p>
+                    <p>その番号の行を右クリックして「1から再開」を選ぶと、番号を振り直せます。</p>
+                    <p>逆に、途中で1に戻ってしまった番号を続けたいときは「番号付けの継続」を選びます。</p>
+                    <br>
+                    <h3 id="autolist-setting">設定で止める</h3>
+                    <p>毎回止めるのが面倒なら、設定で自動整形を止めます。</p>
+                    <br>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">1. 「ファイル」から「オプション」を開きます。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">2. 左側で「文章校正」を選び、「オートコレクトのオプション」を押します。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">3. 「入力オートフォーマット」のタブを開きます。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">4. 「箇条書き（行頭文字）」と「箇条書き（段落番号）」のチェックを外して、「OK」を押します。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Word/guide-word-auto-change-troubles-autocorrect.jpg" alt="Wordのオプション画面で、「文章校正」「オートコレクトのオプション」「入力オートフォーマット」タブと、「箇条書き（行頭文字）」「箇条書き（段落番号）」のチェック項目に赤い枠が付いた画面" width="1126" height="551" loading="lazy">
+                        <p class="small-text">▲ 「文章校正」→「オートコレクトのオプション」→「入力オートフォーマット」で、2つのチェックを外す</p>
+                    </div>
+                    <p>画像では「段落番号」のほうは外れていますが、チェックが入っていれば外してください。
+                    </p>
+                    <p>これで、行頭に記号を打っても自動では付かなくなります。</p>
+                    <p>項目の名前は、バージョンで変わる場合があります。</p>
+                    <br>
+                    <h3 id="autolist-manual">手で打った記号とのケンカ</h3>
+                    <p>職務経歴書でよく起きるのが、手で打った「・」と自動機能の混ざり合いです。</p>
+                    <p>ある行は手入力の記号、別の行は自動の記号、という状態になると、行頭の位置がそろわなくなります。</p>
+                    <br>
+                    <p>判断の基準は、見た目がそろうかどうかです。</p>
+                    <p>応募書類では、記号の出どころよりも、行頭がきれいに並んでいることのほうが大事です。</p>
+                    <p>そろわないなら、自動機能を止めて手で打つか、全部を機能に任せるか、どちらかに寄せてください。</p>
+                    <br>
+                    <p>箇条書き機能を正しく使う側の話は、<a href="guide-word-basics.html">Wordの基本操作</a>にまとめています。</p>
+                    <p>社内文書の整え方は、<a href="guide-word-practice-01.html">Word実践の記事</a>も参考になります。</p>
+                    <br>
+                    <div class="instructor-advice">
+                        <b>💡 講師からのアドバイス：応募書類では「そろうかどうか」で決める</b><br>
+                        自動機能を使うか止めるかで迷ったら、印刷したときに記号の位置がそろうかどうかで決めてください。読み手が見ているのは、機能を使ったかどうかではなく、文書の見た目です。
+                    </div>
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-mouse.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 id="blankpage">最後の白紙ページが消えないとき</h2>
+                    <p>文書の最後に、何も書いていない白紙のページが残る。</p>
+                    <p>Backspaceを押しても消えない。</p>
+                    <p>提出や印刷の直前に気づくと、焦る場面です。</p>
+                    <br>
+                    <h3 id="blankpage-cause">原因は、残っている記号</h3>
+                    <p>白紙ページは、何もないページではありません。</p>
+                    <p>何かしらの記号が、そのページを作っています。</p>
+                    <br>
+                    <p>多いのは、この3つです。</p>
+                    <ul>
+                        <li>余分な空の段落（Enterの押しすぎ）</li>
+                        <li>改ページの記号</li>
+                        <li>表の後ろに必ず残る段落記号</li>
+                    </ul>
+                    <br>
+                    <p>編集記号を表示すると、白紙ページに何が残っているか見えます。</p>
+                    <p>まずそこから始めてください。</p>
+                    <br>
+                    <h3 id="blankpage-fix">直し方</h3>
+                    <p>空の段落や改ページが残っている場合は、その記号を選んでDeleteキーで消します。</p>
+                    <p>白紙ページの先頭にカーソルを置いて、Backspaceを押していく方法でも消えます。</p>
+                    <br>
+                    <p>厄介なのは、文書が表で終わっている場合です。</p>
+                    <p>Wordの仕様で、表の後ろには必ず段落記号が1つ残り、これは消せません。</p>
+                    <p>表がページの下まで来ていると、その段落記号が次のページに押し出されて、白紙ページになります。</p>
+                    <br>
+                    <p>この場合は、段落記号を消そうとせず、前のページに収まる余地を作ります。</p>
+                    <br>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">1. 「レイアウト」タブの「余白」で、上下の余白を少し狭くします。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">2. それでも収まらなければ、ページ設定で「1ページあたりの行数」を少し増やします。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">3. 白紙ページが消えれば完了です。</p>
+                    <p>応募書類のように書式が決まっている場合は、余白を大きく変えると見た目が崩れます。</p>
+                    <p>少しずつ調整して、収まる所で止めてください。</p>
+                    <p>行間が広がってはみ出している場合は、<a href="guide-word-line-spacing.html">行間の記事</a>の切り分けも参考になります。</p>
+                    <br>
+                    <p>編集記号で「セクション区切り」と表示される二重線が残っている場合もあります。</p>
+                    <p>文書の最後にあるものは消しても構いませんが、途中の区切りを消すと、用紙の向きや余白の設定が前のページにも反映されることがあります。</p>
+                    <p>消したあとは、レイアウトが変わっていないか必ず見直してください。</p>
+                    <br>
+                    <h3 id="blankpage-resume">職務経歴書のページの収め方</h3>
+                    <p>白紙ページで実際によくあるのが、職務経歴書です。</p>
+                    <p>自分の経歴を表にしていくうちに、表の数や項目が増えてきて、中途半端なページができてしまいます。</p>
+                    <br>
+                    <p>大事なのは、それを体裁よく2ページに収められる能力です。</p>
+                    <p>2ページ目や3ページ目に何もない空間があるのなら、それは職務経歴書作成の技術がまだまだだという証拠です。</p>
+                    <br>
+                    <p>教室での経験上の目安として、1枚の用紙の中で空間が認められるのはおよそ40%くらいです。</p>
+                    <br>
+                    <p><strong>文字や表で出来上がった残りの空間が、実はその人の文書作成スキルでもあります。</strong></p>
+                    <br>
+                    <h3 id="blankpage-check">提出前の確認順</h3>
+                    <p>応募書類では、提出前の確認をこの順番にすると見落としが減ります。</p>
+                    <br>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">1. ページ数を見る（思っていた枚数と合っているか）。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">2. 文書の末尾を見る（白紙ページや余分な空行がないか）。</p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">3. PDF化して、もう一度見る。</p>
+                    <p>PDFにすると、相手の画面でも同じ見た目になるかどうかまで確かめられます。</p>
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-checklist.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 id="opinion">「勝手に変わる」はWordの仕事のうち</h2>
+                    <p>自動で整える機能は、慣れた人には時短になります。</p>
+                    <p>番号を打たなくても続けてくれるし、記号の位置もそろえてくれます。</p>
+                    <br>
+                    <p>ただ、初心者のうちは、その親切が驚きになります。</p>
+                    <p>自分はしていないのに変わった、と感じるからです。</p>
+                    <br>
+                    <p><strong>止める・使うを自分で選べるようになること。</strong></p>
+                    <br>
+                    <p>それも、Wordを使えるようになることの一部だと考えています。</p>
+                    <p>この3つは、どれも止め方を知っていれば怖くないものばかりです。</p>
+                    <br>
+                    <p>応募書類を直している最中に起きると、手が止まります。</p>
+                    <p>でも、原因が分かれば、戻すのに数秒しかかかりません。</p>
+                    <p>「壊れた」ではなく「設定だ」と思えるかどうかで、その後の作業の進み方が変わります。</p>
+
+                    <h2 id="faq">よくある質問</h2>
+                    <div class="faq-box">
+                        <div class="faq-list-item">
+                            <div class="faq-q">Insertキーが見当たらないときは？</div>
+                            <div class="faq-a">ノートパソコンでは、Fnキーと組み合わせて押すキーになっている場合があります。キーの刻印が「Ins」と省略されていることもあります。見つからなければ、ステータスバーを右クリックして「上書き入力」を表示させ、その表示をクリックして切り替えるか、オプションの設定でチェックを外してください。</div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">箇条書きの設定を止めたら、必要なときはどうする？</div>
+                            <div class="faq-a">設定で止めても、「ホーム」タブの箇条書きボタンから必要なときだけ付けられます。自動で付くかどうかと、機能そのものが使えるかどうかは別の話です。</div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">白紙ページは、消せないこともあるの？</div>
+                            <div class="faq-a">表の後ろの段落記号のように、仕様で消せないものがあります。その場合は消そうとせず、余白を少し狭くしたり、1ページあたりの行数を増やしたりして、前のページに収めてください。見た目からは白紙ページがなくなります。</div>
+                        </div>
+                    </div>
+
+                    <h2 class="section-title--summary">まとめ｜「勝手に変わった」は戻せる</h2>
+                    <div class="summary-box">
+                        <p>3つの症状は、どれも設定と記号の話でした。</p>
+                        <ul>
+                            <li>直す前に、編集記号を表示する</li>
+                            <li>打つと消えるのは上書きモード。Insertキーで戻す</li>
+                            <li>記号は、その場と設定の2段で止める</li>
+                            <li>白紙ページは、残っている記号を見て消す</li>
+                            <li>消せない段落記号は、余白と行数で収める</li>
+                        </ul>
+                        <p>慌てて打ち直す前に、まず止まって見ること。それだけで、文書は壊れずに済みます。</p>
+                    </div>
+
+                    <h2>この記事について</h2>
+                    <p>この記事は、パソコンスクールのインストラクターとしてWordを教える中での指導経験をもとに書いています。</p>
+                    <p>操作手順は、Microsoftの公式案内をもとに確認しています。</p>
+                    <p>タブやボタンの名称、設定項目の名前は、Wordのバージョン（Microsoft 365、2021など）で変わる場合があります。</p>
+                    <p>運営者については<a href="about.html">こちら</a>をご覧ください。</p>
+                    </div>
+
+                    <div class="article-footer-nav">
+                        <p class="article-footer-nav__text">Wordの基本から見直したい方は、こちらもどうぞ</p>
+                        <div class="summary-nav">
+                            <a href="guide-word-basics.html" class="btn-main">Wordの基本操作へ</a>
+                            <a href="hub-pcskills.html" class="summary-btn">PCスキルガイドへ戻る</a>
+                            <a href="./" class="summary-btn">ホームへ戻る</a>
+                        </div>
+                    </div>
+
+                </div> <!-- content-body 終了 -->
+            </article> <!-- article 終了 -->
+        </main>
+
+        <footer>
+            <div class="footer-links">
+                <a href="privacy.html">プライバシーポリシー</a>
+                <a href="contact.html">お問い合わせ</a>
+                <a href="about.html">運営者情報</a>
+            </div>
+            <p>&copy; 2026 ぱそトレ！ Produced by miitype - All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <!-- ページトップへ戻るボタン (v19.9.203 統一規格) -->
+    <a href="#" id="back-to-top" class="back-to-top">↑</a>
+    <script src="js/main.js"></script>
+</body>
+</html>
+
