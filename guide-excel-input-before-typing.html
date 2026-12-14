@@ -1,0 +1,579 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excelで数字が日付に変わる・先頭の0が消えるとき｜入力する前に決めること｜ぱそトレ！</title>
+    <meta name="description" content="Excelで「1-2」が日付になる、番号の先頭の0が消えるのは、入力する前に列の表示形式を決めていないためです。番号の列は文字列に、選択肢はプルダウンに、セル内改行はAlt+Enter。名簿づくりで止まる場面を、現役パソコン講師が手順で整理しました。">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Excelで数字が日付に変わる・先頭の0が消えるとき｜入力する前に決めること｜ぱそトレ！">
+    <meta property="og:description" content="Excelで「1-2」が日付になる、番号の先頭の0が消えるのは、入力する前に列の表示形式を決めていないためです。番号の列は文字列に、選択肢はプルダウンに、セル内改行はAlt+Enter。名簿づくりで止まる場面を、現役パソコン講師が手順で整理しました。">
+    <meta property="og:url" content="https://miitype.com/guide-excel-input-before-typing.html">
+    <meta property="og:image" content="https://miitype.com/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://miitype.com/guide-excel-input-before-typing.html">
+    <link rel="icon" href="favicon.ico">
+
+    <!-- 1. アドセンス（審査合格のための最重要武装） -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6634013670088700" crossorigin="anonymous"></script>
+
+    <!-- 2. 管理者除外スクリプト -->
+    <script>
+        if (localStorage.getItem('pasotore_admin') === 'true') {
+            window['ga-disable-G-KWS4RPPBVV'] = true;
+            console.log("【ぱそトレ！管理者モード】GA4計測はオフです。");
+        }
+    </script>
+
+    <!-- 3. Googleアナリティクス（GA4） -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWS4RPPBVV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-KWS4RPPBVV');
+    </script>
+
+    <!-- 4. CSS資産の同期（正典・非要約） -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/portal-shared.css">
+    <style>
+        /* v19.9.143 タイトル余白の最適化 */
+        body.portal-page article.static-page h1.page-title {
+            margin-top: 40px !important;
+            margin-right: 0px !important;
+            margin-bottom: 15px !important;
+            margin-left: 0px !important;
+        }
+
+        /* v19.9.153 テーブル専用調整：列幅を固定し縦伸びを防止 */
+        body.portal-page .content-body table.setup-table {
+            width: 100%;
+            table-layout: fixed;
+            border-collapse: separate;
+            margin-top: 30px;
+            margin-right: 0px;
+            margin-bottom: 30px;
+            margin-left: 0px;
+        }
+        body.portal-page .content-body table.setup-table th.col-item {
+            width: 160px;
+            background-color: #f1f5f9;
+            text-align: center;
+        }
+        body.portal-page .content-body table.setup-table th.row-label {
+            width: 160px;
+            background-color: #fcfcfc;
+            color: #2c3e50;
+            font-weight: 900;
+            text-align: center;
+            vertical-align: middle;
+            padding-top: 15px;
+            padding-right: 10px;
+            padding-bottom: 15px;
+            padding-left: 10px;
+            border-right-width: 1px;
+            border-right-style: solid;
+            border-right-color: #eeeeee;
+            line-height: 1.4;
+        }
+        body.portal-page .content-body table.setup-table td {
+            padding-top: 20px;
+            padding-right: 20px;
+            padding-bottom: 20px;
+            padding-left: 20px;
+            vertical-align: middle;
+            line-height: 1.8;
+            text-align: left;
+        }
+/* --- スマホ表示の最適化：表を完全に分解し、文字を自動改行させる --- */
+        @media (max-width: 768px) {
+            /* 1. 表の構造を強制解体し、ただの「箱」にする */
+            body.portal-page .content-body table.setup-table,
+            body.portal-page .content-body table.setup-table thead,
+            body.portal-page .content-body table.setup-table tbody,
+            body.portal-page .content-body table.setup-table tr,
+            body.portal-page .content-body table.setup-table th,
+            body.portal-page .content-body table.setup-table td {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                box-sizing: border-box !important;
+                /* 文字の突き抜けを防止する重要設定 */
+                white-space: normal !important; 
+                word-break: break-all !important;
+                overflow-wrap: break-word !important;
+            }
+
+            /* 2. PC用の横幅固定設定（table-layout）を物理的に解除 */
+            body.portal-page .content-body table.setup-table {
+                table-layout: auto !important;
+                border-top-style: none !important;
+                border-right-style: none !important;
+                border-bottom-style: none !important;
+                border-left-style: none !important;
+            }
+
+            /* 3. ヘッダーを非表示 */
+            body.portal-page .content-body table.setup-table thead {
+                display: none !important;
+            }
+
+            /* 4. 項目名ラベルの装飾 */
+            body.portal-page .content-body table.setup-table th.row-label {
+                background-color: #f1f5f9 !important;
+                border-top-width: 1px !important;
+                border-top-style: solid !important;
+                border-top-color: #e2e8f0 !important;
+                border-bottom-width: 1px !important;
+                border-bottom-style: solid !important;
+                border-bottom-color: #e2e8f0 !important;
+                padding-top: 15px !important;
+                padding-right: 15px !important;
+                padding-bottom: 15px !important;
+                padding-left: 15px !important;
+                text-align: left !important;
+                color: var(--primary) !important;
+            }
+            /* 項目名ラベル内の改行（brタグ）をスマホでは無効化して1行に戻す */
+            body.portal-page .content-body table.setup-table th.row-label br {
+                display: none !important;
+            }
+
+            /* 5. 説明文エリアの余白と改行の保証 */
+            body.portal-page .content-body table.setup-table td {
+                padding-top: 15px !important;
+                padding-right: 15px !important;
+                padding-bottom: 35px !important;
+                padding-left: 15px !important;
+                line-height: 1.7 !important;
+                background-color: #ffffff !important;
+            }
+        }
+    </style>
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "Article", "headline": "Excelで数字が日付に変わる・先頭の0が消えるとき｜入力する前に決めること", "description": "Excelで「1-2」が日付になる、番号の先頭の0が消えるのは、入力する前に列の表示形式を決めていないためです。番号の列は文字列に、選択肢はプルダウンに、セル内改行はAlt+Enter。名簿づくりで止まる場面を、現役パソコン講師が手順で整理しました。", "datePublished": "2026-12-14", "author": {"@type": "Person", "name": "パソコン講師"}, "publisher": {"@type": "Organization", "name": "ぱそトレ！"}, "mainEntityOfPage": "https://miitype.com/guide-excel-input-before-typing.html", "image": "https://miitype.com/img/og-image.jpg"}
+    </script>
+</head>
+
+<body class="portal-page">
+<div id="app">
+        <header>
+            <div class="header-inner">
+                <!-- 左：ロゴ（バッジ込み） -->
+                <a href="./" class="header-logo-link">
+                    <img src="img/logo.png" alt="ぱそトレ！" class="header-logo-img">
+                </a>
+
+                <!-- 右：ナビ -->
+                <nav class="header-nav">
+                    <div class="nav-grid">
+                        <!-- 上段3つ -->
+                        <a href="./" class="nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                        <a href="hub-typing.html" class="nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                        <a href="hub-pcskills.html" class="nav-item active"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                        <!-- 下段3つ -->
+                        <a href="hub-ai.html" class="nav-item"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                        <a href="hub-career.html" class="nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                        <a href="hub-column.html" class="nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                    </div>
+
+                    <!-- スマホ用メニューボタン：ハンバーガー ＋ メニューラベル -->
+                    <button class="mobile-menu-trigger" id="mobile-menu-btn">
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="menu-label">メニュー</span>
+                    </button>
+                </nav>
+            </div>
+
+            <!-- スマホ全画面メニュー本体：初期状態はCSSで非表示 -->
+            <div class="mobile-nav-overlay" id="mobile-menu-overlay">
+                <button class="menu-close-btn" id="menu-close-btn">×</button>
+                <div class="mobile-nav-grid">
+                    <a href="./" class="mobile-nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                    <a href="hub-typing.html" class="mobile-nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                    <a href="hub-pcskills.html" class="mobile-nav-item active"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                    <a href="hub-ai.html" class="mobile-nav-item"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                    <a href="hub-career.html" class="mobile-nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                    <a href="hub-column.html" class="mobile-nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                </div>
+            </div>
+        </header>
+
+        <main class="portal-main">
+            <article class="static-page"><nav class="breadcrumb" id="dynamic-breadcrumb"></nav>
+
+                <h1 class="page-title">Excelで数字が日付に変わる・先頭の0が消えるとき｜入力する前に決めること</h1>
+                <p class="page-subtitle">入力は、打つ前に決まります</p>
+
+                <div class="content-body">
+                    <div class="article-body">
+
+                    <p>名簿を入力していて、手が止まる場面があります。</p>
+                    <p>「1-2」と打ったら日付に変わった。</p>
+                    <p>会員番号の先頭の0が消えた。</p>
+                    <p>住所を1つのセルに収めたいのに、改行できない。</p>
+                    <br>
+                    <p>どれも、自分の入力ミスでも、Excelの不具合でもありません。</p>
+                    <br>
+                    <p><strong>入力する前に決めておくことが、決まっていない表れです。</strong></p>
+                    <br>
+                    <p>この記事では、名簿や申込一覧のような入力する表でよく止まる3つを、入力する前に決める作法として整理します。</p>
+                    <p>症状で来た方は、目次から該当する節へ跳んでください。</p>
+                    <br>
+                    <p>先に答えだけ書きます。</p>
+                    <ul>
+                        <li>番号の列は、入力する前に文字列にしておく</li>
+                        <li>選択肢が決まっている欄は、プルダウンにする</li>
+                        <li>セル内の改行は、<kbd>Alt</kbd> ＋ <kbd>Enter</kbd></li>
+                    </ul>
+                    <div class="info-note-box">
+                        <div class="note-title">目次</div>
+                        <ul>
+                            <li><a href="#decide-first">入力する前に、列ごとに決めること</a></li>
+                            <li><a href="#date-zero">数字が日付に変わる・先頭の0が消えるとき</a>
+                                <ul>
+                                    <li><a href="#why-date-zero">なぜ起きるか</a></li>
+                                    <li><a href="#fix-date-zero">直し方と防ぎ方</a></li>
+                                    <li><a href="#number-as-text">番号は「計算しない数字」</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#pulldown">プルダウン（リストから選ぶ欄）の作り方と、使う理由</a>
+                                <ul>
+                                    <li><a href="#why-pulldown">なぜ会社はプルダウンを使うのか</a></li>
+                                    <li><a href="#make-pulldown">作り方</a></li>
+                                    <li><a href="#pulldown-notes">つまずきやすい点</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#line-break">セル内で改行する方法｜<kbd>Alt</kbd> ＋ <kbd>Enter</kbd>と折り返しは別もの</a>
+                                <ul>
+                                    <li><a href="#alt-enter">自分で改行する</a></li>
+                                    <li><a href="#wrap-text">幅に合わせて折る</a></li>
+                                    <li><a href="#break-manners">改行を入れすぎない作法</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <h2 id="decide-first">入力する前に、列ごとに決めること</h2>
+                    <p>表を作り始める前に、列ごとに決めることは3つです。</p>
+                    <ul>
+                        <li>計算する数字か、文字として扱う番号か</li>
+                        <li>自由に書く欄か、リストから選ぶ欄か</li>
+                        <li>1つのセルに収める文か、列を分けるか</li>
+                    </ul>
+                    <br>
+                    <p>Excelは、打たれたものを勝手に判断します。</p>
+                    <p>だから先に、こちらが決めておく。</p>
+                    <br>
+                    <p><span class="marker-yellow"><strong>先に決めておけば、打つ速さがそのまま生きてきます。</strong></span></p>
+                    <br>
+                    <p>名簿なら、列ごとにこう決まります。</p>
+                    <table>
+                        <tr><th>列</th><th>決めること</th><th>理由</th></tr>
+                        <tr><td>会員番号</td><td>文字列</td><td>計算しない番号だから</td></tr>
+                        <tr><td>電話番号</td><td>文字列</td><td>先頭の0とハイフンを残すため</td></tr>
+                        <tr><td>金額・個数</td><td>数値</td><td>合計を出すため</td></tr>
+                        <tr><td>区分・状態</td><td>プルダウン</td><td>表記ゆれを防ぐため</td></tr>
+                        <tr><td>住所・備考</td><td>改行か列分けか</td><td>後で並べ替えるかどうかで決める</td></tr>
+                    </table>
+                    <p><strong>決めるのは、入力する前です。</strong></p>
+                    <p>打ってから直すと、書式を変えても戻らないものが出てきます。</p>
+                    <p>順番が逆になると、手間が何倍にもなります。</p>
+                    <div class="info-note-box">
+                        <div class="note-title">💡 講師からのアドバイス：見出し行でセルフチェック</div>
+                        <p>表を受け取ったら、打ち始める前に、見出し行を見て列の性質を確認してみてください。</p>
+                        <p>「会員番号は文字」「金額は数字」「区分は選ぶ欄」。</p>
+                        <p>それだけで、入力中の止まり方がかなり減ります。</p>
+                    </div>
+                    <div style="text-align: center; margin: 2em 0;">
+                        <img src="img/Common/accent-checklist.png" alt="" style="width:110px;">
+                    </div>
+
+                    <h2 id="date-zero">数字が日付に変わる・先頭の0が消えるとき</h2>
+                    <br>
+                    <h3 id="why-date-zero">なぜ起きるか</h3>
+                    <p>Excelは、入力された内容を見て、意味を自動で判断します。</p>
+                    <p>「1-2」は日付らしく見えるので、日付として受け取ります。</p>
+                    <p>「00123」は数値らしく見えるので、先頭の0を落として123にします。</p>
+                    <br>
+                    <br>
+                    <p>教室で見ていても、先頭の0が消えることを知らない人は多いです。</p>
+                    <p>打った本人は入れたつもりでも、画面では桁が減っている。</p>
+                    <p>気づかないまま進んで、あとで番号が合わない、という形になります。</p>
+                    <br>
+                    <br>
+                    <p>親切のつもりの判断が、番号の列では裏目に出ます。</p>
+                    <p><strong>ミスでも不具合でもなく、Excelが先回りした結果です。</strong></p>
+                    <br>
+                    <h3 id="fix-date-zero">直し方と防ぎ方</h3>
+                    <p>一番確実なのは、<span class="marker-yellow"><strong>入力する前に列の表示形式を「文字列」にしておくこと</strong></span>です。</p>
+                    <p style="margin-left:1.5em; margin-bottom:2em;">1. 番号を入れる列全体を選ぶ</p>
+                    <p style="margin-left:1.5em; margin-bottom:2em;">2. 「ホーム」タブの「数値」グループの右下にある小さい矢印をクリックし、「セルの書式設定」を開く</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-excel-input-before-typing-format-dialog.jpg" alt="Excelのホームタブ。数値グループの右下にある小さい矢印に赤い印が付いている" loading="lazy">
+                        <p class="small-text">▲ 「数値」グループの右下の小さい矢印（赤い印）から「セルの書式設定」が開きます</p>
+                    </div>
+                    <p>慣れてきたら、<kbd>Ctrl</kbd> ＋ <kbd>1</kbd> でも同じ画面が開きます。</p>
+                    <p style="margin-left:1.5em; margin-bottom:2em;">3. 分類から「文字列」を選んでOK</p>
+                    <p>これで、その列は打ったとおりに入ります。</p>
+                    <p>日付にも変わらず、先頭の0も残ります。</p>
+                    <br>
+                    <p>1つのセルだけなら、先頭にシングルクォーテーション（'）を付けて打つ方法もあります。</p>
+                    <p>「'00123」と打つと、文字として入ります。</p>
+                    <p>ただし、数が多い列では書式を先に決めるほうが確実です。</p>
+                    <br>
+                    <br>
+                    <p>注意が1つあります。</p>
+                    <p>すでに入力済みのセルは、書式を「文字列」に変えただけでは戻りません。</p>
+                    <p>日付に変わったものは、入力し直すのが早いです。</p>
+                    <p>先頭の0は、TEXT関数で桁数をそろえて戻す方法もあります。</p>
+                    <p>だからこそ、入力する前のひと手間が効きます。</p>
+                    <br>
+                    <p>桁数が決まっている番号なら、表示形式の「ユーザー定義」で0を並べる方法もあります。</p>
+                    <p>5桁の番号なら「00000」と設定すると、123と打っても00123と表示されます。</p>
+                    <p>中身は数値のままなので、並べ替えが数字の順になる利点があります。</p>
+                    <p>ただし、表示だけがそろっている形なので、他の表へ値を移すときは注意が要ります。</p>
+                    <br>
+                    <p>文字列の列に数字を入れると、セルの左上に小さい緑の三角が出ることがあります。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-excel-input-before-typing-green-triangle.jpg" alt="Excelのセルに00123と入り、左上に小さい緑の三角が出ている画面" loading="lazy" style="max-width: 396px;">
+                        <p class="small-text">▲ 文字列として入った数字のセルに出る、緑の三角</p>
+                    </div>
+                    <p>これは「数値が文字列として保存されています」という知らせです。</p>
+                    <p>番号の列では、意図して文字列にしているので、そのままで問題ありません。</p>
+                    <p>金額の列で出たら、計算から外れている合図なので、数値に戻してください。</p>
+                    <br>
+                    <br>
+                    <p>なお、Microsoft 365や2024では、先頭の0を消す動作自体を止める設定があります。</p>
+                    <p>「ファイル」→「オプション」→「データ」→「自動データ変換」で、「先頭のゼロを削除して数値に変換する」を外します。</p>
+                    <p>ただし、この設定で止められるのは先頭の0など一部の変換だけです。</p>
+                    <p>「1-2」が日付に変わる変換は、この設定の対象に入っていません。</p>
+                    <p>日付化のほうは、列を文字列にしておく形で防いでください。</p>
+                    <br>
+                    <h3 id="number-as-text">番号は「計算しない数字」</h3>
+                    <p>判断の基準は、シンプルです。</p>
+                    <br>
+                    <p><span class="marker-yellow"><strong>足し算をしない数字は、文字として扱います。</strong></span></p>
+                    <br>
+                    <p>電話番号、会員番号、郵便番号、商品コード。</p>
+                    <p>どれも、合計を出すことはありません。</p>
+                    <br>
+                    <p>実際の仕事のデータには、「AZC15005」のような英字と数字の組み合わせや、「0015256」のような先頭に0の付いた番号が普通に出てきます。</p>
+                    <p>服を買いに行ったとき、店員さんに「カードお作りしましょうか」と聞かれたことはないでしょうか。</p>
+                    <p>あのカードには「000556」のような通し番号が付いています。</p>
+                    <p>お店の側は、その番号を6桁のまま保管したいのです。</p>
+                    <p>0が消えて「556」になってしまうと、カードの番号と合わなくなります。</p>
+                    <p>桁数まで含めて残したい番号は、文字列の列で受けます。</p>
+                    <br>
+                    <p>計算しないものは、最初から文字の列にしておく。</p>
+                    <p>それが名簿づくりの作法です。</p>
+                    <br>
+                    <p>0が消えたまま提出しないでください。</p>
+                    <p>理由は、番号が変わると、別の人の番号になってしまうためです。</p>
+                    <p>見た目が少し違うだけではなく、中身が変わっています。</p>
+                    <br>
+                    <p>電話番号も同じです。</p>
+                    <p>ハイフンなしで「09012345678」と打つと、先頭の0が消えて10桁になってしまいます。</p>
+                    <p>郵便番号も、ハイフンなしの「0123456」では0が消えます。</p>
+                    <p>どちらも、文字列の列にしておけば打ったとおりに入ります。</p>
+                    <br>
+                    <br>
+                    <p>電話番号は、数字だけで入れて、表示形式のユーザー定義でハイフンを入れる方法もあります。</p>
+                    <p>ただ、市外局番の桁数は地域で違います。</p>
+                    <p>携帯電話は11桁、固定電話は10桁で、区切り方もまちまちです。</p>
+                    <p>1つの書式で全部をそろえるのは難しいので、電話番号は文字列で打ったとおりに残すほうが確実です。</p>
+                    <br>
+                    <p>数値と文字列の違いそのものは、<a href="guide-excel-basics.html">Excelの基本</a>にもまとめています。</p>
+                    <div style="text-align: center; margin: 2em 0;">
+                        <img src="img/Common/accent-mouse.png" alt="" style="width:110px;">
+                    </div>
+
+                    <h2 id="pulldown">プルダウン（リストから選ぶ欄）の作り方と、使う理由</h2>
+                    <br>
+                    <h3 id="why-pulldown">なぜ会社はプルダウンを使うのか</h3>
+                    <p>入力する表を渡されると、「区分」や「状態」の欄がプルダウンになっていることがあります。</p>
+                    <p>理由は、表記ゆれを防ぐためです。</p>
+                    <br>
+                    <p>自由に書ける欄だと、人によって書き方がばらばらになります。</p>
+                    <p>「済」「完了」「おわり」「OK」。</p>
+                    <p>同じ意味でも、文字が違えば、後で数えるときに別物として扱われます。</p>
+                    <br>
+                    <br>
+                    <p><span class="marker-yellow"><strong>選ぶ欄は、後で数えられる表にするための仕掛けです。</strong></span></p>
+                    <br>
+                    <p>渡される側から見ると、選択肢を見れば、何を入れる欄かが分かります。</p>
+                    <p>迷ったら、選択肢の言葉に合わせる。</p>
+                    <p>それが、表を作った人の意図に沿う入力です。</p>
+                    <br>
+                    <h3 id="make-pulldown">作り方</h3>
+                    <p>作る側の手順は、こうです。</p>
+                    <p style="margin-left:1.5em; margin-bottom:2em;">1. プルダウンにしたいセル範囲を選ぶ</p>
+                    <p style="margin-left:1.5em; margin-bottom:2em;">2. 「データ」タブから「データの入力規則」を開く</p>
+                    <p style="margin-left:1.5em; margin-bottom:2em;">3. 入力値の種類で「リスト」を選ぶ</p>
+                    <p style="margin-left:1.5em; margin-bottom:2em;">4. 元の値に、選択肢をカンマで区切って入れる（例：未対応,対応中,完了）</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-excel-input-before-typing-data-validation.jpg" alt="Excelのデータタブと、データの入力規則の画面。入力値の種類にリスト、元の値に未対応,対応中,完了と入っている" loading="lazy">
+                        <p class="small-text">▲ 「データ」タブの「データの入力規則」で、種類は「リスト」、元の値に選択肢を入れます</p>
+                    </div>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-excel-input-before-typing-pulldown.jpg" alt="Excelのセルでプルダウンが開き、未対応・対応中・完了の選択肢が出ている画面" loading="lazy" style="max-width: 284px;">
+                        <p class="small-text">▲ 設定すると、セルにプルダウンが出て、選ぶだけになります</p>
+                    </div>
+                    <p>選択肢が少ないときは、この直接入力で十分です。</p>
+                    <p>選択肢が多いときや、後で増減しそうなときは、別の場所に一覧を作って参照する形が向いています。</p>
+                    <p>一覧のセルを直せば、プルダウンの中身も変わるためです。</p>
+                    <p>一覧を参照する形の手順は、こうです。</p>
+                    <p style="margin-left:1.5em; margin-bottom:2em;">1. 別の場所（空いている列や別シート）に選択肢を縦に並べる</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-excel-input-before-typing-pulldown-list.jpg" alt="Excelのリスト表シートに、支店リストとして北海道・青森・岩手など支店名が縦に並んでいる画面" loading="lazy" style="max-width: 252px;">
+                        <p class="small-text">▲ 選択肢の一覧は、別のシートに縦に並べておきます</p>
+                    </div>
+                    <p style="margin-left:1.5em; margin-bottom:2em;">2. プルダウンにしたいセル範囲を選ぶ</p>
+                    <p style="margin-left:1.5em; margin-bottom:2em;">3. 「データの入力規則」で「リスト」を選び、元の値に一覧の範囲を指定する</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-excel-input-before-typing-pulldown-range.jpg" alt="Excelのデータの入力規則で、元の値にリスト表の支店リストの範囲が指定されている画面" loading="lazy">
+                        <p class="small-text">▲ 元の値に、一覧の範囲を指定します</p>
+                    </div>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-excel-input-before-typing-pulldown-branch.jpg" alt="Excelのセルでプルダウンが開き、北海道・青森・岩手など支店名の選択肢が出ている画面" loading="lazy" style="max-width: 284px;">
+                        <p class="small-text">▲ 一覧の支店名が、そのままプルダウンの選択肢になります</p>
+                    </div>
+                    <p>選択肢を増やすときは、一覧に足して、指定する範囲も広げてください。</p>
+                    <p>範囲の外に足した分は、プルダウンに出てきません。</p>
+                    <br>
+                    <p>入力規則には、間違えたときに出るメッセージも設定できます。</p>
+                    <p>「区分はリストから選んでください」のような一文があると、渡された人が迷いません。</p>
+                    <p>表を作る側の、ちょっとした親切です。</p>
+                    <p>タブやボタンの名称は、Microsoft 365や2021などバージョンで変わる場合があります。</p>
+                    <br>
+                    <h3 id="pulldown-notes">つまずきやすい点</h3>
+                    <p>選択肢を後から変えたとき、すでに入力済みのセルは自動では書き換わりません。</p>
+                    <p>古い言葉が残ったままになるので、変えたら入力済みの分も見直してください。</p>
+                    <br>
+                    <p>空白の扱いも、決めておく点です。</p>
+                    <p>入力規則は、入力したときに働く仕掛けです。</p>
+                    <p>何も入れていないセルは、そのまま空白で残ります。</p>
+                    <p>必須の欄は、提出する前に空白が残っていないか確認する形にしてください。</p>
+                    <br>
+                    <br>
+                    <p>もう1つ、コピーしたときに規則も付いてくることです。</p>
+                    <p>セルをコピーして貼ると、値だけでなく入力規則も一緒に移ります。</p>
+                    <p>意図しない場所でプルダウンが出たら、貼り付け方を見直してください。</p>
+                    <br>
+                    <p>渡される側にも、注意が1つあります。</p>
+                    <p>選択肢に当てはまるものがないとき、勝手に新しい言葉を書かないでください。</p>
+                    <p>理由は、表記ゆれを防ぐための仕掛けが、その1行で崩れてしまうためです。</p>
+                    <p>当てはまらない場合は、表を作った人に確認する。</p>
+                    <p>それが、入力する側の作法です。</p>
+                    <br>
+                    <p>表の整え方全般は、<a href="guide-excel-practice-01.html">売上管理表の作り方</a>の記事も参考になります。</p>
+                    <div style="text-align: center; margin: 2em 0;">
+                        <img src="img/Common/accent-memo.png" alt="" style="width:110px;">
+                    </div>
+
+                    <h2 id="line-break">セル内で改行する方法｜<kbd>Alt</kbd> ＋ <kbd>Enter</kbd>と折り返しは別もの</h2>
+                    <br>
+                    <h3 id="alt-enter">自分で改行する</h3>
+                    <p>住所や備考を1つのセルに収めるとき、途中で改行したくなります。</p>
+                    <p>Enterだけを押すと、改行ではなく下のセルへ移動してしまいます。</p>
+                    <br>
+                    <p><span class="marker-yellow"><strong>セル内での改行は、<kbd>Alt</kbd> ＋ <kbd>Enter</kbd>です。</strong></span></p>
+                    <br>
+                    <p>改行したい場所でAltキーを押しながらEnterを押すと、その場で改行されます。</p>
+                    <p>入力の途中でも、入力済みのセルを直すときでも使えます。</p>
+                    <br>
+                    <br>
+                    <h3 id="wrap-text">幅に合わせて折る</h3>
+                    <p>似た機能に、「折り返して全体を表示する」があります。</p>
+                    <p>こちらは、セルの幅に合わせて自動で折り返す設定です。</p>
+                    <p>列の幅を変えれば、折れる場所も変わります。</p>
+                    <br>
+                    <p><strong>違いは、折れる場所を誰が決めるかです。</strong></p>
+                    <p><kbd>Alt</kbd> ＋ <kbd>Enter</kbd>は、自分で決めた場所で折れます。</p>
+                    <p>折り返しは、幅に合わせてExcelが決めます。</p>
+                    <br>
+                    <p>住所のように、区切りの場所が決まっている文は<kbd>Alt</kbd> ＋ <kbd>Enter</kbd>。</p>
+                    <p>備考のように長さがまちまちな文は、折り返しのほうが収まりやすいです。</p>
+                    <br>
+                    <br>
+                    <h3 id="break-manners">改行を入れすぎない作法</h3>
+                    <p>改行は便利ですが、入れすぎると表が扱いにくくなります。</p>
+                    <p>後で並べ替えたり検索したりする表では、改行で1つのセルに詰めるより、列を分けたほうが向いている場合があります。</p>
+                    <p>たとえば住所なら、都道府県と市区町村と番地で列を分ける。</p>
+                    <p>分けておけば、地域ごとに並べ替えたり数えたりできます。</p>
+                    <br>
+                    <p>見た目を整えるための改行と、データを分けるための列分け。</p>
+                    <p>どちらが後で効くかを考えてから決めるのが、表づくりの作法です。</p>
+                    <p>入力する人の立場で関数や表を見る話は、<a href="column-excel-functions-by-role.html">Excel関数は、立場で覚えるものが変わる</a>にも書いています。</p>
+
+                    <div style="text-align: center; margin: 2em 0;">
+                        <img src="img/Common/accent-coffee.png" alt="" style="width:110px;">
+                    </div>
+                    <h2 id="faq">よくある質問</h2>
+                    <div class="faq-box">
+                        <div class="faq-list-item">
+                            <div class="faq-q">文字列にしたら、計算できなくなりますか？</div>
+                            <div class="faq-a">その列の数字は、合計などの計算の対象から外れます。だからこそ、金額や個数のような計算する数字の列は、数値のままにしておきます。番号の列だけを文字列にするのが作法です。</div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">プルダウンの選択肢を後から増やせますか？</div>
+                            <div class="faq-a">増やせます。入力規則の元の値を編集するか、参照している一覧に項目を足してください。すでに入力済みのセルは書き換わらないので、古い言葉が残っていないか見直す必要があります。</div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">改行したセルを元に戻すには？</div>
+                            <div class="faq-a">セルを選んで編集状態にし、改行の場所でDeleteキーやBackspaceキーを押すと、改行だけを消せます。折り返しの場合は、設定を外せば1行に戻ります。</div>
+                        </div>
+                    </div>
+
+                    <h2 class="section-title--summary">まとめ｜入力は、打つ前に決まります</h2>
+                    <div class="summary-box">
+                        <p>名簿づくりで止まる3つは、列を先に決めれば防げます。</p>
+                        <ul>
+                            <li>番号は文字として扱う</li>
+                            <li>書式は入力する前に決める</li>
+                            <li>選ぶ欄は表記ゆれを防ぐ</li>
+                            <li>改行は<kbd>Alt</kbd> ＋ <kbd>Enter</kbd>、折り返しとは別</li>
+                        </ul>
+                        <p><span class="marker-yellow"><strong>先に決めて、速く打つ。その順番です。</strong></span></p>
+                    </div>
+
+                    <h2>この記事について</h2>
+                    <p>この記事は、パソコンスクールのインストラクターとしてExcelを教える中での指導経験をもとに書いています。</p>
+                    <p>先頭の0の保持や自動変換の動作は、Microsoftの公式案内（日本語）をもとに確認しています。</p>
+                    <p>画面や項目の名称は、Microsoft 365や2021など、バージョンで変わる場合があります。</p>
+                    <p>参考：<a href="https://support.microsoft.com/ja-jp/excel/keeping-leading-zeros-and-large-numbers" target="_blank" rel="noopener">Microsoft サポート「先頭のゼロおよび大きい数値の保持」</a></p>
+                    </div>
+
+                    <div class="article-footer-nav">
+                        <p class="article-footer-nav__text">Excelの基本から見直したい方は、こちらもどうぞ</p>
+                        <div class="summary-nav">
+                            <a href="guide-excel-basics.html" class="btn-main">Excelの基本へ</a>
+                            <a href="hub-pcskills.html" class="summary-btn">PCスキルガイドへ戻る</a>
+                            <a href="./" class="summary-btn">ホームへ戻る</a>
+                        </div>
+                    </div>
+
+
+                </div> <!-- content-body 終了 -->
+            </article> <!-- article 終了 -->
+        </main>
+
+        <footer>
+            <div class="footer-links">
+                <a href="privacy.html">プライバシーポリシー</a>
+                <a href="contact.html">お問い合わせ</a>
+                <a href="about.html">運営者情報</a>
+            </div>
+            <p>&copy; 2026 ぱそトレ！ Produced by miitype - All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <!-- ページトップへ戻るボタン (v19.9.203 統一規格) -->
+    <a href="#" id="back-to-top" class="back-to-top">↑</a>
+    <script src="js/main.js"></script>
+</body>
+</html>
+
