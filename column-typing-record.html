@@ -34,8 +34,9 @@
 
         <link rel="stylesheet" href="css/style.css">
         <link rel="stylesheet" href="css/portal-shared.css">
+        <link rel="stylesheet" href="css/sidebar.css?v=20261217">
     </head>
-    <body class="portal-page">
+    <body class="portal-page sidebar-page">
         <div id="app">
             <!-- 統合ヘッダー -->
             <header>
@@ -75,6 +76,7 @@
             </header>
 
             <main class="portal-main">
+        <div class="sidebar-layout">
                 <article class="static-page">
                     <nav class="breadcrumb" id="dynamic-breadcrumb"></nav>
 
@@ -351,7 +353,57 @@
                         </div>
                     </div>
                 </article>
-            </main>
+                        <aside class="sidebar" data-category="typing">
+                <section class="sidebar-box sidebar-profile">
+                    <div class="sidebar-profile__head">
+                        <img class="sidebar-profile__icon" src="img/sidebar-icon.jpg" alt="">
+                        <p class="sidebar-profile__name">ぱそトレ！みい先生</p>
+                    </div>
+                    <p class="sidebar-profile__text">現役パソコン講師。初心者から転職を目指す方まで、タッチタイピング・AI研修・パソコン指導をしています。タイピング個別指導は400名以上。</p>
+                    <a class="sidebar-profile__request" href="contact.html">AI研修・パソコン指導のご依頼はこちら</a>
+                    <nav class="sidebar-profile__sns">
+                        <a href="https://x.com/pasotore_mii" target="_blank" rel="noopener">X</a>
+                        <a href="https://www.instagram.com/miiash1995go/" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.youtube.com/@pasotore_mii" target="_blank" rel="noopener">YouTube</a>
+                        <a href="https://note.com/pasotore" target="_blank" rel="noopener">note</a>
+                    </nav>
+                </section>
+
+                <section class="sidebar-box sidebar-search">
+                    <h2 class="sidebar-box__title">記事を探す</h2>
+                    <input class="sidebar-search__input" id="sidebar-search-input" type="search" placeholder="キーワードで探す" aria-label="記事をキーワードで探す">
+                    <ul class="sidebar-search__results" id="sidebar-search-results"></ul>
+                </section>
+
+                <section class="sidebar-box sidebar-popular">
+                    <h2 class="sidebar-box__title">人気記事</h2>
+                    <a class="sidebar-card" href="column-interview.html">
+                        <span class="sidebar-card__cat">就職・転職</span>
+                        <span class="sidebar-card__title">面接で行われるタイピングテストとは？｜評価基準と本番対策</span>
+                    </a>
+                    <a class="sidebar-card" href="column-vivant-typing.html">
+                        <span class="sidebar-card__cat">現場コラム</span>
+                        <span class="sidebar-card__title">VIVANTのブルーウォーカーは、なぜあんなに速く打てるように見えるのか｜「速く見える打ち方」と本当に速い打ち方</span>
+                    </a>
+                    <a class="sidebar-card" href="column-typing-speed.html">
+                        <span class="sidebar-card__cat">タイピング</span>
+                        <span class="sidebar-card__title">タイピング5分で何文字？｜目安は日本語入力300〜500文字</span>
+                    </a>
+                </section>
+
+                <div class="sidebar-pr">
+                    <span class="sidebar-pr__label">PR</span>
+                    <span class="sidebar-pr__text">広告枠（準備中）</span>
+                </div>
+
+                <section class="sidebar-box sidebar-category">
+                    <h2 class="sidebar-box__title">タイピングの記事</h2>
+                    <div id="sidebar-category-list"></div>
+                    <a class="sidebar-category__more" href="hub-typing.html">一覧を見る</a>
+                </section>
+            </aside>
+        </div>
+        </main>
 
             <footer>
                 <div class="footer-links">
@@ -364,5 +416,6 @@
         </div>
         <a href="#" id="back-to-top" class="back-to-top">↑</a>
         <script src="js/main.js"></script>
+        <script src="js/sidebar.js?v=20261217"></script>
                 </body>
                 </html>
