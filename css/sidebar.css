@@ -1,0 +1,402 @@
+/* ぱそトレ！ 右サイドバー（2026-12-17 全記事・ハブ展開）
+   読み込み順：style.css → portal-shared.css → sidebar.css（最後） */
+
+body.sidebar-page #app {
+    max-width: 1180px;
+}
+
+.sidebar-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    max-width: 1128px;
+    margin: 0 auto;
+}
+
+.sidebar-layout article.static-page {
+    flex: 1 1 auto;
+    width: 100%;
+    max-width: 800px !important;
+    margin: 15px 0 80px !important;
+}
+
+.sidebar {
+    flex: 0 0 300px;
+    width: 300px;
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sidebar-box {
+    background: #ffffff;
+    border: 1px solid #e5e0d8;
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.sidebar-box__title {
+    margin: 0 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 3px solid #f2b705;
+    color: #111827;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+/* プロフィール */
+.sidebar-profile__head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.sidebar-profile__icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.sidebar-profile__name {
+    margin: 0;
+    font-weight: 700;
+    font-size: 1.05rem;
+    line-height: 1.4;
+}
+
+.sidebar-profile__text {
+    margin: 0 0 12px;
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.sidebar-profile__request {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    border: 2px solid #3498db;
+    border-radius: 8px;
+    color: #2980b9;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-decoration: none;
+}
+
+.sidebar-profile__request:hover {
+    background: #3498db;
+    color: #ffffff;
+}
+
+.sidebar-profile__sns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    margin-top: 12px;
+    font-size: 0.85rem;
+}
+
+.sidebar-profile__sns a {
+    color: #2980b9;
+    text-decoration: none;
+}
+
+.sidebar-profile__sns a:hover {
+    text-decoration: underline;
+}
+
+/* 検索 */
+.sidebar-search__input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 1px solid #dcdde1;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+.sidebar-search__results {
+    margin: 10px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.sidebar-search__item {
+    border-top: 1px solid #f1f3f5;
+}
+
+.sidebar-search__item a {
+    display: block;
+    padding: 8px 2px;
+    color: #111827;
+    font-size: 0.88rem;
+    line-height: 1.5;
+    text-decoration: none;
+}
+
+.sidebar-search__item a:hover {
+    color: #2980b9;
+}
+
+.sidebar-search__none {
+    padding: 8px 2px;
+    color: #6b7280;
+    font-size: 0.88rem;
+}
+
+/* 人気記事・PR（正方形カード） */
+.sidebar-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    aspect-ratio: 1 / 1;
+    margin-bottom: 14px;
+    padding: 18px;
+    border: 1px solid #e5e0d8;
+    border-radius: 12px;
+    background: #fffdf7;
+    color: #111827;
+    text-decoration: none;
+}
+
+.sidebar-card:last-child {
+    margin-bottom: 0;
+}
+
+.sidebar-card:hover {
+    border-color: #f2b705;
+}
+
+.sidebar-card__cat {
+    align-self: flex-start;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: #111827;
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.sidebar-card__title {
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 1.6;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.sidebar-pr {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    aspect-ratio: 1 / 1;
+    border: 1px dashed #b8b2a7;
+    border-radius: 12px;
+    background: #fafafa;
+    color: #6b7280;
+    text-align: center;
+    padding: 18px;
+}
+
+.sidebar-pr__label {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 2px 8px;
+    border: 1px solid #6b7280;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #374151;
+    background: #ffffff;
+}
+
+.sidebar-pr__text {
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* カテゴリ記事（半分サイズ） */
+.sidebar-category__item {
+    display: block;
+    padding: 10px 2px;
+    border-top: 1px solid #f1f3f5;
+    color: #111827;
+    font-size: 0.88rem;
+    line-height: 1.55;
+    text-decoration: none;
+}
+
+.sidebar-category__item:first-child {
+    border-top: none;
+    padding-top: 0;
+}
+
+.sidebar-category__item:hover {
+    color: #2980b9;
+}
+
+.sidebar-category__more {
+    display: block;
+    margin-top: 12px;
+    text-align: right;
+    color: #2980b9;
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.sidebar-category__more:hover {
+    text-decoration: underline;
+}
+
+/* 1024px以下：1カラム、サイドバーは記事の下へ */
+@media (max-width: 1024px) {
+    .sidebar-layout {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .sidebar-layout article.static-page {
+        margin: 15px auto 40px !important;
+    }
+
+    .sidebar {
+        flex: none;
+        width: 100%;
+        max-width: 800px;
+        margin: 0 auto 60px;
+    }
+
+    .sidebar-card,
+    .sidebar-pr {
+        aspect-ratio: auto;
+        min-height: 120px;
+    }
+}
+
+/* 練習・5分間テスト（play.html / test.html、2026-12-17追加）
+   タイピング画面・結果画面の左右には何も置かず、幅も元のまま。
+   その下部の解説エリア（article.static-page）から800+300にする。 */
+body.game-body.sidebar-page #app,
+body.test-body.sidebar-page #app {
+    width: 100%;
+    max-width: 1180px;
+}
+
+body.game-body.sidebar-page main > section.screen {
+    max-width: 980px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+body.test-body.sidebar-page main.test-main-wrapper {
+    max-width: 1180px;
+}
+
+body.test-body.sidebar-page main > section.test-screen-container {
+    max-width: 980px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* PR枠は準備中のため非表示（2026-12-17 tak指示）。アフィリエイト開始時にこの行を消す */
+.sidebar-pr { display: none; }
+
+/* プロフィールはサイドバー最下部（2026-12-17 tak指示） */
+.sidebar-profile { order: 99; }
+/* 依頼ボタンの文字折れ防止 */
+.sidebar-profile__request { font-size: 0.82rem; padding: 10px 4px; white-space: nowrap; }
+
+/* SNSリンクはアイコンだけ（2026-12-17 tak指示） */
+.sidebar-profile__sns {
+    gap: 10px;
+    align-items: center;
+}
+.sidebar-profile__sns-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: #24506e;
+}
+.sidebar-profile__sns-icon svg {
+    width: 24px;
+    height: 24px;
+    display: block;
+}
+.sidebar-profile__sns-icon:hover {
+    color: #0e7c7b;
+    background: #eef4f7;
+    text-decoration: none;
+}
+
+/* 上端を中央部（記事枠）とそろえる（2026-12-17 tak指摘） */
+.sidebar-layout article.static-page { margin-top: 30px !important; }
+.sidebar { margin-top: 30px; }
+body.game-body .sidebar, body.test-body .sidebar { margin-top: 180px; }
+@media (max-width: 1024px) {
+    .sidebar { margin-top: 0; }
+    body.game-body .sidebar, body.test-body .sidebar { margin-top: 0; }
+}
+
+/* プロフィール カバー化（2026-12-18 tak採用 案B） */
+.sidebar-profile { overflow: hidden; padding-top: 0; text-align: center; }
+.sidebar-profile::before {
+    content: "";
+    display: block;
+    height: 96px;
+    margin: 0 -18px;
+    background: url("../img/sidebar-profile-cover.jpg") center / cover no-repeat;
+}
+.sidebar-profile__head { flex-direction: column; margin-top: -34px; }
+.sidebar-profile__icon { width: 68px; height: 68px; border: 3px solid #fff; background: #fff; }
+.sidebar-profile__text { text-align: left; }
+.sidebar-profile__sns { justify-content: center; }
+
+/* 人気記事 小型化＋場面画像（2026-12-18 tak採用） */
+.sidebar-card {
+    flex-direction: row;
+    align-items: center;
+    aspect-ratio: auto;
+    padding: 10px;
+    gap: 12px;
+}
+.sidebar-card::before {
+    content: "";
+    flex: 0 0 84px;
+    width: 84px;
+    height: 62px;
+    border-radius: 8px;
+    background-position: center;
+    background-size: cover;
+}
+.sidebar-card[href*="column-interview"]::before { background-image: url("../img/sidebar-popular-interview.jpg"); }
+.sidebar-card[href*="column-vivant-typing"]::before { background-image: url("../img/sidebar-popular-vivant.jpg"); }
+.sidebar-card[href*="column-typing-speed"]::before { background-image: url("../img/sidebar-popular-speed.jpg"); }
+.sidebar-card__cat { display: none; }
+.sidebar-card__title { font-size: 0.88rem; line-height: 1.5; -webkit-line-clamp: 3; }
+
+/* 並び順：人気→おすすめ→カテゴリ→検索→プロフィール（2026-12-18） */
+.sidebar-popular { order: 1; }
+.sidebar-recommend { order: 2; }
+.sidebar-category { order: 3; }
+.sidebar-search { order: 4; }
+.sidebar-profile { order: 99; }
+
+/* おすすめ記事はimgを使うので人気記事用の::beforeを消す */
+.sidebar-recommend .sidebar-card::before { display: none; }
+
+/* 依頼ボタンは条件未定のため非表示（2026-12-18 tak判断）。再開時はこの行を消す */
+.sidebar-profile__request { display: none; }
