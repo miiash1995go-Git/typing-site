@@ -106,6 +106,12 @@
             });
             if (!articles.length) throw new Error('no articles');
 
+            if (categoryList && !category) {
+                var cats={}; articles.forEach(function(a){(cats[a.category]=cats[a.category]||[]).push(a);});
+                Object.keys(cats).forEach(function(c){cats[c].slice(-2).forEach(function(a){var l=document.createElement('a');l.className='sidebar-category__item';l.href=a.url;l.textContent=a.title;categoryList.appendChild(l);});});
+                var h=categoryBox&&categoryBox.querySelector('h2,h3'); if(h)h.textContent='カテゴリ別 最新記事';
+                if(moreLink)moreLink.style.display='none';
+            }
             /* カテゴリ記事：同じカテゴリの全件（今の記事は除く） */
             if (categoryList && category) {
                 /* PCスキルは windows / word / excel をまとめて出す */
