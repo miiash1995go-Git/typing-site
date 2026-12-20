@@ -43,9 +43,10 @@
     <!-- 4. CSS資産（正典：資産化された共有スタイル） -->
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/portal-shared.css">
+<link rel="stylesheet" href="css/sidebar.css?v=20261219">
 </head>
 
-<body class="portal-page">
+<body class="sidebar-page index-page portal-page">
     <div id="app">
  <!-- 統合ヘッダー：最新8カテゴリ ＆ 3カラムセンターロゴ構造 -->
         <header>
@@ -95,25 +96,19 @@
         <main class="portal-main">
             
         <!-- ① ヒーローセクション：1024px物理座標固定モデル (v20.7.22.85) -->
-            <section class="index-hero">
-                <!-- プリセット済み画像（hero-base01.png） -->
-                <img src="img/hero-base01.jpg" class="hero-base-img" alt="ぱそトレ！">
-
-                <!-- アクションエリア：1024pxの画像キャンバスに対し px で物理配置 -->
-                <div class="index-hero__action-area">
-                    <a href="play.html" class="hero-cta-btn" aria-label="タイピング練習を始める">
+            <section class="index-hero hero-html">
+<div class="hero-html__text">
+<p class="hero-html__badge">現役パソコン講師がつくる</p>
+<h1 class="hero-html__title">「わからない」を、<br><span>「できる」</span>に。</h1>
+<p class="hero-html__sub">パソコンの基本から、就職・転職、そして仕事へ。</p>
+<a href="play.html" class="hero-cta-btn" aria-label="タイピング練習を始める">
                         <span class="hero-cta-btn__icon">⌨</span>
                         <span class="hero-cta-btn__text" aria-hidden="true"><span class="cta-char">タ</span><span class="cta-char">イ</span><span class="cta-char">ピ</span><span class="cta-char">ン</span><span class="cta-char">グ</span><span class="cta-char">練</span><span class="cta-char">習</span><span class="cta-char">を</span><span class="cta-char">始</span><span class="cta-char">め</span><span class="cta-char">る</span></span>
                         <span class="hero-cta-btn__arrow">→</span>
                     </a>
-                    
-                    <div class="hero-sub-guide">
-                        <a href="hub-typing.html" class="hero-sub-link">
-                            <span class="hero-sub-link__main">タイピングの基本から学ぶ →</span>
-                        </a>
-                    </div>
-                </div>
-            </section>
+</div>
+<img class="hero-html__img" src="img/hero-right.jpg" alt="">
+</section>
 
             <!-- スマホ用CTA：ヒーロー内のボタンはスマホ幅で非表示になるため、ヒーロー直下にスマホ用のボタンを出す。練習はスマホではできないので、文言とリンク先はタイピングガイドへ変更 -->
             <div class="index-mobile-cta">
@@ -127,8 +122,9 @@
             <!-- News1件目を自動抽出するお知らせバー -->
             <div id="new-article-announce" class="new-article-announce hidden"></div>
 
+<div class="sidebar-layout index-layout"><div class="index-main">
 <!-- ② サイトの目的：ひと言で伝える -->
-            <section class="section-container" style="margin-top: 80px;">
+            <section class="section-container" style="margin-top: 30px;">
                 <div class="static-page" style="max-width: 960px; text-align: center; padding: 40px;">
                     <h1 class="index-concept-title">
                         ぱそトレ！は、パソコン初心者が「できる」を積み重ね、就職と仕事につなげる学習サイトです。
@@ -411,7 +407,7 @@
                                 <span class="news-tag tag-column">現場コラム</span>
                             </div>
                             <div class="news-content">
-                                <a href="column-takahashi-fumiya-typing.html" class="news-text"><span class="news-sep">｜</span>「俳優の高橋文哉さんのタイピング場面｜遊びの練習が仕事に効く理由」　を公開</a>
+                                <a href="column-takahashi-fumiya-typing.html" class="news-text"><span class="news-sep">｜</span>「俳優の高橋文哉さんのタイピング場面」を公開</a>
                             </div>
                         </div>
 
@@ -506,7 +502,7 @@
                                 <span class="news-tag tag-column">現場コラム</span>
                             </div>
                             <div class="news-content">
-                                <a href="column-vivant-typing.html" class="news-text"><span class="news-sep">｜</span>「VIVANTのブルーウォーカーは、なぜあんなに速く打てるように見えるのか」　を公開</a>
+                                <a href="column-vivant-typing.html" class="news-text"><span class="news-sep">｜</span>「VIVANTのブルーウォーカーの速さ」を公開</a>
                             </div>
                         </div>
 
@@ -517,7 +513,7 @@
                                 <span class="news-tag tag-column">現場コラム</span>
                             </div>
                             <div class="news-content">
-                                <a href="column-excel-functions-by-role.html" class="news-text"><span class="news-sep">｜</span>「Excel関数は、立場で覚えるものが変わる｜入力する人・作る人・修正する人」を公開</a>
+                                <a href="column-excel-functions-by-role.html" class="news-text"><span class="news-sep">｜</span>「Excel関数は立場で覚えるものが変わる」を公開</a>
                             </div>
                         </div>
 
@@ -528,7 +524,7 @@
                                 <span class="news-tag tag-career">就職・転職</span>
                             </div>
                             <div class="news-content">
-                                <a href="column-online-interview-camera-mic-check.html" class="news-text"><span class="news-sep">｜</span>「オンライン面接の前に、カメラとマイクだけ確かめる｜Zoom・Teams・Meetのテスト」を公開</a>
+                                <a href="column-online-interview-camera-mic-check.html" class="news-text"><span class="news-sep">｜</span>「オンライン面接前のカメラ・マイク確認」を公開</a>
                             </div>
                         </div>
 
@@ -539,7 +535,7 @@
                                 <span class="news-tag tag-ai">生成AI</span>
                             </div>
                             <div class="news-content">
-                                <a href="column-ai-own-words.html" class="news-text"><span class="news-sep">｜</span>「AIで作った志望動機・自己PRの直し方｜面接で話せる自分の言葉に戻す」を公開</a>
+                                <a href="column-ai-own-words.html" class="news-text"><span class="news-sep">｜</span>「AIで作った自己PRの直し方」を公開</a>
                             </div>
                         </div>
 
@@ -550,7 +546,7 @@
                                 <span class="news-tag tag-typing">タイピング</span>
                             </div>
                             <div class="news-content">
-                                <a href="column-typing-record.html" class="news-text"><span class="news-sep">｜</span>「タイピング練習の記録表をExcelで作る｜AIに記録を見せて助言をもらう進め方」を公開</a>
+                                <a href="column-typing-record.html" class="news-text"><span class="news-sep">｜</span>「タイピング記録表をExcelで作る」を公開</a>
                             </div>
                         </div>
 
@@ -561,7 +557,7 @@
                                 <span class="news-tag tag-ai">生成AI</span>
                             </div>
                             <div class="news-content">
-                                <a href="column-ai-image-instructions.html" class="news-text"><span class="news-sep">｜</span>「AI画像生成の指示（プロンプト）の書き方｜5つの材料と直し方」を公開</a>
+                                <a href="column-ai-image-instructions.html" class="news-text"><span class="news-sep">｜</span>「AI画像生成の指示の書き方」を公開</a>
                             </div>
                         </div>
 
@@ -572,7 +568,7 @@
                                 <span class="news-tag tag-career">就職・転職</span>
                             </div>
                             <div class="news-content">
-                                <a href="column-ai-kyujinhyo-read.html" class="news-text"><span class="news-sep">｜</span>「求人票の見方｜週休二日制・固定残業代・有給、損する表示の見抜き方」を公開</a>
+                                <a href="column-ai-kyujinhyo-read.html" class="news-text"><span class="news-sep">｜</span>「求人票の見方」を公開</a>
                             </div>
                         </div>
 
@@ -605,7 +601,7 @@
                                 <span class="news-tag tag-career">就職・転職</span>
                             </div>
                             <div class="news-content">
-                                <a href="guide-career-resume.html" class="news-text"><span class="news-sep">｜</span>「履歴書をパソコンで作る全手順｜テンプレート入手からPDF提出まで」を公開</a>
+                                <a href="guide-career-resume.html" class="news-text"><span class="news-sep">｜</span>「履歴書をパソコンで作る全手順」を公開</a>
                             </div>
                         </div>
 
@@ -616,7 +612,7 @@
                                 <span class="news-tag tag-column">現場コラム</span>
                             </div>
                             <div class="news-content">
-                                <a href="column-image-formats.html" class="news-text"><span class="news-sep">｜</span>「画像の形式はどれを選ぶ？｜JPEGとPNGの違いと使い分け」を公開</a>
+                                <a href="column-image-formats.html" class="news-text"><span class="news-sep">｜</span>「画像の形式はどれを選ぶ？」を公開</a>
                             </div>
                         </div>
 
@@ -627,7 +623,7 @@
                                 <span class="news-tag tag-column">現場コラム</span>
                             </div>
                             <div class="news-content">
-                                <a href="column-screen-text-too-small.html" class="news-text"><span class="news-sep">｜</span>「パソコンの文字が小さいときの対処法｜Windows 11で文字・画面を大きくする」を公開</a>
+                                <a href="column-screen-text-too-small.html" class="news-text"><span class="news-sep">｜</span>「パソコンの文字が小さいときの対処法」を公開</a>
                             </div>
                         </div>
 
@@ -638,7 +634,7 @@
                                 <span class="news-tag tag-column">現場コラム</span>
                             </div>
                             <div class="news-content">
-                                <a href="column-excel-matomete.html" class="news-text"><span class="news-sep">｜</span>「『Excelでまとめて』と言われたら、まず確認する5つのこと」を公開</a>
+                                <a href="column-excel-matomete.html" class="news-text"><span class="news-sep">｜</span>「『Excelでまとめて』と言われたら」を公開</a>
                             </div>
                         </div>
 
@@ -649,7 +645,7 @@
                                 <span class="news-tag tag-career">就職・転職</span>
                             </div>
                             <div class="news-content">
-                                <a href="column-data-entry-typing-test.html" class="news-text"><span class="news-sep">｜</span>「データ入力のタイピングテストとは？適性検査の中身と本番対策」を公開</a>
+                                <a href="column-data-entry-typing-test.html" class="news-text"><span class="news-sep">｜</span>「データ入力のタイピングテストとは？」を公開</a>
                             </div>
                         </div>
 
@@ -660,7 +656,7 @@
                                 <span class="news-tag tag-ai">生成AI</span>
                             </div>
                             <div class="news-content">
-                                <a href="column-chatgpt-work-safety.html" class="news-text"><span class="news-sep">｜</span>「仕事でChatGPTを使っても大丈夫？会社のルールと情報漏洩を防ぐ注意点」を公開</a>
+                                <a href="column-chatgpt-work-safety.html" class="news-text"><span class="news-sep">｜</span>「仕事でChatGPTを使っても大丈夫？」を公開</a>
                             </div>
                         </div>
 
@@ -704,7 +700,7 @@
                                 <span class="news-tag tag-career">就職・転職</span>
                             </div>
                             <div class="news-content">
-                                <a href="column-haken-typing-test.html" class="news-text"><span class="news-sep">｜</span>「派遣登録のタイピングテストとは？落ちる？受ける前の準備と考え方」を公開</a>
+                                <a href="column-haken-typing-test.html" class="news-text"><span class="news-sep">｜</span>「派遣登録のタイピングテストとは？」を公開</a>
                             </div>
                         </div>
 
@@ -715,7 +711,7 @@
                                 <span class="news-tag tag-windows">Windows</span>
                             </div>
                             <div class="news-content">
-                                <a href="guide-windows-first-steps.html" class="news-text"><span class="news-sep">｜</span>「パソコン買ったら最初にやること｜ネット接続とWindows Update」を公開</a>
+                                <a href="guide-windows-first-steps.html" class="news-text"><span class="news-sep">｜</span>「パソコン買ったら最初にやること」を公開</a>
                             </div>
                         </div>
 
@@ -726,7 +722,7 @@
                                 <span class="news-tag tag-column">現場コラム</span>
                             </div>
                             <div class="news-content">
-                                <a href="column-typing-number.html" class="news-text"><span class="news-sep">｜</span>「タッチタイピングの数字キーの覚え方｜指の位置と練習のコツ」を公開</a>
+                                <a href="column-typing-number.html" class="news-text"><span class="news-sep">｜</span>「タッチタイピングの数字キーの覚え方」を公開</a>
                             </div>
                         </div>
 
@@ -758,7 +754,7 @@
                                 <span class="news-tag tag-windows">Windows</span>
                             </div>
                             <div class="news-content">
-                                <a href="guide-pc-selection.html" class="news-text"><span class="news-sep">｜</span>「失敗しないパソコンの選び方｜事務・学習用に講師が勧めるスペック」の記事を更新</a>
+                                <a href="guide-pc-selection.html" class="news-text"><span class="news-sep">｜</span>「失敗しないパソコンの選び方」の記事を更新</a>
                             </div>
                         </div>
                         <!-- 最新ニュース（2026.10.12） -->
@@ -768,7 +764,7 @@
                                 <span class="news-tag tag-windows">Windows</span>
                             </div>
                             <div class="news-content">
-                                <a href="guide-windows-multi.html" class="news-text"><span class="news-sep">｜</span>「Windowsで画面を並べて作業する方法」の記事をより詳細に更新</a>
+                                <a href="guide-windows-multi.html" class="news-text"><span class="news-sep">｜</span>「Windowsで画面を並べて作業する方法」を更新</a>
                             </div>
                         </div>
                         <!-- 最新ニュース（2026.10.11） -->
@@ -974,7 +970,59 @@
                 </div>
             </section>
 
-        </main>
+        
+</div>
+<aside class="sidebar" data-category="">
+                <section class="sidebar-box sidebar-profile">
+                    <div class="sidebar-profile__head">
+                        <img class="sidebar-profile__icon" src="img/sidebar-icon.jpg" alt="">
+                        <p class="sidebar-profile__name">ぱそトレ！みい先生</p>
+                    </div>
+                    <p class="sidebar-profile__text">現役パソコン講師。初心者から転職を目指す方まで、タッチタイピング・AI研修・パソコン指導をしています。タイピング個別指導は400名以上。</p>
+                    <a class="sidebar-profile__request" href="contact.html">AI研修・パソコン指導のご依頼はこちら</a>
+                    <nav class="sidebar-profile__sns">
+                        <a href="https://x.com/pasotore_mii" target="_blank" rel="noopener">X</a>
+                        <a href="https://www.instagram.com/miiash1995go/" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.youtube.com/@pasotore_mii" target="_blank" rel="noopener">YouTube</a>
+                        <a href="https://note.com/pasotore" target="_blank" rel="noopener">note</a>
+                    </nav>
+                </section>
+
+                <section class="sidebar-box sidebar-search">
+                    <h2 class="sidebar-box__title">記事を探す</h2>
+                    <input class="sidebar-search__input" id="sidebar-search-input" type="search" placeholder="キーワードで探す" aria-label="記事をキーワードで探す">
+                    <ul class="sidebar-search__results" id="sidebar-search-results"></ul>
+                </section>
+
+                <section class="sidebar-box sidebar-popular">
+                    <h2 class="sidebar-box__title">人気記事</h2>
+                    <a class="sidebar-card" href="column-interview.html">
+                        <span class="sidebar-card__cat">就職・転職</span>
+                        <span class="sidebar-card__title">面接で行われるタイピングテストとは？｜評価基準と本番対策</span>
+                    </a>
+                    <a class="sidebar-card" href="column-vivant-typing.html">
+                        <span class="sidebar-card__cat">現場コラム</span>
+                        <span class="sidebar-card__title">VIVANTのブルーウォーカーは、なぜあんなに速く打てるように見えるのか｜「速く見える打ち方」と本当に速い打ち方</span>
+                    </a>
+                    <a class="sidebar-card" href="column-typing-speed.html">
+                        <span class="sidebar-card__cat">タイピング</span>
+                        <span class="sidebar-card__title">タイピング5分で何文字？｜目安は日本語入力300〜500文字</span>
+                    </a>
+                </section>
+
+                <div class="sidebar-pr">
+                    <span class="sidebar-pr__label">PR</span>
+                    <span class="sidebar-pr__text">広告枠（準備中）</span>
+                </div>
+
+                <section class="sidebar-box sidebar-category">
+                    <h2 class="sidebar-box__title">タイピングの記事</h2>
+                    <div id="sidebar-category-list"></div>
+                    <a class="sidebar-category__more" href="hub-typing.html">一覧を見る</a>
+                </section>
+            </aside>
+</div>
+</main>
         <hr class="section-divider">
 
 
@@ -994,5 +1042,6 @@
 
     <!-- 共通ロジックの読み込み -->
     <script src="js/main.js"></script>
+<script src="js/sidebar.js?v=20261219"></script>
 </body>
 </html>
