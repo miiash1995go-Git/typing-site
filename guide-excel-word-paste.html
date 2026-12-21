@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excelの表をWordに貼ると崩れるとき｜表・図・リンクの選び方｜ぱそトレ！</title>
+    <meta name="description" content="Excelの表をWordに貼ると、右にはみ出したり行が高くなったりします。表・図・リンクの選び方と、古い数字を渡さない確認を現役パソコン講師が初心者向けに整理します。">
+    <meta property="og:image" content="https://miitype.com/img/og-image.jpg">
+    <link rel="canonical" href="https://miitype.com/guide-excel-word-paste.html">
+    <link rel="icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Roboto+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+    <!-- アドセンス -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6634013670088700" crossorigin="anonymous"></script>
+
+    <!-- 管理者除外スクリプト -->
+    <script>
+        if (localStorage.getItem('pasotore_admin') === 'true') {
+            window['ga-disable-G-KWS4RPPBVV'] = true;
+            console.log("【ぱそトレ！管理者モード】GA4計測は現在オフになっています。");
+        }
+    </script>
+     
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWS4RPPBVV"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-KWS4RPPBVV');
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/portal-shared.css">
+    <link rel="stylesheet" href="css/sidebar.css?v=20261217">
+</head>
+<body class="portal-page sidebar-page">
+    <div id="app">
+        <!-- 統合ヘッダー -->
+        <header>
+            <div class="header-inner">
+                <a href="./" class="header-logo-link">
+                    <img src="img/logo.png" alt="ぱそトレ！" class="header-logo-img">
+                </a>
+                <nav class="header-nav">
+                    <div class="nav-grid">
+                        <a href="./" class="nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                        <a href="hub-typing.html" class="nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                        <a href="hub-pcskills.html" class="nav-item active"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                        <a href="hub-ai.html" class="nav-item"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                        <a href="hub-career.html" class="nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                        <a href="hub-column.html" class="nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                    </div>
+                    <button class="mobile-menu-trigger" id="mobile-menu-btn">
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="menu-label">メニュー</span>
+                    </button>
+                </nav>
+            </div>
+
+            <div class="mobile-nav-overlay" id="mobile-menu-overlay">
+                <button class="menu-close-btn" id="menu-close-btn">×</button>
+                <div class="mobile-nav-grid">
+                    <a href="./" class="mobile-nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                    <a href="hub-typing.html" class="mobile-nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                    <a href="hub-pcskills.html" class="mobile-nav-item active"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                    <a href="hub-ai.html" class="mobile-nav-item"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                    <a href="hub-career.html" class="mobile-nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                    <a href="hub-column.html" class="mobile-nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                </div>
+            </div>
+        </header>
+
+        <main class="portal-main">
+        <div class="sidebar-layout">
+            <article class="static-page">
+                <nav class="breadcrumb" id="dynamic-breadcrumb"></nav>
+
+                <h1 class="page-title">Excelの表をWordに貼ると崩れるとき｜表・図・リンクの選び方</h1>
+                <p class="page-subtitle">貼る前に、渡し方を決める</p>
+
+                <div class="content-body">
+
+                <div class="article-body">
+<p>Excelで作った表を、Wordの文書に貼る。</p>
+<p>仕事でも、就職活動の書類でも、よくある作業です。</p>
+<p>ところが、貼ったとたんに表が右にはみ出したり、行が妙に高くなったりします。</p>
+<p>罫線が消えたように見えたり、列の幅がばらばらになったりすることもあります。</p>
+<p>直そうとして列をドラッグすると、今度は別の列がずれてしまいます。</p>
+<br>
+<p>これは、操作が下手だからではありません。</p>
+<p><strong><span class="marker-yellow">貼り付けは、見た目を運ぶ操作ではなく、相手に何を渡すかを決める操作です。</span></strong></p>
+<br>
+<p>相手があとで直すのか。</p>
+<p>見せるだけでよいのか。</p>
+<p>元のExcelが変わったら、Wordも変わってほしいのか。</p>
+<p>ここを先に決めると、貼り方は自然に決まります。</p>
+<p>この記事では、表・図・リンクの3つの渡し方と、崩れたときの直し方を整理します。</p>
+<p>画面のタブやボタンの名前は、Microsoft 365や2021など、バージョンで少し変わる場合があります。</p>
+
+<div class="info-note-box">
+<strong class="note-title">目次</strong>
+<ul>
+<li><a href="#why">なぜ、貼ると崩れるのか</a></li>
+<li><a href="#choose">まず決めるのは、相手に何を渡すか</a>
+<ul>
+<li><a href="#as-table">相手が直すなら、表のまま渡す</a></li>
+<li><a href="#as-picture">見せるだけなら、図として渡す</a></li>
+<li><a href="#as-link">元が変わるなら、リンクで渡す</a></li>
+</ul>
+</li>
+<li><a href="#fix">はみ出した表を、幅に収める</a></li>
+<li><a href="#old">古い数字を渡さないための確認</a></li>
+<li><a href="#before">貼る前に、Excel側で整えておくこと</a></li><li><a href="#mail">メールで送ると、また崩れる理由</a></li><li><a href="#check">渡す前の、印刷プレビュー確認</a></li><li><a href="#faq">よくある質問</a></li>
+</ul>
+</div>
+
+<h2 id="why">なぜ、貼ると崩れるのか</h2>
+<p>ExcelとWordでは、紙の考え方が違います。</p>
+<p>Excelは、列の幅を自由に広げられる場所です。</p>
+<p>画面の右へ、どこまでも表を伸ばせます。</p>
+<p>Wordは、決まった用紙の幅の中で文章を読む場所です。</p>
+<p>余白も決まっていて、文字が入る幅には限りがあります。</p>
+<br>
+<p>Excelで横に広い表を、そのままの幅でWordへ持ってくると、用紙からはみ出します。</p>
+<p>行の高さも、Wordの行の決まりに合わせて広がることがあります。</p>
+<p>だから、貼った直後の崩れは、失敗ではありません。</p>
+<p><strong>場所が変わったので、幅の決め直しが必要になっただけです。</strong></p>
+<br>
+<p>ここで列を1つずつドラッグして直し始めると、時間がかかります。</p>
+<p>先に貼り方を選び直すほうが、ずっと早いです。</p>
+<p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-magnifier.png" alt="" width="110" height="110" loading="lazy"></p>
+
+<h2 id="choose">まず決めるのは、相手に何を渡すか</h2>
+<p>Excelで表を選んでコピーし、Wordで貼り付けると、表の右下に小さなボタンが出ます。</p>
+<p>「貼り付けのオプション」です。</p>
+<p>ここで、貼り方を選び直せます。</p>
+<p>「ホーム」タブの「貼り付け」の下にある矢印からも、同じ選び方ができます。</p><div class="article-image article-image--full"><img src="img/Excel/guide-excel-word-paste-01.jpg" alt="貼り付けオプションのボタン"></div><p class="small-text">▲ 貼り付けオプションのボタン</p><p></p>
+<br>
+<p>選び方は、大きく3つです。</p>
+<ul>
+<li>表のまま渡す</li>
+<li>図として渡す</li>
+<li>リンクで渡す</li>
+</ul>
+<p>名前を覚える前に、相手のことを考えてください。</p>
+
+<br>
+<h3 id="as-table">相手が直すなら、表のまま渡す</h3>
+<p>相手が数字を直したり、行を足したりするなら、表のまま貼ります。</p>
+<p>「元の書式を保持」を選ぶと、Excelの色や文字の形がそのまま残ります。</p>
+<p>「貼り付け先のスタイルを使用」を選ぶと、Wordの文書に合わせた、飾りのない表になります。</p>
+<br>
+<p>報告書のように、Wordの文章が主役の文書では、後者のほうがなじむことが多いです。</p>
+<p>Excelの色をそのまま持ち込むと、文書の中で表だけ浮いて見えるからです。</p>
+<p>どちらを選んでも、数字はWordの中で直せます。</p>
+<p>ただし、Wordで直した数字は、元のExcelには戻りません。</p>
+<p><strong><span class="marker-yellow">表のまま渡すと、直せる代わりに、元の表とは別々に育ちます。</span></strong></p>
+<br>
+<p>あとで「Excelの数字と違う」と言われないよう、直す場所は1つに決めておくのが大事です。</p>
+
+<br>
+<h3 id="as-picture">見せるだけなら、図として渡す</h3>
+<p>相手に見せるだけで、直す必要がないなら、「図」を選びます。</p>
+<p>表が1枚の画像として貼られます。</p>
+<p>大きすぎる場合は、用紙の幅に合わせて縮むので、はみ出しにくくなります。</p>
+<p>Excelで見えていた色や罫線も、そのまま残ります。</p>
+<br>
+<p>その代わり、数字は修正できません。</p>
+<p>画像の中の文字は、クリックしても書き換えられないからです。</p>
+<p>数字が変わったら、Excelで直して、貼り直すことになります。</p>
+<br>
+<p>それでも、提出用の文書では図が向いている場面が多いです。</p>
+<p>相手のWordで開いたときに、列幅が変わって崩れる心配が少ないからです。</p>
+<p>メールで送る文書でも、見た目が保たれやすくなります。</p>
+<p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-coffee-yellow.png" alt="" width="110" height="110" loading="lazy"></p>
+
+<br>
+<h3 id="as-link">元が変わるなら、リンクで渡す</h3>
+<p>Excelの数字がこれからも変わり、Wordも同じ数字でいてほしい。</p>
+<p>そういうときは、「リンク（元の書式を保持）」や「リンク（貼り付け先のスタイルを使用）」を選びます。</p>
+<p>Wordの表が、元のExcelとつながります。</p>
+<p>Excelを直すと、Word側も新しい数字に更新できます。</p>
+<br>
+<p>便利な反面、つながりが切れることもあります。</p>
+<p>Excelファイルの名前や保存場所を変えると、Wordは元の場所を見失います。</p>
+<p>相手にWordだけ送っても、相手のパソコンには元のExcelがありません。</p>
+<br>
+<p><strong>リンクは、自分の手元で作業を続けるときの道具です。</strong></p>
+<br>
+<p>人に渡す前には、リンクを解除するか、図として貼り直すか、決めてください。</p>
+<p>解除の仕方は、あとの節で書きます。</p>
+
+<h2 id="fix">はみ出した表を、幅に収める</h2>
+<p>表のまま貼って、右にはみ出してしまった。</p>
+<p>そのときは、列を1つずつ直す前に、表全体を幅に合わせます。</p>
+<br>
+<p style="margin-left: 1.5em; margin-bottom: 2em;">1．表の中をクリックします。</p>
+<p style="margin-left: 1.5em; margin-bottom: 2em;">2．「テーブルレイアウト」タブを開きます。</p>
+<p style="margin-left: 1.5em; margin-bottom: 2em;">3．「自動調整」から「ウィンドウ幅に自動調整」を選びます。</p>
+<br>
+<p><div class="article-image article-image--full"><img src="img/Excel/guide-excel-word-paste-02.jpg" alt="調整前、表がはみ出している"></div><p class="small-text">▲ 調整前、表がはみ出している</p><p>これで、表全体が用紙の幅に収まります。</p></p>
+<p>そのあとで、狭すぎる列や広すぎる列だけを、少し直します。</p>
+<p>順番が逆だと、直した列がまたずれてしまいます。</p><div class="article-image article-image--full"><img src="img/Excel/guide-excel-word-paste-03.jpg" alt="ウィンドウ幅に自動調整で収まった表"></div><p class="small-text">▲ ウィンドウ幅に自動調整で収まった表</p><p></p>
+<br>
+<p>行が妙に高くなる場合は、セルの中の文字が折り返していることがあります。</p>
+<p>列が狭くなった分、文字が2行、3行になっているのです。</p>
+<p>見出しの言葉を短くするか、列を少し広げると収まります。</p>
+<br>
+<p>罫線が消えたように見える場合は、Excel側で罫線を引いていなかった可能性があります。</p>
+<p>Excelの画面の薄い線は、印刷や貼り付けでは出ない線です。</p>
+<p>見せたい線は、Excelで罫線として引いてからコピーしてください。</p>
+<p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-checklist.png" alt="" width="110" height="110" loading="lazy"></p>
+
+<br>
+<h3>グラフを貼るときも、考え方は同じです</h3>
+<p>ExcelのグラフをWordに貼るときも、選び方は同じです。</p>
+<p>見せるだけなら図、数字が変わるならリンク、という分け方です。</p>
+<p>グラフは表より大きく貼られることが多いので、はみ出しにも注意してください。</p>
+<p>貼ったあとに角をドラッグして小さくするときは、縦と横の割合が崩れないよう、角の丸を斜めに動かします。</p>
+<p>横だけを縮めると、グラフの形がゆがんで読みにくくなります。</p>
+<br>
+<p>グラフの題名や軸の言葉も、Excel側で整えてから貼るほうが確実です。</p>
+<p>図として貼ったあとは、言葉を直せないからです。</p>
+<h2 id="old">古い数字を渡さないための確認</h2>
+<p>貼り付けで一番こわいのは、崩れではありません。</p>
+<p><strong><span class="marker-yellow">古い数字のまま、相手に渡してしまうことです。</span></strong></p>
+<br>
+<p>Excelを直したのに、Wordは貼ったときのまま。</p>
+<p>見た目はきれいなので、気づきにくいものです。</p>
+<br>
+<p>渡す前に、3つだけ確認してください。</p>
+<ul>
+<li>数字は、元のExcelと合っているか</li>
+<li>リンクが残っていないか</li>
+<li>相手が開いても崩れないか</li>
+</ul>
+<br>
+<p>リンクした表は、右クリックから「リンク先の更新」で新しい数字にできます。</p>
+<p>人に渡すときは、同じファイル → 情報 → 「ファイルへのリンクの編集」から、リンクを選んで「リンクの解除」、リンクを解除しておくと安心です。</p>
+<p>解除すると、その時点の数字で固定されます。</p>
+<p>あとからExcelを直しても、Wordは変わらなくなります。</p>
+<br>
+<p>私見ですが、提出直前の文書では、図か、リンク解除済みの表が向いています。</p>
+<p>「あとで自動で変わる」仕組みは、作業中は便利でも、渡したあとは事故のもとになるからです。</p>
+<p>便利さと安心は、場面で使い分けるものです。</p>
+
+<h2 id="before">貼る前に、Excel側で整えておくこと</h2>
+<p>貼ってから直すより、貼る前に整えるほうが早い場面があります。</p>
+<p>まず、コピーする範囲です。</p>
+<p>表の見出しから合計まで、必要なところだけを選んでください。</p>
+<p>空の列や空の行まで含めると、Word側で余計な空白になります。</p>
+<p>空白の分だけ表が広がり、はみ出しの原因にもなります。</p>
+<br>
+<p>次に、数字の見え方です。</p>
+<p>Excelで「1,000」と見えている数字は、その見え方のままWordへ渡ります。</p>
+<p>小数点の桁や日付の形も、Excel側の表示が元になります。</p>
+<p>Wordで直すより、Excelで表示を整えてからコピーするほうが確実です。</p>
+<br>
+<p>色も同じです。</p>
+<p>図として貼る場合は、あとから色を変えられません。</p>
+<p>見出しの色や、目立たせたい行の色は、コピーする前に付けておいてください。</p>
+<p><strong>貼る前のひと手間が、貼ったあとの直しを減らします。</strong></p>
+<br>
+<p>列の幅も、極端に広い列がないか見ておくとよいです。</p>
+<p>1つの列だけが広いと、Wordで全体を幅に合わせたときに、他の列が狭くなりすぎます。</p>
+<p>長い言葉が入る列は、Excel側で折り返しにしておくと、Wordでも収まりやすくなります。</p>
+
+<h2 id="mail">メールで送ると、また崩れる理由</h2>
+<p>自分のWordではきれいに見えたのに、相手が開くと崩れている。</p>
+<p>こういう相談も、よくあります。</p>
+<p>相手のパソコンでは、Wordのバージョンや、使える文字の形が違うことがあります。</p>
+<p>表のまま渡すと、列の幅や行の高さが、相手の環境で計算し直されます。</p>
+<br>
+<p>見た目をそのまま届けたい文書では、図として貼る方法が向いています。</p>
+<p>画像は、相手の環境で計算し直されないからです。</p>
+<p>ただし、相手が数字を直す必要がある文書では、図は困ります。</p>
+<p>直せない表を渡されると、相手は打ち直すことになります。</p>
+<br>
+<p>ここでも、決めるのは渡し方です。</p>
+<p>相手に直してほしいのか、見てほしいだけなのか。</p>
+<p><strong><span class="marker-yellow">崩れないことと、直せることは、両立しない場面があります。</span></strong></p>
+<br>
+<p>どちらを優先するかは、文書の目的で決めてください。</p>
+<p>提出して終わりの文書なら、崩れないほう。</p>
+<p>一緒に作っていく文書なら、直せるほうです。</p>
+
+<h2 id="check">渡す前の、印刷プレビュー確認</h2>
+<p>最後に、印刷プレビューで全体を見てください。</p>
+<p>画面では収まって見えても、用紙の端で切れていることがあります。</p>
+<p>表の右端、合計の列、見出しの言葉。</p>
+<p>この3つが見えているかを確認します。</p>
+<br>
+<p style="margin-left: 1.5em; margin-bottom: 2em;">1．「ファイル」タブから「印刷」を開きます。</p>
+<p style="margin-left: 1.5em; margin-bottom: 2em;">2．表が用紙の幅に収まっているか見ます。</p>
+<p style="margin-left: 1.5em; margin-bottom: 2em;">3．数字が元のExcelと合っているか見ます。</p>
+<br>
+<p>印刷しない文書でも、この確認は役に立ちます。</p>
+<p>相手が印刷するかもしれないからです。</p>
+<p>画面で読む文書と、紙で読む文書では、見え方が少し違います。</p>
+<p>渡す前に一度だけ、紙の目で見ておくと安心です。</p>
+<div class="instructor-advice">
+<b>💡 講師からのアドバイス：貼る前に一言、決めておく</b><br>
+「相手は直すのか、見るだけか」。貼る前にこの一言を決めるだけで、選び直しの手間がぐっと減ります。崩れてから直すのではなく、渡し方を先に決める。これが、表の貼り付けで一番効く順番です。
+</div>
+
+<h2 id="faq">よくある質問</h2>
+<div class="faq-box">
+<div class="faq-list-item">
+<div class="faq-q">貼り付けのオプションのボタンが出てこないときは？</div>
+<div class="faq-a"><p>「ホーム」タブの「貼り付け」の下にある矢印から、貼り方を選べます。貼りたい場所で右クリックしても、同じ選び方が出ます。</p></div>
+</div>
+<div class="faq-list-item">
+<div class="faq-q">図として貼った表の数字を直したいときは？</div>
+<div class="faq-a"><p>図の中の数字は修正できません。元のExcelで直して、もう一度コピーして貼り直してください。直す回数が多い表は、表のままかリンクのほうが向いています。</p></div>
+</div>
+<div class="faq-list-item">
+<div class="faq-q">リンクした表を相手に送っても大丈夫ですか？</div>
+<div class="faq-a"><p>相手のパソコンには元のExcelがないため、更新できなかったり、警告が出たりすることがあります。送る前にリンクを解除するか、図として貼り直すのが安心です。</p></div>
+</div>
+<div class="faq-list-item">
+<div class="faq-q">文の中に数字だけを入れたいときは？</div>
+<div class="faq-a"><p>「テキストのみ保持」を選ぶと、罫線のない文字だけが入ります。周りの文章と同じ文字の形になるので、文の中の数字に向いています。</p></div>
+</div>
+</div>
+
+<h2 class="section-title--summary">まとめ｜渡し方を決めれば、崩れない</h2>
+<div class="summary-box">
+<p>Excelの表がWordで崩れるのは、場所が変わったためです。</p>
+<ul>
+<li>相手が直すなら、表のまま渡す</li>
+<li>見せるだけなら、図として渡す</li>
+<li>元が変わるなら、リンクで渡す</li>
+<li>はみ出したら、まず全体を幅に合わせる</li>
+<li>渡す前に、古い数字とリンクを確認する</li>
+</ul>
+<p>貼る前に渡し方を決めるだけで、直す手間はぐっと減ります。</p>
+</div>
+
+<h2>この記事について</h2>
+<p>貼り付けの選び方の名前は、Microsoft 365のWord・Excelを前提にしています。</p>
+<p>バージョンによって、タブやボタンの名前が少し違う場合があります。</p>
+<p>表・図・リンクの使い分けは、講師としての私見を含みます。</p>
+<p></p>
+
+                </div>
+
+                    <div class="article-footer-nav">
+                        <p class="article-footer-nav__text">WordとExcelの基本は、こちらから</p>
+                        <div class="summary-nav">
+                            <a href="hub-pcskills.html" class="btn-main">PCスキルガイドへ戻る</a>
+                            <a href="guide-excel-basics.html" class="summary-btn">Excelの基本へ</a>
+                            <a href="./" class="summary-btn">ホームへ戻る</a>
+                        </div>
+                    </div>
+
+                </div>
+            </article>
+                    <aside class="sidebar" data-category="pcskills">
+                <section class="sidebar-box sidebar-profile">
+                    <div class="sidebar-profile__head">
+                        <img class="sidebar-profile__icon" src="img/sidebar-icon.jpg" alt="">
+                        <p class="sidebar-profile__name">ぱそトレ！みい先生</p>
+                    </div>
+                    <p class="sidebar-profile__text">現役パソコン講師。初心者から転職を目指す方まで、タッチタイピング・AI研修・パソコン指導をしています。タイピング個別指導は400名以上。</p>
+                    <nav class="sidebar-profile__sns">
+                        <a href="https://x.com/pasotore_mii" target="_blank" rel="noopener">X</a>
+                        <a href="https://www.instagram.com/miiash1995go/" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.youtube.com/@pasotore_mii" target="_blank" rel="noopener">YouTube</a>
+                        <a href="https://note.com/pasotore" target="_blank" rel="noopener">note</a>
+                    </nav>
+                </section>
+
+                <section class="sidebar-box sidebar-search">
+                    <h2 class="sidebar-box__title">記事を探す</h2>
+                    <input class="sidebar-search__input" id="sidebar-search-input" type="search" placeholder="キーワードで探す" aria-label="記事をキーワードで探す">
+                    <ul class="sidebar-search__results" id="sidebar-search-results"></ul>
+                </section>
+
+                <section class="sidebar-box sidebar-popular">
+                    <h2 class="sidebar-box__title">人気記事</h2>
+                    <a class="sidebar-card" href="column-interview.html">
+                        <span class="sidebar-card__cat">就職・転職</span>
+                        <span class="sidebar-card__title">面接で行われるタイピングテストとは？｜評価基準と本番対策</span>
+                    </a>
+                    <a class="sidebar-card" href="column-vivant-typing.html">
+                        <span class="sidebar-card__cat">現場コラム</span>
+                        <span class="sidebar-card__title">VIVANTのブルーウォーカーは、なぜあんなに速く打てるように見えるのか｜「速く見える打ち方」と本当に速い打ち方</span>
+                    </a>
+                    <a class="sidebar-card" href="column-typing-speed.html">
+                        <span class="sidebar-card__cat">タイピング</span>
+                        <span class="sidebar-card__title">タイピング5分で何文字？｜目安は日本語入力300〜500文字</span>
+                    </a>
+                </section>
+
+                
+
+                <section class="sidebar-box sidebar-category">
+                    <h2 class="sidebar-box__title">PCスキルの記事</h2>
+                    <div id="sidebar-category-list"></div>
+                    <a class="sidebar-category__more" href="hub-pcskills.html">一覧を見る</a>
+                </section>
+            </aside>
+        </div>
+        </main>
+
+        <footer>
+            <div class="footer-links">
+                <a href="privacy.html">プライバシーポリシー</a>
+                <a href="contact.html">お問い合わせ</a>
+                <a href="about.html">運営者情報</a>
+            </div>
+            <p>&copy; 2026 ぱそトレ！ Produced by miitype - All Rights Reserved.</p>
+        </footer>
+    </div>
+    <a href="#" id="back-to-top" class="back-to-top">↑</a>
+    <script src="js/main.js"></script>
+    <script src="js/sidebar.js?v=20261217"></script>
+</body>
+</html><p>項目名などの列幅は、最後に調整が必要です。</p>
