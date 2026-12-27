@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>関数のネストとは｜IFとANDの組み合わせを名前ボックスで重ねる｜ぱそトレ！</title>
+    <meta name="description" content="関数のネストとは、関数の中に関数を入れる組み合わせです。IFとANDを名前ボックスから重ねる作り方を、受験者リストの合否判定を例に現役パソコン講師が解説します。">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="関数のネストとは｜IFとANDの組み合わせを名前ボックスで重ねる｜ぱそトレ！">
+    <meta property="og:description" content="IFとANDを名前ボックスから重ねる作り方を、受験者リストの合否判定を例に解説します。">
+    <meta property="og:url" content="https://miitype.com/guide-excel-function-nest.html">
+    <meta property="og:image" content="https://miitype.com/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://miitype.com/guide-excel-function-nest.html">
+    <link rel="icon" href="favicon.ico">
+
+    <!-- 1. アドセンス（審査合格のための最重要武装） -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6634013670088700" crossorigin="anonymous"></script>
+
+    <!-- 2. 管理者除外スクリプト -->
+    <script>
+        if (localStorage.getItem('pasotore_admin') === 'true') {
+            window['ga-disable-G-KWS4RPPBVV'] = true;
+            console.log("【ぱそトレ！管理者モード】GA4計測はオフです。");
+        }
+    </script>
+
+    <!-- 3. Googleアナリティクス（GA4） -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWS4RPPBVV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-KWS4RPPBVV');
+    </script>
+
+    <!-- 4. CSS資産の同期（正典・非要約） -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/portal-shared.css">
+    <link rel="stylesheet" href="css/sidebar.css?v=20261217">
+    <style>
+        /* v19.9.143 タイトル余白の最適化 */
+        body.portal-page article.static-page h1.page-title {
+            margin-top: 40px !important;
+            margin-right: 0px !important;
+            margin-bottom: 15px !important;
+            margin-left: 0px !important;
+        }
+
+        /* v19.9.153 テーブル専用調整：列幅を固定し縦伸びを防止 */
+        body.portal-page .content-body table.setup-table {
+            width: 100%;
+            table-layout: fixed;
+            border-collapse: separate;
+            margin-top: 30px;
+            margin-right: 0px;
+            margin-bottom: 30px;
+            margin-left: 0px;
+        }
+        body.portal-page .content-body table.setup-table th.col-item {
+            width: 160px;
+            background-color: #f1f5f9;
+            text-align: center;
+        }
+        body.portal-page .content-body table.setup-table th.row-label {
+            width: 160px;
+            background-color: #fcfcfc;
+            color: #2c3e50;
+            font-weight: 900;
+            text-align: center;
+            vertical-align: middle;
+            padding-top: 15px;
+            padding-right: 10px;
+            padding-bottom: 15px;
+            padding-left: 10px;
+            border-right-width: 1px;
+            border-right-style: solid;
+            border-right-color: #eeeeee;
+            line-height: 1.4;
+        }
+        body.portal-page .content-body table.setup-table td {
+            padding-top: 20px;
+            padding-right: 20px;
+            padding-bottom: 20px;
+            padding-left: 20px;
+            vertical-align: middle;
+            line-height: 1.8;
+            text-align: left;
+        }
+/* --- スマホ表示の最適化：表を完全に分解し、文字を自動改行させる --- */
+        @media (max-width: 768px) {
+            /* 1. 表の構造を強制解体し、ただの「箱」にする */
+            body.portal-page .content-body table.setup-table,
+            body.portal-page .content-body table.setup-table thead,
+            body.portal-page .content-body table.setup-table tbody,
+            body.portal-page .content-body table.setup-table tr,
+            body.portal-page .content-body table.setup-table th,
+            body.portal-page .content-body table.setup-table td {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                box-sizing: border-box !important;
+                /* 文字の突き抜けを防止する重要設定 */
+                white-space: normal !important; 
+                word-break: break-all !important;
+                overflow-wrap: break-word !important;
+            }
+
+            /* 2. PC用の横幅固定設定（table-layout）を物理的に解除 */
+            body.portal-page .content-body table.setup-table {
+                table-layout: auto !important;
+                border-top-style: none !important;
+                border-right-style: none !important;
+                border-bottom-style: none !important;
+                border-left-style: none !important;
+            }
+
+            /* 3. ヘッダーを非表示 */
+            body.portal-page .content-body table.setup-table thead {
+                display: none !important;
+            }
+
+            /* 4. 項目名ラベルの装飾 */
+            body.portal-page .content-body table.setup-table th.row-label {
+                background-color: #f1f5f9 !important;
+                border-top-width: 1px !important;
+                border-top-style: solid !important;
+                border-top-color: #e2e8f0 !important;
+                border-bottom-width: 1px !important;
+                border-bottom-style: solid !important;
+                border-bottom-color: #e2e8f0 !important;
+                padding-top: 15px !important;
+                padding-right: 15px !important;
+                padding-bottom: 15px !important;
+                padding-left: 15px !important;
+                text-align: left !important;
+                color: var(--primary) !important;
+            }
+            /* 項目名ラベル内の改行（brタグ）をスマホでは無効化して1行に戻す */
+            body.portal-page .content-body table.setup-table th.row-label br {
+                display: none !important;
+            }
+
+            /* 5. 説明文エリアの余白と改行の保証 */
+            body.portal-page .content-body table.setup-table td {
+                padding-top: 15px !important;
+                padding-right: 15px !important;
+                padding-bottom: 35px !important;
+                padding-left: 15px !important;
+                line-height: 1.7 !important;
+                background-color: #ffffff !important;
+            }
+        }
+    </style>
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "Article", "headline": "関数のネストとは｜IFとANDの組み合わせを名前ボックスで重ねる", "description": "関数のネストとは、関数の中に関数を入れる組み合わせです。IFとANDを名前ボックスから重ねる作り方を、受験者リストの合否判定を例に現役パソコン講師が解説します。", "datePublished": "2026-12-27", "author": {"@type": "Person", "name": "パソコン講師"}, "publisher": {"@type": "Organization", "name": "ぱそトレ！"}, "mainEntityOfPage": "https://miitype.com/guide-excel-function-nest.html", "image": "https://miitype.com/img/og-image.jpg"}
+    </script>
+</head>
+
+<body class="portal-page sidebar-page">
+<div id="app">
+        <header>
+            <div class="header-inner">
+                <!-- 左：ロゴ（バッジ込み） -->
+                <a href="./" class="header-logo-link">
+                    <img src="img/logo.png" alt="ぱそトレ！" class="header-logo-img">
+                </a>
+
+                <!-- 右：ナビ -->
+                <nav class="header-nav">
+                    <div class="nav-grid">
+                        <!-- 上段3つ -->
+                        <a href="./" class="nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                        <a href="hub-typing.html" class="nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                        <a href="hub-pcskills.html" class="nav-item active"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                        <!-- 下段3つ -->
+                        <a href="hub-ai.html" class="nav-item"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                        <a href="hub-career.html" class="nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                        <a href="hub-column.html" class="nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                    </div>
+
+                    <!-- スマホ用メニューボタン：ハンバーガー ＋ メニューラベル -->
+                    <button class="mobile-menu-trigger" id="mobile-menu-btn">
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="menu-label">メニュー</span>
+                    </button>
+                </nav>
+            </div>
+
+            <!-- スマホ全画面メニュー本体：初期状態はCSSで非表示 -->
+            <div class="mobile-nav-overlay" id="mobile-menu-overlay">
+                <button class="menu-close-btn" id="menu-close-btn">×</button>
+                <div class="mobile-nav-grid">
+                    <a href="./" class="mobile-nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                    <a href="hub-typing.html" class="mobile-nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                    <a href="hub-pcskills.html" class="mobile-nav-item active"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                    <a href="hub-ai.html" class="mobile-nav-item"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                    <a href="hub-career.html" class="mobile-nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                    <a href="hub-column.html" class="mobile-nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                </div>
+            </div>
+        </header>
+
+        <main class="portal-main">
+        <div class="sidebar-layout">
+            <article class="static-page"><nav class="breadcrumb" id="dynamic-breadcrumb"></nav>
+
+                <h1 class="page-title">関数のネストとは｜IFとANDの組み合わせを名前ボックスで重ねる</h1>
+                <p class="page-subtitle">組み合わせは、画面で確認しながら</p>
+
+                <div class="content-body">
+                    <div class="article-body">
+                    <p>Excelの授業で、よく止まる場面があります。</p>
+                    <p>IF関数は使える。AND関数も、名前は聞いたことがある。</p>
+                    <p>でも、組み合わせの手順が分からないから、手が止まる人が多いのです。</p>
+                    <br>
+                    <p>関数の組み合わせは、<span class="marker-yellow">ネスト</span>と呼ばれます。</p>
+                    <p>関数の中に、もう1つの関数を入れる形のことです。</p>
+                    <br>
+                    <p><strong>組み合わせは、画面で場所を確認しながら、1つずつ重ねていけます。</strong></p>
+                    <p>この記事では、受験者リストの合否判定を例に、IFとANDの組み合わせを名前ボックスから作る流れを整理します。</p>
+                    <br>
+                    <p>先に答えだけ書きます。</p>
+                    <ul>
+                        <li>ネストは、関数の中に関数を入れる組み合わせ</li>
+                        <li>作るときは、名前ボックスから重ねると場所を見失わない</li>
+                        <li>条件が2つそろったときだけ結果を変えたい場面で使う</li>
+                    </ul>
+                    <div class="info-note-box">
+                        <div class="note-title">目次</div>
+                        <ul>
+                            <li><a href="#what-is-nest">関数のネストとは</a></li>
+                            <li><a href="#when-use">どういうときにIFとANDを使うか</a></li>
+                            <li><a href="#how-to-make">名前ボックスで重ねる作り方</a>
+                                <ul>
+                                    <li><a href="#insert-if">まずIFを入れる</a></li>
+                                    <li><a href="#add-and">論理式にANDを重ねる</a></li>
+                                    <li><a href="#check-result">結果を確かめる</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#other-ways">関数の探し方は、ほかにもある</a></li>
+                            <li><a href="#and-or">ANDとORの違い</a></li>
+                            <li><a href="#three-conditions">条件が3つになったら</a></li>
+                            <li><a href="#split">読めなくなったら、分けていい</a></li>
+                            <li><a href="#stumble">つまずきやすい点</a></li>
+                            <li><a href="#faq">よくある質問</a></li>
+                        </ul>
+                    </div>
+
+                    <h2 id="what-is-nest">関数のネストとは</h2>
+                    <p>ネストは、英語で「入れ子」のことです。</p>
+                    <p>Excelでは、関数の引数の中に、別の関数を入れる形を指します。</p>
+                    <br>
+                    <p>たとえば、こんな数式です。</p>
+                    <p><strong>=IF(AND(B4&gt;=60,C4="合格"),"合格","不合格")</strong></p>
+                    <br>
+                    <p>外側はIF関数です。条件が合えば「合格」、合わなければ「不合格」と表示します。</p>
+                    <p>内側のAND関数は、その条件の部分に入っています。</p>
+                    <p>「筆記テストが60点以上」と「面接結果が合格」の、2つがそろったかどうかを見ています。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-excel-function-nest-08.jpg" alt="受験者リストでIFとANDの組み合わせを確認する画面">
+                        <p class="image-caption">▲ 受験者リスト。論理式の中でANDが2つの条件を見ています</p>
+                    </div>
+                    <br>
+                    <p>IFだけだと、条件は1つです。</p>
+                    <p>ANDを重ねると、条件を2つ同時に見る形になります。</p>
+                    <br>
+                    <p><strong><mark>1つの関数で足りないところを、もう1つの関数に任せる。</mark></strong></p>
+                    <br>
+                    <p>それがネストの考え方です。</p>
+                    <p>言葉は難しく聞こえますが、やっていることは関数の組み合わせです。</p>
+                    <div style="text-align:center;"><img src="img/Common/accent-bulb.png" alt="" style="width:110px;"></div>
+
+                    <h2 id="when-use">どういうときにIFとANDを使うか</h2>
+                    <p>条件が2つそろったときだけ、結果を変えたい場面です。</p>
+                    <ul>
+                        <li>合否判定：筆記60点以上、かつ面接が合格なら「合格」</li>
+                        <li>在庫の警告：個数が10以下、かつ発注済みでなければ「要発注」</li>
+                        <li>割引：購入金額が5,000円以上、かつ会員なら「割引あり」</li>
+                        <li>期限の確認：締切が今日以前、かつ未完了なら「遅れています」</li>
+                    </ul>
+                    <br>
+                    <p>どれも、1つだけでは決まらない場面です。</p>
+                    <p>筆記の点数だけ高くても、面接で不合格なら採用にはなりません。</p>
+                    <p>逆に、面接が合格でも、筆記が基準に届かなければ合格にはなりません。</p>
+                    <br>
+                    <p>受験者10名のリストで見てみます。</p>
+                    <p>筆記テストは50点から90点で、60点以上は5名。半分です。</p>
+                    <p>その中で面接も合格なのは、2名だけです。</p>
+                    <p>面接が合格でも筆記が足りない人がいるので、2つの条件を同時に見る必要があることが分かります。</p>
+                    <p>この「同時に見る」部分を担当するのが、AND関数です。</p>
+                    <div style="text-align:center;"><img src="img/Common/accent-checklist.png" alt="" style="width:110px;"></div>
+
+                    <h2 id="how-to-make">名前ボックスで重ねる作り方</h2>
+                    <p>数式を手入力で打つ方法もあります。</p>
+                    <p>=IF( と打つと、下に引数の案内が出ます。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-excel-function-nest-03.jpg" alt="数式バーにIF関数を手入力した画面">
+                        <p class="image-caption">▲ 手入力の画面。引数の案内が出ます</p>
+                    </div>
+                    <p>慣れた人はこのまま打てます。</p>
+                    <p>ただ、組み合わせになるとカッコが重なって、今どこに入力しているのか見失いやすくなります。</p>
+                    <br>
+                    <p>初心者の方には、<span class="marker-yellow">名前ボックスから重ねる作り方</span>をおすすめします。</p>
+                    <p>場所を確認しながら進められるからです。</p>
+
+                    <br>
+                    <h3 id="insert-if">まずIFを入れる</h3>
+                    <p>採用結果を表示したいセルを選びます。</p>
+                    <p>数式バーの左にある fx ボタンを押すと、「関数の挿入」ボックスが開きます。</p>
+                    <br>
+                    <p>関数の分類で「論理」を選ぶと、IFやANDが並びます。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-excel-function-nest-02.jpg" alt="関数の挿入ボックスで論理の分類を開いた画面">
+                        <p class="image-caption">▲ fxボタンから開く「関数の挿入」ボックス</p>
+                    </div>
+                    <p>分類を「すべて表示」にすると、アルファベット順に関数が並びます。</p>
+                    <p>IFならIのところ、ANDならAのところ。頭文字で探すこともできます。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-excel-function-nest-04.jpg" alt="関数の分類ですべて表示を選びIFを探す画面">
+                        <p class="image-caption">▲ 「すべて表示」ではアルファベット順に並びます</p>
+                    </div>
+                    <p>IFを選んでOKを押すと、「関数の引数」ボックスが出ます。</p>
+                    <p>論理式、値が真の場合、値が偽の場合。入れる場所が3つに分かれています。</p>
+
+                    <br>
+                    <h3 id="add-and">論理式にANDを重ねる</h3>
+                    <p>ここが組み合わせの作り方の核です。</p>
+                    <p>論理式の欄にカーソルを置いたまま、左上の名前ボックスを開きます。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-excel-function-nest-05.jpg" alt="名前ボックスを開いて関数を選ぶ画面">
+                        <p class="image-caption">▲ 名前ボックスから、重ねる関数を選びます</p>
+                    </div>
+                    <p>一覧にANDがなければ、「その他の関数」を選びます。</p>
+                    <p>「関数の挿入」ボックスが開くので、ANDを選んでOKを押します。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-excel-function-nest-06.jpg" alt="関数の挿入ボックスでANDを選んだ画面">
+                        <p class="image-caption">▲ ANDを選ぶと、論理式の中に入ります</p>
+                    </div>
+                    <p>すると、数式バーは =IF(AND()) の形になります。</p>
+                    <p>引数ボックスも、ANDの論理式1と論理式2に切り替わります。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-excel-function-nest-07.jpg" alt="IFの中にANDが入ったネストの画面">
+                        <p class="image-caption">▲ ネストができた形。今はANDの引数を見ています</p>
+                    </div>
+                    <br>
+                    <p><strong>ボックスが今どちらの関数を見ているか、分かる形です。</strong></p>
+                    <br>
+                    <p>論理式1に「B4&gt;=60」、論理式2に「C4="合格"」と入れます。</p>
+                    <p>終わったら、数式バーのIFの文字をクリックして、IFの引数に戻ります。</p>
+                    <p>値が真の場合に「"合格"」、値が偽の場合に「"不合格"」と入れて、OKを押します。</p>
+
+                    <br>
+                    <h3 id="check-result">結果を確かめる</h3>
+                    <p>数式が入ったら、結果を確かめます。</p>
+                    <p>計算はExcelに任せますが、確認は自分でします。</p>
+                    <br>
+                    <p>受験者Aは筆記85点、面接合格。採用結果は「合格」です。</p>
+                    <p>受験者Bは筆記72点でも、面接が不合格。採用結果は「不合格」になります。</p>
+                    <p>受験者Fは面接合格でも、筆記55点。こちらも「不合格」です。</p>
+                    <br>
+                    <p>合格が2名だけになっていれば、組み合わせは合っています。</p>
+                    <p>あとは数式を下の行へコピーすれば、10名分に広がります。</p>
+                    <div style="text-align:center;"><img src="img/Common/accent-mouse.png" alt="" style="width:110px;"></div>
+
+                    <h2 id="other-ways">関数の探し方は、ほかにもある</h2>
+                    <p>関数の入れ方は、1つではありません。</p>
+                    <ul>
+                        <li>数式バーに手入力する</li>
+                        <li>名前ボックスから選んで重ねる</li>
+                        <li>数式タブの分類から探す</li>
+                        <li>fxボタンから「関数の挿入」ボックスで探す</li>
+                    </ul>
+                    <br>
+                    <p>数式タブの「論理」を開くと、IFやANDが一覧で出ます。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-excel-function-nest-01.jpg" alt="数式タブの論理から関数を探す画面">
+                        <p class="image-caption">▲ 数式タブの分類から探す方法もあります</p>
+                    </div>
+                    <p>関数名を覚えていなくても、分類で探せるのが強みです。</p>
+                    <p>fxのボックスは、関数の説明まで出るので、迷ったときに戻る場所として使えます。</p>
+                    <br>
+                    <p>どれが正しい、という話ではありません。</p>
+                    <p>組み合わせの途中で場所を見失わない方法を選ぶ。それだけです。</p>
+                    <p>慣れてきたら、手入力で打つほうが速くなります。</p>
+                    <div style="text-align:center;"><img src="img/Common/accent-plant.png" alt="" style="width:110px;"></div>
+
+                    <h2 id="and-or">ANDとORの違い</h2>
+                    <p>ANDと並んで出てくるのが、OR関数です。</p>
+                    <p>ANDは「すべてそろったらOK」、ORは「どれか1つでも合えばOK」です。</p>
+                    <p>画面では、このOKのことを「真」、そうでないときを「偽」と書きます。言葉の意味より、画面の表示として覚えてください。</p>
+                    <br>
+                    <p>受験者の例で言えば、筆記と面接の両方が合格で採用、がANDです。</p>
+                    <p>筆記か面接のどちらかが合格なら次へ進める、という決め方ならORになります。</p>
+                    <br>
+                    <p>日本語の「かつ」と「または」の違いです。</p>
+                    <p>数式を作る前に、条件を言葉で言ってみてください。</p>
+                    <p>「60点以上、かつ面接合格」と言えるならAND、「60点以上、または面接合格」と言えるならORです。</p>
+                    <br>
+                    <p><strong>言葉で言えない条件は、数式でも作れません。</strong></p>
+                    <br>
+                    <p>逆に、言葉で言えれば、あとは画面で重ねるだけです。</p>
+                    <div style="text-align:center;"><img src="img/Common/accent-chat.png" alt="" style="width:110px;"></div>
+
+                    <h2 id="three-conditions">条件が3つになったら</h2>
+                    <p>条件は2つとは限りません。</p>
+                    <p>筆記60点以上、面接合格、さらに書類提出済み。3つそろって採用、という決め方もあります。</p>
+                    <br>
+                    <p>そのときは、ANDの引数を1つ増やします。</p>
+                    <p>論理式1、論理式2、論理式3と、欄が増えていく形です。</p>
+                    <p>書類の提出状況をE列に足した場合、数式は =IF(AND(B4&gt;=60,C4="合格",E4="提出済み"),"合格","不合格") のようになります。</p>
+                    <br>
+                    <p>重ねる関数が増えるのではなく、ANDの中の条件が増える形です。</p>
+                    <p>ここを取り違えると、IFの中にIFを入れる形になって、読みにくくなります。</p>
+                    <br>
+                    <p>条件が増えたら、まずANDの引数を増やす。それで足りることが多いです。</p>
+
+                    <h2 id="split">読めなくなったら、分けていい</h2>
+                    <p>組み合わせを重ねていくと、数式が長くなります。</p>
+                    <p>長くなった数式は、作った本人でも後から読めなくなります。</p>
+                    <br>
+                    <p>そのときは、無理に1つのセルに収めなくて大丈夫です。</p>
+                    <p>筆記判定の列、面接判定の列、採用結果の列と、途中の結果を列に分けて出す方法があります。</p>
+                    <br>
+                    <p>分けておくと、どこで不合格になったのかが目で見えます。</p>
+                    <p>確認もしやすくなります。</p>
+                    <br>
+                    <p><strong>短い数式を並べるほうが、長い数式1つより直しやすい場面があります。</strong></p>
+                    <br>
+                    <p>ネストが使えることと、全部をネストで作ることは、別の話です。</p>
+                    <p>計算はExcelに任せますが、確認は自分でする。その確認ができる形にしておくことが大事です。</p>
+                    <div style="text-align:center;"><img src="img/Common/accent-memo.png" alt="" style="width:110px;"></div>
+
+                    <p>授業では、関数の名前を覚えているかどうかより、条件を言葉で言えるかどうかで進み方が変わります。</p>
+                    <p>「筆記が60点以上で、面接も合格なら採用」と言えた人は、そのまま画面で重ねていけます。</p>
+                    <p>言えないまま数式から作ろうとすると、カッコの中で迷います。</p>
+                    <br>
+                    <p>だから私は、数式の前に条件を一文で言ってもらうようにしています。</p>
+                    <p>言えたら、作り方は名前ボックスで重ねるだけです。</p>
+                    <br>
+                    <h2 id="stumble">つまずきやすい点</h2>
+                    <p>組み合わせで止まる人は、だいたい同じところで止まります。私が授業で見てきた範囲では、次の3つです。</p>
+
+                    <br>
+                    <h3>カッコの数が合わない</h3>
+                    <p>手入力で組み合わせると、閉じカッコが1つ足りない、という形がよく出ます。</p>
+                    <p>名前ボックスから重ねると、カッコはExcelが付けてくれます。</p>
+                    <p>数える作業そのものがなくなるので、ここは楽になります。</p>
+
+                    <br>
+                    <h3>文字に引用符（ダブルクォーテーション）が付いていない</h3>
+                    <p>「合格」という文字を条件に使うときは、"合格" と引用符（ダブルクォーテーション）で囲みます。</p>
+                    <p>囲まないと、Excelは名前だと思って探しにいき、エラーになります。</p>
+                    <p>数字の60には引用符は要りません。文字だけに付けます。</p>
+
+                    <br>
+                    <h3>今どちらの関数を見ているか分からない</h3>
+                    <p>引数ボックスの左上に、今見ている関数名が出ています。</p>
+                    <p>ANDの条件を入れ終わったら、数式バーのIFをクリックして戻ります。</p>
+                    <p>戻る場所が分かれば、組み合わせの途中で迷子になりません。</p>
+                    <br>
+                    <p>関数の意味が分からない、という話ではありません。作る途中で、今どこを見ているか分からなくなるのです。</p>
+                    <p>画面で確認しながら重ねる作り方は、その場所を見える形にしてくれます。</p>
+                    <div style="text-align:center;"><img src="img/Common/accent-magnifier.png" alt="" style="width:110px;"></div>
+
+                    <h2 id="faq">よくある質問</h2>
+                    <div class="faq-box">
+                        <div class="faq-list-item">
+                            <div class="faq-q">ネストは何個まで重ねられますか</div>
+                            <div class="faq-a"><p>Excelの仕様では、関数は64レベルまで入れ子にできます。ただ、重ねすぎると自分でも読めなくなります。初心者のうちは2つか3つの組み合わせで止めて、結果を確かめながら進めるのが安全です。</p></div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">IFとANDの順番は逆でもいいですか</div>
+                            <div class="faq-a"><p>結果を表示したいときは、IFが外側です。ANDは「条件がそろったかどうか」を返す関数なので、IFの論理式の中に入れます。逆にすると、表示する文字を決める場所がなくなります。</p></div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">手入力で打つのは、よくない方法ですか</div>
+                            <div class="faq-a"><p>いいえ、そんなことはありません。慣れた人は手入力のほうが速いです。ただ、組み合わせでカッコを見失ううちは、名前ボックスやfxのボックスで確認しながら作るほうが、間違いに気づきやすくなります。</p></div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">条件の言葉が少し違うと、どうなりますか</div>
+                            <div class="faq-a">面接結果が「合格」ではなく「合格です」と入力されていると、条件に合わず不合格になります。文字の条件は、表の中の言葉と一字一句同じにしておく必要があります。入力する言葉をそろえておくことが、数式より先に大事です。</div>
+                        </div>
+                    </div>
+
+                    <h2 class="section-title--summary">まとめ｜組み合わせは、画面で確認しながら重ねる</h2>
+                    <div class="summary-box">
+                        <p>関数のネストは、関数の中に関数を入れる組み合わせです。</p>
+                        <ul>
+                            <li>IFだけでは条件は1つ</li>
+                            <li>ANDを重ねると2つ同時に見る</li>
+                            <li>名前ボックスから重ねると場所を見失わない</li>
+                            <li>結果は、合格が何名かで確かめる</li>
+                        </ul>
+                        <p>手入力で覚えようとしなくて大丈夫です。画面で確認しながら重ねれば、組み合わせは作れます。</p>
+                    </div>
+
+                    <h2>この記事について</h2>
+                    <p>現役のパソコン講師が、授業で初心者の方が止まりやすい関数の組み合わせを、受験者リストの合否判定を例に整理した記事です。画面はMicrosoft 365のExcelです。バージョンによって、タブやボタンの名称が変わる場合があります。</p>
+                    </div>
+
+                    <div class="article-footer-nav">
+                        <p class="article-footer-nav__text">次にどの関数を覚えるかは、こちらで確かめられます</p>
+                        <div class="summary-nav">
+                            <a href="column-excel-functions-by-role.html" class="btn-main">Excel関数は、立場で覚えるものが変わるへ</a>
+                            <a href="hub-pcskills.html" class="summary-btn">PCスキルガイドへ戻る</a>
+                            <a href="./" class="summary-btn">ホームへ戻る</a>
+                        </div>
+                    </div>
+
+
+                </div> <!-- content-body 終了 -->
+            </article> <!-- article 終了 -->
+                    <aside class="sidebar" data-category="pcskills">
+                <section class="sidebar-box sidebar-profile">
+                    <div class="sidebar-profile__head">
+                        <img class="sidebar-profile__icon" src="img/sidebar-icon.jpg" alt="">
+                        <p class="sidebar-profile__name">ぱそトレ！みい先生</p>
+                    </div>
+                    <p class="sidebar-profile__text">現役パソコン講師。初心者から転職を目指す方まで、タッチタイピング・AI研修・パソコン指導をしています。タイピング個別指導は400名以上。</p>
+                    <nav class="sidebar-profile__sns">
+                        <a href="https://x.com/pasotore_mii" target="_blank" rel="noopener">X</a>
+                        <a href="https://www.instagram.com/miiash1995go/" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.youtube.com/@pasotore_mii" target="_blank" rel="noopener">YouTube</a>
+                        <a href="https://note.com/pasotore" target="_blank" rel="noopener">note</a>
+                    </nav>
+                </section>
+
+                <section class="sidebar-box sidebar-search">
+                    <h2 class="sidebar-box__title">記事を探す</h2>
+                    <input class="sidebar-search__input" id="sidebar-search-input" type="search" placeholder="キーワードで探す" aria-label="記事をキーワードで探す">
+                    <ul class="sidebar-search__results" id="sidebar-search-results"></ul>
+                </section>
+
+                <section class="sidebar-box sidebar-popular">
+                    <h2 class="sidebar-box__title">人気記事</h2>
+                    <a class="sidebar-card" href="column-interview.html">
+                        <span class="sidebar-card__cat">就職・転職</span>
+                        <span class="sidebar-card__title">面接で行われるタイピングテストとは？｜評価基準と本番対策</span>
+                    </a>
+                    <a class="sidebar-card" href="column-vivant-typing.html">
+                        <span class="sidebar-card__cat">現場コラム</span>
+                        <span class="sidebar-card__title">VIVANTのブルーウォーカーは、なぜあんなに速く打てるように見えるのか｜「速く見える打ち方」と本当に速い打ち方</span>
+                    </a>
+                    <a class="sidebar-card" href="column-typing-speed.html">
+                        <span class="sidebar-card__cat">タイピング</span>
+                        <span class="sidebar-card__title">タイピング5分で何文字？｜目安は日本語入力300〜500文字</span>
+                    </a>
+                </section>
+
+                <section class="sidebar-box sidebar-category">
+                    <h2 class="sidebar-box__title">PCスキルの記事</h2>
+                    <div id="sidebar-category-list"></div>
+                    <a class="sidebar-category__more" href="hub-pcskills.html">一覧を見る</a>
+                </section>
+            </aside>
+        </div>
+        </main>
+
+        <footer>
+            <div class="footer-links">
+                <a href="privacy.html">プライバシーポリシー</a>
+                <a href="contact.html">お問い合わせ</a>
+                <a href="about.html">運営者情報</a>
+            </div>
+            <p>&copy; 2026 ぱそトレ！ Produced by miitype - All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <!-- ページトップへ戻るボタン (v19.9.203 統一規格) -->
+    <a href="#" id="back-to-top" class="back-to-top">↑</a>
+    <script src="js/main.js"></script>
+    <script src="js/sidebar.js?v=20261217"></script>
+</body>
+</html>
+
