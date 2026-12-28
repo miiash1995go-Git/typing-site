@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- 1. 主要エントリー -->
-  <url><loc>https://miitype.com/</loc><lastmod>2026-12-27</lastmod><priority>1.0</priority><!-- [INDEX] ホーム | none --></url>
+  <url><loc>https://miitype.com/</loc><lastmod>2026-12-28</lastmod><priority>1.0</priority><!-- [INDEX] ホーム | none --></url>
   <url><loc>https://miitype.com/play.html</loc><lastmod>2026-11-13</lastmod><priority>0.9</priority><!-- [INDEX] タイピング練習画面 | typing --></url>
   <url><loc>https://miitype.com/test.html</loc><lastmod>2026-10-22</lastmod><priority>0.8</priority><!-- [INDEX] 5分間タイピングテスト | typing --></url>
 
@@ -9,7 +9,7 @@
   <url><loc>https://miitype.com/hub-typing.html</loc><lastmod>2026-12-12</lastmod><priority>0.9</priority><!-- [INDEX] タイピング練習ガイド | typing --></url>
   <url><loc>https://miitype.com/hub-pcskills.html</loc><lastmod>2026-12-27</lastmod><priority>0.9</priority><!-- [INDEX] PCスキル基礎・実務ガイド | pcskills --></url>
   <url><loc>https://miitype.com/hub-ai.html</loc><lastmod>2026-11-28</lastmod><priority>0.9</priority><!-- [INDEX] 生成AI活用ガイド | ai --></url>
-  <url><loc>https://miitype.com/hub-career.html</loc><lastmod>2026-12-27</lastmod><priority>0.9</priority><!-- [INDEX] 就職・転職支援ガイド | career --></url>
+  <url><loc>https://miitype.com/hub-career.html</loc><lastmod>2026-12-28</lastmod><priority>0.9</priority><!-- [INDEX] 就職・転職支援ガイド | career --></url>
   <url><loc>https://miitype.com/hub-column.html</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority><!-- [INDEX] 現場コラム・知見集 | column --></url>
 
   <!-- 3. タイピング記事 -->
@@ -70,6 +70,7 @@
   <url><loc>https://miitype.com/column-ai-kyujinhyo-read.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><!-- [INDEX] 求人票の見方 | career --></url>
   <url><loc>https://miitype.com/column-online-interview-camera-mic-check.html</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority><!-- [INDEX] オンライン面接の前に、カメラとマイクだけ確かめる | career --></url>
   <url><loc>https://miitype.com/guide-career-new-year-jobs.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority><!-- [INDEX] 年末年始の求人は少ない？｜応募はいつから | career --></url>
+  <url><loc>https://miitype.com/guide-mos-associate.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><!-- [INDEX] MOSを取るとどう役立つ？｜アソシエイトの意味 | career --></url>
 
   <url><loc>https://miitype.com/column-age-typing.html</loc><lastmod>2026-10-04</lastmod><priority>0.8</priority><!-- [INDEX] 50代からのタイピング練習｜一本指入力から身につけるコツ | column --></url>
   <url><loc>https://miitype.com/column-pc-learning.html</loc><lastmod>2026-10-14</lastmod><priority>0.8</priority><!-- [INDEX] パソコン初心者の覚え方｜できるに変える3つのポイント | column --></url>
