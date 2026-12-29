@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOS Word 365｜出題範囲と理解しにくい操作｜ぱそトレ！</title>
+    <meta name="description" content="MOS Wordアソシエイト（365）の出題範囲6つと、つまずきやすい操作を整理しました。表のプロパティ、セルの余白と間隔、セクション区切り、SmartArt、変更履歴など、何のためかと違いを現役パソコン講師が解説します。">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="MOS Word 365｜出題範囲と理解しにくい操作｜ぱそトレ！">
+    <meta property="og:description" content="MOS Wordアソシエイト（365）の出題範囲6つと、つまずきやすい操作を整理しました。">
+    <meta property="og:url" content="https://miitype.com/guide-mos-word.html">
+    <meta property="og:image" content="https://miitype.com/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://miitype.com/guide-mos-word.html">
+    <link rel="icon" href="favicon.ico">
+
+    <!-- 1. アドセンス（審査合格のための最重要武装） -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6634013670088700" crossorigin="anonymous"></script>
+
+    <!-- 2. 管理者除外スクリプト -->
+    <script>
+        if (localStorage.getItem('pasotore_admin') === 'true') {
+            window['ga-disable-G-KWS4RPPBVV'] = true;
+            console.log("【ぱそトレ！管理者モード】GA4計測はオフです。");
+        }
+    </script>
+
+    <!-- 3. Googleアナリティクス（GA4） -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWS4RPPBVV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-KWS4RPPBVV');
+    </script>
+
+    <!-- 4. CSS資産の同期（正典・非要約） -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/portal-shared.css">
+    <link rel="stylesheet" href="css/sidebar.css?v=20261217">
+    <style>
+        /* v19.9.143 タイトル余白の最適化 */
+        body.portal-page article.static-page h1.page-title {
+            margin-top: 40px !important;
+            margin-right: 0px !important;
+            margin-bottom: 15px !important;
+            margin-left: 0px !important;
+        }
+
+    </style>
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "Article", "headline": "MOS Word 365｜出題範囲と理解しにくい操作", "description": "MOS Wordアソシエイト（365）の出題範囲6つと、つまずきやすい操作を整理しました。表のプロパティ、セルの余白と間隔、セクション区切り、SmartArt、変更履歴など、何のためかと違いを現役パソコン講師が解説します。", "datePublished": "2026-12-29", "author": {"@type": "Person", "name": "パソコン講師"}, "publisher": {"@type": "Organization", "name": "ぱそトレ！"}, "mainEntityOfPage": "https://miitype.com/guide-mos-word.html", "image": "https://miitype.com/img/og-image.jpg"}
+    </script>
+</head>
+
+<body class="portal-page sidebar-page">
+<div id="app">
+        <header>
+            <div class="header-inner">
+                <!-- 左：ロゴ（バッジ込み） -->
+                <a href="./" class="header-logo-link">
+                    <img src="img/logo.png" alt="ぱそトレ！" class="header-logo-img">
+                </a>
+
+                <!-- 右：ナビ -->
+                <nav class="header-nav">
+                    <div class="nav-grid">
+                        <!-- 上段3つ -->
+                        <a href="./" class="nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                        <a href="hub-typing.html" class="nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                        <a href="hub-pcskills.html" class="nav-item active"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                        <!-- 下段3つ -->
+                        <a href="hub-ai.html" class="nav-item"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                        <a href="hub-career.html" class="nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                        <a href="hub-column.html" class="nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                    </div>
+
+                    <!-- スマホ用メニューボタン：ハンバーガー ＋ メニューラベル -->
+                    <button class="mobile-menu-trigger" id="mobile-menu-btn">
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="menu-label">メニュー</span>
+                    </button>
+                </nav>
+            </div>
+
+            <!-- スマホ全画面メニュー本体：初期状態はCSSで非表示 -->
+            <div class="mobile-nav-overlay" id="mobile-menu-overlay">
+                <button class="menu-close-btn" id="menu-close-btn">×</button>
+                <div class="mobile-nav-grid">
+                    <a href="./" class="mobile-nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                    <a href="hub-typing.html" class="mobile-nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                    <a href="hub-pcskills.html" class="mobile-nav-item active"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                    <a href="hub-ai.html" class="mobile-nav-item"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                    <a href="hub-career.html" class="mobile-nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                    <a href="hub-column.html" class="mobile-nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                </div>
+            </div>
+        </header>
+
+        <main class="portal-main">
+        <div class="sidebar-layout">
+            <article class="static-page"><nav class="breadcrumb" id="dynamic-breadcrumb"></nav>
+
+                <h1 class="page-title">MOS Word 365｜出題範囲と理解しにくい操作</h1>
+                <p class="page-subtitle">「使えます」を、証明できる形に</p>
+
+                <div class="content-body">
+                    <div class="article-body">
+                    <p>MOS Wordアソシエイトを目指す方から、よく聞かれます。</p>
+                    <p>「何を勉強すればいいんですか」</p>
+                    <br>
+                    <p>公式の出題範囲を見ると、操作の名前が並んでいます。ただ、名前だけでは、何のための機能か分かりにくいところがあります。</p>
+                    <p>この記事では、出題範囲の全体像を先に置いて、つまずきやすい操作を中心に整理します。</p>
+                    <br>
+                    <p><strong>Wordは、段落と表とページの体裁を整えるソフトです。</strong></p>
+                    <br>
+                    <p>文字を打つ力だけではなく、文書を整える力を見られる試験です。</p>
+
+                    <div class="info-note-box">
+                        <p class="note-title">目次</p>
+                        <ul>
+                            <li><a href="#scope">出題範囲は6つ</a></li>
+                            <li><a href="#table">表でつまずきやすいところ</a></li>
+                            <li><a href="#section">セクション区切り</a></li>
+                            <li><a href="#smartart">SmartArtの編集</a></li>
+                            <li><a href="#history">変更履歴の承諾と拒否</a></li>
+                            <li><a href="#study">勉強の進め方</a></li>
+                            <li><a href="#faq">よくある質問</a></li>
+                        </ul>
+                    </div>
+
+                    <h2 id="scope">出題範囲は6つ</h2>
+                    <p>公式の出題範囲は、大きく6つに分かれています。</p>
+                    <ul>
+                        <li style="margin-bottom: 1.2em; line-height: 1.9;"><strong>文書の管理</strong><br>文書の中を移動する、ページ設定、ヘッダーとフッター、PDFなど別の形式での保存、印刷、文書の検査。</li>
+                        <li style="margin-bottom: 1.2em; line-height: 1.9;"><strong>文字、段落、セクションの挿入と書式設定</strong><br>検索と置換、文字と段落の書式、行間とインデント、スタイル、段組みとセクション区切り。</li>
+                        <li style="margin-bottom: 1.2em; line-height: 1.9;"><strong>表やリストの管理</strong><br>表の作成と変更、セルの結合と分割、箇条書きと段落番号。</li>
+                        <li style="margin-bottom: 1.2em; line-height: 1.9;"><strong>参考資料の作成と管理</strong><br>脚注と文末脚注、目次。</li>
+                        <li style="margin-bottom: 1.2em; line-height: 1.9;"><strong>グラフィック要素の挿入と書式設定</strong><br>図形、図、SmartArt、テキストボックスの挿入と配置。</li>
+                        <li style="line-height: 1.9;"><strong>文書の共同作業の管理</strong><br>コメント、変更履歴。</li>
+                    </ul>
+                    <br>
+                    <p>公式には、出題範囲はこれらを含みますが、限定されるものではありません、と書かれています。</p>
+                    <p>範囲表の名前だけを暗記するより、操作の意味を押さえるほうが効きます。</p>
+                    <p>6つの中で、文字と段落の書式、表やリスト、ページ設定は、文書作成の土台になる操作です。脚注や目次、変更履歴は、触る機会が少ない方もいるので、試験前に一度触っておくと安心です。</p>
+                    <p>履歴書や職務経歴書を送るとき、WordのままではなくPDFにして送る場面があります。見た目が崩れにくく、相手の環境に左右されにくいからです。</p>
+                    <p>試験の範囲であると同時に、就職活動でそのまま使う操作でもあります。</p>
+                    <p>範囲の細かい確認は、<a href="https://mos.odyssey-com.co.jp/outline/word365.pdf" target="_blank" rel="noopener">MOS公式の出題範囲</a>でできます。</p>
+                    <br>
+                    <p>全部を同じ重さで覚える必要はありません。</p>
+                    <p><span class="marker-yellow">つまずきやすい操作を先に知っておく</span>と、勉強の地図ができます。</p>
+
+                    <div style="text-align:center;"><img src="img/Common/accent-checklist.png" alt="" style="width:110px;"></div>
+
+                    <h2 id="table">表でつまずきやすいところ</h2>
+                    <p>表は、Wordの試験でも仕事でもよく出てきます。</p>
+                    <p>ただ、表まわりには似た言葉が多く、ここで止まる方が多いところです。</p>
+                    <div class="article-image"><img src="img/Word/guide-mos-word-margin-interval.jpg" alt="セルの余白はセルの内側の空き、セルの間隔はセルとセルの間の空き"></div>
+
+                    <br>
+                    <h3>表のプロパティ</h3>
+                    <p>表のプロパティは、表全体、行、列、セルの設定をまとめて開く場所です。</p>
+                    <p>表の幅、行の高さ、セルの配置、余白や間隔。細かい調整は、ここに集まっています。</p>
+                    <br>
+                    <p>何のためかというと、表の見た目を数字でそろえるためです。</p>
+                    <p>目分量で引っ張ると、行ごとに幅がずれて見えます。プロパティで数値を決めると、そろった表になります。</p>
+                    <p>表のプロパティには、表、行、列、セルのタブがあります。直したいのが表全体か、1行か、1つのセルか。先にそこを決めてから開くと、迷いません。</p>
+                    <p>指示が表全体なのか、一部の行やセルなのか。その読み分けが、表の操作の分かれ目です。</p>
+                    <br>
+                    <h3>セルの配置</h3>
+                    <p>セルの配置は、セルの中で文字をどこに置くかです。</p>
+                    <p>左右の位置と、上下の位置。この2つを組み合わせて決めます。</p>
+                    <br>
+                    <p>文字がセルの上に寄って見えるとき、直すのは改行ではありません。配置を中央に変えます。</p>
+                    <p><strong>余白を作るために改行を入れないこと。</strong></p>
+                    <br>
+                    <p>これが、表を崩さないための基本です。</p>
+                    <p>配置には、左上、中央、右下のように9つの組み合わせがあります。見出しは中央、数字は右、文章は左上。場面ごとに決めると、表が読みやすくなります。</p>
+                    <p>上下の配置も大事です。行が高くなったとき、文字が上に寄るか、真ん中に来るかで、見た目の印象が変わります。</p>
+                    <br>
+                    <h3>セルの余白と、セルの間隔</h3>
+                    <p>言葉が似ていて、ここが一番分かりにくいところです。</p>
+                    <br>
+                    <p><strong>セルの余白は、セルの内側の空きです。</strong></p>
+                    <br>
+                    <p>文字とセルの枠の間に、どれだけ空きを作るか。余白を広げると、文字が枠から離れて読みやすくなります。</p>
+                    <br>
+                    <p><strong>セルの間隔は、セルとセルの間の空きです。</strong></p>
+                    <br>
+                    <p>間隔を入れると、セル同士が離れて、表全体にすき間ができます。</p>
+                    <p>内側か、間か。この違いが分かると、指示の意味が読めるようになります。</p>
+                    <br>
+                    <p>「セルの余白を変更する」という指示は、表全体のセルの余白を変更する意味になります。</p>
+                    <p>入口は、テーブルレイアウトタブの配置グループにある「セルの配置」です。版によっては「レイアウト」と表示されることもあります。</p>
+                    <p>このボタンの名前は「セルの配置」ですが、文字の位置を決める操作ではなく、余白と間隔を設定する画面が開きます。</p>
+                    <div class="article-image"><img src="img/Word/guide-mos-word-cell-margin.jpg" alt="表全体のセルの余白は、セルの配置から表のオプションで変更する"></div>
+<p>表全体の余白を広げると、全行の上下に空きができて、表全体が高くなります。</p>
+                    <div class="article-image"><img src="img/Word/guide-mos-word-cell-margin-wide.jpg" alt="表全体のセルの余白を広げると、全行の上下に空きができる"></div>
+<br>
+                    <p>一方、「表のタイトル行以外のセルの余白」の場合は、進み方が違います。</p>
+                    <p>対象の行を選択して、表のプロパティからセルタブを開き、オプションで「表全体を同じ設定にする」のチェックを外してから余白を変えます。</p>
+                    <div class="article-image"><img src="img/Word/guide-mos-word-cell-margin-part.jpg" alt="タイトル行以外のセルの余白は、表のプロパティのセルタブから変更する"></div>
+<p>選択箇所もボタンも、表全体の場合とは違います。ここがややこしいところです。</p>
+                    <p>チェックを外さないと、タイトル行以外を選択していても、表全部が広がってしまいます。</p>
+                    <div class="article-image"><img src="img/Word/guide-mos-word-cell-margin-part-wide.jpg" alt="タイトル行以外のみセルの余白が広がった表"></div>
+
+
+                    <div style="text-align:center;"><img src="img/Common/accent-mouse.png" alt="" style="width:110px;"></div>
+
+                    <h2 id="section">セクション区切り</h2>
+                    <p>セクション区切りは、文書を途中で区切って、区切った先だけ設定を変えるための機能です。</p>
+                    <p>何のためかというと、1つの文書の中で、ページの向きや余白、ヘッダーを変えるためです。</p>
+                    <br>
+                    <p>例えば、本文は縦向きのまま、表のページだけ横向きにする。表紙だけページ番号を出さない。そういう場面で使います。</p>
+                    <br>
+                    <p>つまずくのは、入れた瞬間に見た目がほとんど変わらないからです。</p>
+                    <p>区切りは見えない印として入ります。編集記号を表示すると、どこに入っているか確かめられます。</p>
+                    <br>
+                    <p>改ページとの違いも、ここで押さえておきます。</p>
+                    <p>改ページは、次のページへ移るだけ。セクション区切りは、設定の境目を作ります。</p>
+                    <div class="article-image"><img src="img/Word/guide-mos-word-section.jpg" alt="セクション区切りでA4縦の本文ページからA4横の大きな表のページへ設定を変える図"></div>
+                    <p>セクション区切りには、次のページから始めるものと、同じページの中で区切るものがあります。段組みを途中で変えるときは、同じページの中の区切りを使います。</p>
+                    <p>ヘッダーやフッターも、セクションごとに変えられます。表紙だけ番号を出さず、本文から1ページ目にする。そういう文書は、この機能で作られています。</p>
+                    <p>区切りを消すと、後ろのセクションの設定が前に合わさって、体裁が崩れることがあります。消す前に、編集記号で場所を確かめることが大事です。</p>
+                    <p><span class="marker-yellow">ページを変えるのか、設定を変えるのか。</span>その違いです。</p>
+
+                    <div style="text-align:center;"><img src="img/Common/accent-memo.png" alt="" style="width:110px;"></div>
+
+                    <h2 id="smartart">SmartArtの編集</h2>
+                    <p>SmartArtは、順番や関係を図で見せるための機能です。</p>
+                    <p>手順の流れ、組織の形、比べる関係。文字だけでは伝わりにくいところを、図に変えます。</p>
+                    <br>
+                    <p>つまずきやすいのは、図形を直接触って直そうとすることです。</p>
+                    <p>SmartArtは、文字を入れる場所と、図の形が分かれています。まず文字を入れて、形や色は後から整えます。</p>
+                    <br>
+                    <p>項目を増やす、減らす、順番を変える。編集の中心はそこです。</p>
+                    <p>その編集は、ほとんどがテキストウィンドウで行います。文字の追加や削除、レベルの上下は、テキストウィンドウが大事な場所です。</p>
+                    <div class="article-image"><img src="img/Word/guide-mos-word-smartart.jpg" alt="SmartArtのテキストウィンドウで文字とレベルを編集する画面"></div>
+
+                    <p>仕事では、簡単な流れ図を作る場面で役立ちます。図形を1つずつ並べるより、そろった形になります。</p>
+                    <p>SmartArtのデザインと書式のタブでは、図の形、色、スタイルを変えられます。文字を先に入れて、見た目は最後に整える順番が、崩れにくい進め方です。</p>
+                    <p>レベルの上下は、テキストウィンドウの中で行います。上の階層か、下の階層か。文字の位置がそのまま図の形になるので、ここが理解の中心です。</p>
+
+                    <div style="text-align:center;"><img src="img/Common/accent-plant.png" alt="" style="width:110px;"></div>
+
+                    <h2 id="history">変更履歴の承諾と拒否</h2>
+                    <p>変更履歴は、文書のどこをどう直したかを残す機能です。</p>
+                    <p>誰が、何を変えたか。後から確かめられる形で残ります。</p>
+                    <br>
+                    <p>何のためかというと、複数人で文書を直すときに、直した場所を見失わないためです。</p>
+                    <p>コメントと合わせて使うと、直す理由まで伝えられます。</p>
+                    <div class="article-image"><img src="img/Word/guide-mos-word-change-history.jpg" alt="変更履歴で訂正箇所が赤く表示された文書"></div>
+
+                    <br>
+                    <p>ここで言葉の違いを押さえます。</p>
+                    <br>
+                    <p><strong>承諾は、変更を確定することです。</strong></p>
+                    <br>
+                    <p><strong>拒否は、変更を取り消して元に戻すことです。</strong></p>
+                    <p>画面のボタンでは「元に戻す」が、この拒否にあたります。</p>
+                    <br>
+                    <p>承諾と元に戻すは、校閲タブの変更箇所グループにあります。前へ、次へで変更箇所を移動できます。</p>
+                    <div style="text-align:center;"><img src="img/Word/guide-mos-word-change-buttons.jpg" style="width:220px;max-width:100%;height:auto;" alt="校閲タブの変更箇所グループにある承諾と元に戻すのボタン"></div>
+<p>承諾すると、訂正が確定して表示が消えます。</p>
+                    <div class="article-image"><img src="img/Word/guide-mos-word-change-accept.jpg" alt="変更履歴を承諾した後の文書"></div>
+<p>元に戻すと、訂正前の内容に戻ります。</p>
+                    <div class="article-image"><img src="img/Word/guide-mos-word-change-reject.jpg" alt="変更履歴を元に戻した後の文書"></div>
+<p>1つずつ確かめて決めることも、まとめて決めることもできます。書式に関するものだけ、特定の人の指摘だけ、と絞り込むこともできます。</p>
+                    <p>普段の文書作成では触らない操作なので、試験前に一度は画面で触っておくと安心です。</p>
+                    <p>変更履歴を記録する設定を入れておくと、直した場所が自動で残ります。記録を止めると、それ以降の変更は残りません。始める前に、記録が入っているか確かめることも大事です。</p>
+                    <p>コメントは、本文を直さずに意見を残すためのものです。変更履歴が「直した記録」、コメントが「伝える言葉」。役割が違います。</p>
+
+                    <div style="text-align:center;"><img src="img/Common/accent-chat.png" alt="" style="width:110px;"></div>
+
+                    <h2 id="study">勉強の進め方</h2>
+                    <p>範囲が広く見えても、進め方は変わりません。</p>
+                    <br>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;"><strong>1．基本操作を通る</strong><br><span style="margin-left: 1.5em;">文字と段落の書式、表、リスト、ページ設定。よく使う操作を先に慣らします。</span></p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;"><strong>2．つまずきやすい操作を触る</strong><br><span style="margin-left: 1.5em;">表のプロパティ、セクション区切り、SmartArt、変更履歴。名前と意味を結び付けます。</span></p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;"><strong>3．時間を計って解く</strong><br><span style="margin-left: 1.5em;">模擬試験で、本番の形に慣れます。</span></p>
+                    <br>
+                    <p>大事なのは、</p>
+                    <p><strong><span class="marker-yellow">操作の名前と、何のためかを結び付けること</span></strong></p>
+                    <br>
+                    <p>意味が分かると、指示を読んだときに手が動きやすくなります。</p>
+                    <p>勉強のときは、操作の名前を見たら、何のためかを一言で言えるか確かめてみてください。言えない操作が、試験で止まる操作です。</p>
+                    <p>テキストの模擬試験では、間違えた問題の操作だけをもう一度触る進め方が効きます。全部をやり直すより、つまずいた場所に絞るほうが、時間の使い方として無理がありません。</p>
+                    <p>テキストは、出題範囲に沿った解説と模擬試験プログラムが付いたものが進めやすいと思います。定番は、FOM出版の「よくわかるマスター」シリーズです。</p>
+                    <a href="https://yahoo.jp/YaS79x" target="_blank" rel="sponsored noopener" style="display: flex; gap: 16px; align-items: center; border: 1px solid #ddd; border-radius: 10px; padding: 14px; margin: 0 0 12px; text-decoration: none; color: inherit; background: #fff;">
+                            <img src="img/Career/guide-mos-associate-text-word.jpg" alt="よくわかるマスター MOS Word 365対策テキスト＆問題集の表紙" style="width: 80px; height: auto; flex-shrink: 0;">
+                            <span>
+                                <span style="display: block; font-weight: 800; line-height: 1.5;">よくわかるマスター<br>MOS Word 365対策テキスト＆問題集</span>
+                                <span style="display: block; margin-top: 6px; font-size: 0.9em; color: #555;">FOM出版　2,310円（税込）</span>
+                                <span style="display: inline-block; margin-top: 8px; padding: 6px 14px; border-radius: 20px; background: #ff0033; color: #fff; font-size: 0.85em; font-weight: 700;">Yahoo!ショッピングで見る</span>
+                            </span>
+                        </a>
+                    <p style="font-size: 0.85em; color: #666;">価格は確認時点のものです。※PR</p>
+
+                    <p>MOS全体の意味や学習方法は、<a href="guide-mos-associate.html">MOSを取るとどう役立つか</a>の記事にまとめています。</p>
+
+                    <div style="text-align:center;"><img src="img/Common/accent-coffee-yellow.png" alt="" style="width:110px;"></div>
+
+                    <h2 id="classroom">教室で見てきたこと</h2>
+                    <p>Wordの勉強で止まる方は、文字入力で止まる方より、表とページの体裁で止まる方が多い印象です。</p>
+                    <p>「表がずれる」「余白がそろわない」</p>
+                    <br>
+                    <p>その原因の多くは、スペースや改行で位置を合わせようとすることにあります。</p>
+                    <p>段落と表の設定でそろえる形に変えると、文書の崩れ方が変わります。</p>
+                    <br>
+                    <p><strong>見た目を手でそろえないこと。</strong></p>
+                    <br>
+                    <p>これが、Wordを使えるようになる分かれ目だと思っています。</p>
+                    <br>
+                    <p>もう一つ感じるのは、操作の名前で止まる方が多いことです。</p>
+                    <p>「セルの余白」と言われて、どこを開くか分からない。でも、内側の空きだと分かると、探す場所が見えてきます。</p>
+                    <p>操作は名前で指示されます。名前と意味が結び付いているかどうかで、手の動きが変わります。</p>
+                    <br>
+                    <p>逆に、意味が分かっている方は、知らない操作でも探し方が違います。</p>
+                    <p>表のことなら表のプロパティ。図のことならテキストウィンドウ。訂正のことなら校閲タブ。</p>
+                    <p>場所の見当が付くことが、実務でも効いてきます。仕事の文書では、知らない操作に出会う場面のほうが多いからです。</p>
+                    <br>
+                    <p>なぜ、このボタンがここにあるのか。そういう疑問が、意外な接点になることもあります。</p>
+                    <p>セルの配置ボタンが余白の設定を開くのも、その一例です。名前の意味を考えると、操作同士のつながりが見えてきます。</p>
+                    <br>
+                    <p>あとは、選択した部分がどこなのかで、使えるタブやボタンが違うこと。</p>
+                    <p>表の中を選んでいるときと、図を選んでいるときでは、出てくるタブが変わります。どこを選んでいるかを意識すると、探す場所が絞れます。</p>
+                    <br>
+                    <p>MOS Wordの勉強は、合格のためだけではありません。</p>
+                    <p>文書を整える考え方と、操作の探し方。その2つが身につくところに、意味があると思っています。</p>
+
+                    <h2 id="faq">よくある質問</h2>
+                    <div class="faq-box">
+                        <div class="faq-list-item">
+                            <div class="faq-q">MOS Wordは、初心者でも合格できますか</div>
+                            <div class="faq-a"><p>基本操作をひととおり練習すれば、届く段階です。表とページ設定で止まりやすいので、そこを先に触っておくと進みやすくなります。</p></div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">差し込み印刷は出ますか</div>
+                            <div class="faq-a"><p>公式の出題範囲には入っていません。仕事では役立つ機能ですが、試験対策としては範囲内の操作を優先してください。</p></div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">WordとExcel、どちらから取るか迷っています</div>
+                            <div class="faq-a"><p>迷ったらWordからをおすすめしています。文書作成はどの仕事でも出てきて、履歴書作りと文章入力にもつながるからです。</p></div>
+                        </div>
+                    </div>
+
+                    <div class="summary-box">
+                        <h2 class="section-title--summary">まとめ｜つまずきどころを先に知る</h2>
+                        <p>MOS Wordの範囲は広く見えますが、つまずきどころは決まっています。</p>
+                        <ul>
+                            <li>出題範囲は6つ</li>
+                            <li>セルの余白は内側、間隔はセルの間</li>
+                            <li>セクション区切りは設定の境目</li>
+                            <li>SmartArtは文字から入れる</li>
+                            <li>承諾は確定、拒否は元に戻す</li>
+                        </ul>
+                        <p>名前と意味が結び付くと、勉強が進みやすくなります。</p>
+                    </div>
+
+                    <h2>この記事について</h2>
+                    <p>現役のパソコン講師が、MOS Wordアソシエイト（365）の出題範囲と、つまずきやすい操作を整理した記事です。範囲は変わることがあるため、受験の前に<a href="https://mos.odyssey-com.co.jp/outline/word365.pdf" target="_blank" rel="noopener">MOS公式の出題範囲</a>を確かめてください。</p>
+
+                    </div>
+                    <div class="article-footer-nav">
+                        <p class="article-footer-nav__text">MOS全体の意味と学習方法は、こちらで整理しています</p>
+                        <div class="summary-nav">
+                            <a href="guide-mos-associate.html" class="btn-main">MOSの意味へ</a>
+                            <a href="hub-career.html" class="summary-btn">PCスキルガイドへ</a>
+                            <a href="./" class="summary-btn">ホームへ戻る</a>
+                        </div>
+                    </div>
+
+
+                </div> <!-- content-body 終了 -->
+            </article> <!-- article 終了 -->
+                    <aside class="sidebar" data-category="word">
+                <section class="sidebar-box sidebar-profile">
+                    <div class="sidebar-profile__head">
+                        <img class="sidebar-profile__icon" src="img/sidebar-icon.jpg" alt="">
+                        <p class="sidebar-profile__name">ぱそトレ！みい先生</p>
+                    </div>
+                    <p class="sidebar-profile__text">現役パソコン講師。初心者から転職を目指す方まで、タッチタイピング・AI研修・パソコン指導をしています。タイピング個別指導は400名以上。</p>
+                    <nav class="sidebar-profile__sns">
+                        <a href="https://x.com/pasotore_mii" target="_blank" rel="noopener">X</a>
+                        <a href="https://www.instagram.com/miiash1995go/" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.youtube.com/@pasotore_mii" target="_blank" rel="noopener">YouTube</a>
+                        <a href="https://note.com/pasotore" target="_blank" rel="noopener">note</a>
+                    </nav>
+                </section>
+
+                <section class="sidebar-box sidebar-search">
+                    <h2 class="sidebar-box__title">記事を探す</h2>
+                    <input class="sidebar-search__input" id="sidebar-search-input" type="search" placeholder="キーワードで探す" aria-label="記事をキーワードで探す">
+                    <ul class="sidebar-search__results" id="sidebar-search-results"></ul>
+                </section>
+
+                <section class="sidebar-box sidebar-popular">
+                    <h2 class="sidebar-box__title">人気記事</h2>
+                    <a class="sidebar-card" href="column-interview.html">
+                        <span class="sidebar-card__cat">就職・転職</span>
+                        <span class="sidebar-card__title">面接で行われるタイピングテストとは？｜評価基準と本番対策</span>
+                    </a>
+                    <a class="sidebar-card" href="column-vivant-typing.html">
+                        <span class="sidebar-card__cat">現場コラム</span>
+                        <span class="sidebar-card__title">VIVANTのブルーウォーカーは、なぜあんなに速く打てるように見えるのか｜「速く見える打ち方」と本当に速い打ち方</span>
+                    </a>
+                    <a class="sidebar-card" href="column-typing-speed.html">
+                        <span class="sidebar-card__cat">タイピング</span>
+                        <span class="sidebar-card__title">タイピング5分で何文字？｜目安は日本語入力300〜500文字</span>
+                    </a>
+                </section>
+
+                <section class="sidebar-box sidebar-category">
+                    <h2 class="sidebar-box__title">就職・転職の記事</h2>
+                    <div id="sidebar-category-list"></div>
+                    <a class="sidebar-category__more" href="hub-pcskills.html">一覧を見る</a>
+                </section>
+            </aside>
+        </div>
+        </main>
+
+        <footer>
+            <div class="footer-links">
+                <a href="privacy.html">プライバシーポリシー</a>
+                <a href="contact.html">お問い合わせ</a>
+                <a href="about.html">運営者情報</a>
+            </div>
+            <p>&copy; 2026 ぱそトレ！ Produced by miitype - All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <!-- ページトップへ戻るボタン (v19.9.203 統一規格) -->
+    <a href="#" id="back-to-top" class="back-to-top">↑</a>
+    <script src="js/main.js"></script>
+    <script src="js/sidebar.js?v=20261217"></script>
+</body>
+</html>
+
