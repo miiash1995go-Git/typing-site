@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>生成AIの利用率｜働く人と企業の数字｜ぱそトレ！</title>
+    <meta name="description" content="日本で生成AIを使っている人はどのくらいか。働く人、企業、就職・転職活動での利用率を、公的機関や各種調査の数字から解説します。使わない理由や年代別の違いも紹介します。">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="生成AIの利用率｜働く人と企業の数字｜ぱそトレ！">
+    <meta property="og:description" content="日本で生成AIを使っている人はどのくらいか。働く人、企業、就職・転職活動での利用率を、公的機関や各種調査の数字から解説します。使わない理由や年代別の違いも紹介します。">
+    <meta property="og:url" content="https://miitype.com/column-ai-first-touch.html">
+    <meta property="og:image" content="https://miitype.com/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://miitype.com/column-ai-first-touch.html">
+    <link rel="icon" href="favicon.ico">
+
+    <!-- 1. アドセンス（審査合格のための最重要武装） -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6634013670088700" crossorigin="anonymous"></script>
+
+    <!-- 2. 管理者除外スクリプト -->
+    <script>
+        if (localStorage.getItem('pasotore_admin') === 'true') {
+            window['ga-disable-G-KWS4RPPBVV'] = true;
+            console.log("【ぱそトレ！管理者モード】GA4計測はオフです。");
+        }
+    </script>
+
+    <!-- 3. Googleアナリティクス（GA4） -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWS4RPPBVV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-KWS4RPPBVV');
+    </script>
+
+    <!-- 4. CSS資産の同期（正典・非要約） -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/portal-shared.css">
+    <link rel="stylesheet" href="css/sidebar.css?v=20261217">
+    <style>
+        /* v19.9.143 タイトル余白の最適化 */
+        body.portal-page article.static-page h1.page-title {
+            margin-top: 40px !important;
+            margin-right: 0px !important;
+            margin-bottom: 15px !important;
+            margin-left: 0px !important;
+        }
+
+    </style>
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "Article", "headline": "生成AIの利用率｜働く人と企業の数字", "description": "日本で生成AIを使っている人はどのくらいか。働く人、企業、就職・転職活動での利用率を、公的機関や各種調査の数字から解説します。使わない理由や年代別の違いも紹介します。", "datePublished": "2026-12-30", "author": {"@type": "Person", "name": "パソコン講師"}, "publisher": {"@type": "Organization", "name": "ぱそトレ！"}, "mainEntityOfPage": "https://miitype.com/column-ai-first-touch.html", "image": "https://miitype.com/img/og-image.jpg"}
+    </script>
+</head>
+
+<body class="portal-page sidebar-page">
+<div id="app">
+        <header>
+            <div class="header-inner">
+                <!-- 左：ロゴ（バッジ込み） -->
+                <a href="./" class="header-logo-link">
+                    <img src="img/logo.png" alt="ぱそトレ！" class="header-logo-img">
+                </a>
+
+                <!-- 右：ナビ -->
+                <nav class="header-nav">
+                    <div class="nav-grid">
+                        <!-- 上段3つ -->
+                        <a href="./" class="nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                        <a href="hub-typing.html" class="nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                        <a href="hub-pcskills.html" class="nav-item"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                        <!-- 下段3つ -->
+                        <a href="hub-ai.html" class="nav-item active"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                        <a href="hub-career.html" class="nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                        <a href="hub-column.html" class="nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                    </div>
+
+                    <!-- スマホ用メニューボタン：ハンバーガー ＋ メニューラベル -->
+                    <button class="mobile-menu-trigger" id="mobile-menu-btn">
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="menu-label">メニュー</span>
+                    </button>
+                </nav>
+            </div>
+
+            <!-- スマホ全画面メニュー本体：初期状態はCSSで非表示 -->
+            <div class="mobile-nav-overlay" id="mobile-menu-overlay">
+                <button class="menu-close-btn" id="menu-close-btn">×</button>
+                <div class="mobile-nav-grid">
+                    <a href="./" class="mobile-nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                    <a href="hub-typing.html" class="mobile-nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                    <a href="hub-pcskills.html" class="mobile-nav-item"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                    <a href="hub-ai.html" class="mobile-nav-item active"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                    <a href="hub-career.html" class="mobile-nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                    <a href="hub-column.html" class="mobile-nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                </div>
+            </div>
+        </header>
+
+        <main class="portal-main">
+        <div class="sidebar-layout">
+            <article class="static-page"><nav class="breadcrumb" id="dynamic-breadcrumb"></nav>
+
+                <h1 class="page-title">生成AIの利用率｜働く人と企業の数字</h1>
+                <p class="page-subtitle">まず1回、触ってみることから</p>
+
+                <div class="content-body">
+                    <div class="article-body">
+                    <p>生成AIの話になると、置いていかれている気がする。</p>
+                    <p>周りはもう使いこなしている。自分だけ触ったことがない。</p>
+                    <br>
+                    <p>そう感じている方に、まず数字を見てほしいと思います。</p>
+                    <br>
+                    <p><strong>事務や営業などの仕事の調査でも、一般社員の半分以上は、業務でまだ生成AIを使っていません。</strong></p>
+                    <br>
+                    <p>触ったことがないのは、遅れている状態ではありません。始める前の、ごく普通の場所です。</p>
+
+                    <div class="info-note-box">
+                        <p class="note-title">目次</p>
+                        <ul>
+                            <li><a href="#survey">働く人の、生成AIの使い方</a></li>
+                            <li><a href="#reason">使わない理由の一番は「使ったことがない」</a></li>
+                            <li><a href="#teach">会社で教えてもらえる機会は、3割弱</a></li>
+                            <li><a href="#job">就職活動では、もう使われている</a></li>
+                            <li><a href="#use">使い道は、文章の確認と調べもの</a></li>
+                            <li><a href="#first">まず1回、触ってみる</a></li>
+                            <li><a href="#device">スマホからか、パソコンからか</a></li>
+                            <li><a href="#age">年代の差は、機会の差</a></li>
+                            <li><a href="#wrong">間違った使い方</a></li>
+                            <li><a href="#classroom">教室で見てきたこと</a></li>
+                            <li><a href="#faq">よくある質問</a></li>
+                        </ul>
+                    </div>
+
+                    <h2 id="survey">働く人の、生成AIの使い方</h2>
+                    <p>公益財団法人産業雇用安定センターの調査では、業務で生成AIを利用している人は55.2％でした。</p>
+                    <p>裏を返すと、使っていない人が44.8％。半分近くです。</p>
+                    <br>
+                    <p>一般社員に限ると、利用者は48.2％。管理職の69.2％と比べると、差があります。</p>
+                    <br>
+                    <p><span class="marker-yellow">一般社員の半分以上が、まだ使っていない。</span></p>
+                    <br>
+                    <p>調査の対象は、事務や営業などの仕事の管理職と一般社員1,500人です。派遣や契約社員、パート、アルバイトの方は含まれていません。</p>
+                    <p>それでも、働く人の真ん中あたりの姿として、参考になる数字だと思います。</p>
+
+
+                    <p>就職前に触ったことがないことを、引け目に感じる必要はありません。一般社員の半分以上と同じ場所から、始められます。</p>
+                    <p style="text-align: center; margin: 3.5em 0 2.5em;"><img src="img/Common/accent-magnifier.png" alt="" width="110" height="110" loading="lazy"></p>
+
+
+                    <p>個人の利用経験率は、総務省の調査で58.8％でした。15〜69歳で、過去に使ったことがある人を含みます。</p>
+                    <p>同じ調査の海外比較では、米国とドイツが75.6％、中国が93.6％。日本は調べた4か国で最も低い値でした。</p>
+                    <br>
+                    <p><strong>個人は5割前後、企業は条件付きで86.4％。</strong></p>
+                    <br>
+                    <p>企業の数字も、調査で変わります。帝国データバンクでは、生成AIを活用している企業は34.5％でした。</p>
+                    <p>対象の企業と、質問の内容が違うからです。数字を見るときは、誰に聞いた数字かを一緒に見ます。</p>
+                    <div class="article-image" style="max-width:420px;margin:2.5em auto;"><img src="img/AI/column-ai-first-touch-rate.jpg" alt="一般社員48.2％、管理職69.2％、個人58.8％、企業86.4％の生成AI利用率"></div>
+                    <p style="text-align:center;font-size:0.9rem;color:#555;margin:-1.5em 0 2.5em;">一般社員・管理職・個人・企業の生成AI利用率</p>
+                    <h2 id="reason">使わない理由の一番は「使ったことがない」</h2>
+                    <p>使っていない人に理由を聞くと、一番多かったのは48.1％で、この答えでした。</p>
+                    <br>
+                    <p>「使ったことがなく、よく分からないから」</p>
+                    <br>
+                    <p>次が「会社が導入していない、許可していないから」で17.3％。一番の理由は、禁止ではなく、未経験のほうでした。</p>
+                    <br>
+                    <p><strong>使ったことがない、が一番多い。</strong></p>
+                    <br>
+                    <p>ここは大事なところです。分からないから触らない。触らないから、分からないままになる。</p>
+                    <p>止まっている場所は、能力の場所ではなく、入口の場所です。</p>
+                    <p>非利用者では「自分のスキルの価値が薄れる、AIへの過度な依存が心配」という答えも36.2％で多くありました。</p>
+                    <p>心配が先に立つ気持ちは、自然なものだと思います。ただ、心配の中身は、1回触ってみると少し変わります。</p>
+
+
+                    <p>未経験が理由なら、対策ははっきりしています。1回触ることです。</p>
+                    <p>使い方を全部覚える必要はありません。画面の開き方、聞き方、答えの返り方。その3つが分かれば、未経験ではなくなります。</p>
+                    <br>
+                    <p>心配のほうも、触ってみると形が変わります。</p>
+                    <p>答えが間違うこともある。文章が整いすぎて、自分の言葉でなくなることもある。</p>
+                    <p>それを知ったうえで、確認しながら使う。心配は、使わない理由ではなく、使い方の注意点になります。</p>
+                    <p style="text-align: center; margin: 3.5em 0 2.5em;"><img src="img/Common/accent-plant.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 id="teach">会社で教えてもらえる機会は、3割弱</h2>
+                    <p>会社でルールが整備されている層は38.2％。研修や教育、学習の機会がある層は29.6％でした。</p>
+                    <br>
+                    <p>「会社では研修の機会がなく、自分も勉強していない」が、約半数です。</p>
+                    <br>
+                    <p><strong>待っていても、始まらないことが多い。</strong></p>
+                    <br>
+                    <p>就職してから教えてもらえる、とは限りません。入った会社に機会がなければ、そのまま数年過ぎることもあります。</p>
+                    <p>逆に言えば、就職前に1回触っておくことに意味があります。詳しくなる必要はありません。</p>
+                    <p>画面を開いて、聞いて、答えが返ってくる。その感覚を先に持っておくことです。</p>
+
+
+                    <p>自分で勉強している層も、管理職52.2％に対して一般社員29.7％でした。</p>
+                    <p>会社に期待するサポートは、活用事例の共有30.5％、研修や学習機会の提供27.0％。教えてほしい声はありますが、機会はまだ少ない状態です。</p>
+                    <p style="text-align: center; margin: 3.5em 0 2.5em;"><img src="img/Common/accent-chat.png" alt="" width="110" height="110" loading="lazy"></p>
+
+
+                    <h2 id="job">就職活動では、もう使われている</h2>
+                    <p>ここで、もう一つの数字を見ます。就職・転職活動での生成AI利用です。</p>
+                    <br>
+                    <p>現在または直近1年以内に就職・転職活動をした20〜49歳1,296人の調査では、生成AIを利用した人は67.7％でした。</p>
+                    <p>新卒層は77.8％、中途層でも60.2％。利用していない人は23.8％です。</p>
+                    <br>
+                    <p>転職サイトの利用者725名の調査でも、転職活動でAIを活用している人は52％。20代は75％、50代でも50％でした。</p>
+                    <br>
+                    <p><strong>入ってから覚える、ではなく、入る前にもう使われています。</strong></p>
+                    <br>
+                    <p>用途は、自己分析64％、応募書類の添削・校正58％。学生の調査でも、ES・自己PRのブラッシュアップが58.7％で1位でした。</p>
+                    <p>調査ごとに母集団は違います。新卒の学生、転職サイトの利用者、20〜49歳の求職者。数字を混ぜて一般化はできません。</p>
+                    <p>それでも、応募の段階で周りが使い始めていることは、見えてきます。</p>
+                    <br>
+                    <p>応募書類の直し方は、<a href="column-ai-own-words.html">AIで作った志望動機・自己PRの直し方</a>の記事にまとめています。</p>
+
+
+                    <div class="article-image" style="max-width:420px;margin:2.5em auto;"><img src="img/AI/column-ai-first-touch-job.jpg" alt="就職活動での生成AI利用率。求職者全体67.7％、新卒層77.8％、中途層60.2％"></div>
+                    <p style="text-align:center;font-size:0.9rem;color:#555;margin:-1.5em 0 2.5em;">就職活動での生成AI利用率（求職者全体・新卒層・中途層）</p>
+                    <div class="article-image" style="max-width:420px;margin:2.5em auto;"><img src="img/AI/column-ai-first-touch-job-pie.jpg" alt="就職活動で生成AIを利用した人67.7％、利用していない人23.8％、不明8.5％の円グラフ"></div>
+                    <p style="text-align:center;font-size:0.9rem;color:#555;margin:-1.5em 0 2.5em;">就職活動で生成AIを利用した人の割合</p>
+                    <h2 id="use">使い道は、文章の確認と調べもの</h2>
+                    <p>利用者の使い道で上位だったのは、「文章の確認、修正、翻訳」57.2％と、「情報収集・リサーチ」56.6％です。</p>
+                    <br>
+                    <p>派手な使い方ではありません。文章を整える。調べる。</p>
+                    <p>仕事の、ごく日常の場面です。</p>
+                    <br>
+                    <p>業務効率化を実感している利用者は、8割を超えていました。</p>
+                    <br>
+                    <p>大事だと感じるスキルでは、「生成AIを使いこなすプロンプトスキル」が34.7％で最多でした。聞き方を覚えることが、働いている人自身も一番大事だと思っています。</p>
+                    <p>最も重要では「問いを立てる力」や「出力の正確性を見極める批判的な思考力」にも答えが分散していました。</p>
+                    <br>
+                    <p><span class="marker-yellow">AIは整理とたたき台。確認は自分で。</span></p>
+                    <br>
+                    <p>この形なら、文章の確認も調べものも、自分の仕事を手放すことにはなりません。</p>
+
+
+                    <p>人員配置や業務の割振りが変わると考える人は58.0％でした。利用者では74.0％、非利用者では38.1％。</p>
+                    <p>使っている人ほど、仕事の形が変わる実感を持っています。</p>
+                    <p style="text-align: center; margin: 3.5em 0 2.5em;"><img src="img/Common/accent-memo.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 id="first">まず1回、触ってみる</h2>
+                    <p>始めるのに、勉強の計画は要りません。</p>
+                    <br>
+                    <p>1回目は、身近な文章で十分です。短いメール文を整えてもらう。分からない言葉を、やさしく説明してもらう。</p>
+                    <br>
+                    <p><strong>まず1回、触る。それで入口は開きます。</strong></p>
+                    <br>
+                    <p>個人が分かるものは入力しないこと。答えは、そのまま使わず自分で確かめること。</p>
+                    <p>この2つを守れば、最初の一歩は小さくて大丈夫です。</p>
+                    <p>聞き方のコツは、<a href="column-how-to-ask.html">質問の仕方の記事</a>でも整理しています。</p>
+
+
+                    <p>1回目の聞き方の例を置きます。</p>
+                    <br>
+                    <p>「この文章を、丁寧な言い方に整えてください」</p>
+                    <p>「この言葉を、初心者にも分かるように説明してください」</p>
+                    <br>
+                    <p>これで十分です。長く書く必要はありません。</p>
+                    <p>答えが返ってきたら、自分の言葉と比べてみる。合わないところは直す。その繰り返しが、使い方になります。</p>
+                    <p style="text-align: center; margin: 3.5em 0 2.5em;"><img src="img/Common/accent-coffee-yellow.png" alt="" width="110" height="110" loading="lazy"></p>
+
+
+                    <p>会社で使う場合は、会社のルールが先です。許可されていない会社では、業務に使わないでください。</p>
+                    <br>
+                    <p>調査でも、会社が導入していない、許可していない、という理由が17.3％ありました。</p>
+                    <p>私用で触って感覚を持つことと、業務で使うことは、分けて考えます。</p>
+
+                    <h2 id="device">スマホからか、パソコンからか</h2>
+                    <p>最初の1回は、スマホでもパソコンでも大丈夫です。</p>
+                    <br>
+                    <p>スマホは、手元にあってすぐ開けます。短い文章の確認や、言葉の説明を聞くには十分です。</p>
+                    <p>パソコンは、長い文章を貼ったり、応募書類と並べて見たりする場面で楽です。仕事で使う形に近いのは、こちらです。</p>
+                    <br>
+                    <p><strong>入口はスマホでも、仕事の形はパソコンで。</strong></p>
+                    <br>
+                    <p>無料でできる範囲でも、文章の確認、調べもの、たたき台作りはできます。</p>
+                    <p>有料で増えるのは、回数の上限や、使える機能の幅です。最初から有料にする必要はありません。</p>
+                    <br>
+                    <p>無料の範囲で触って、自分の使い方に合うか確かめる。それで十分です。</p>
+                    <p>課金するかどうかは、使い方が決まってからで遅くありません。</p>
+
+
+
+                    <h2 id="age">年代の差は、機会の差</h2>
+                    <p>年代で見ると、差はあります。総務省の調査では、生成AIの利用経験率は20代78.2％、40代49.0％、50代44.2％、60代33.5％でした。</p>
+                    <br>
+                    <p>50代は半数以上、60代は約3人に2人が、まだ使ったことがない側です。</p>
+                    <br>
+                    <p><strong>これは能力の差ではなく、触る機会の差です。</strong></p>
+                    <br>
+                    <p>若い世代は、学校や最初の職場で使う機会がありました。40代、50代は、仕事の型が固まった後に生成AIが入ってきました。</p>
+                    <p>企業側では、何らかの業務で生成AIを使っている割合が86.4％まで上がっています。ただし、これは従業員10名以上でデジタル化に取り組む企業の管理職以上が答えた数字で、日本の全企業の割合ではありません。</p>
+                    <p>職場の前提が変わる中で、業務を知っている人が1回触ることには、重みがあります。</p>
+
+                    <div class="article-image" style="max-width:420px;margin:2.5em auto;"><img src="img/AI/column-ai-first-touch-age.jpg" alt="年代別の生成AI利用経験率。20代78.2％、40代49.0％、50代44.2％、60代33.5％"></div>
+                    <p style="text-align:center;font-size:0.9rem;color:#555;margin:-1.5em 0 2.5em;">年代別の生成AI利用経験率</p>
+                    <h2 id="wrong">間違った使い方</h2>
+                    <p>答えをそのまま信じること、個人が分かるものを入力すること、文章を全部作らせること。</p>
+                    <p>この3つは避けてください。詳しくは<a href="column-chatgpt-work-safety.html">ChatGPTを仕事で使うときの安全の記事</a>にまとめています。</p>
+
+                    <h2 id="classroom">教室で見てきたこと</h2>
+                    <p>教室でも、生成AIに触ったことがない方は少なくありません。</p>
+                    <p>最初の壁は、操作の難しさより、聞いてみることへの遠慮のほうだと感じます。</p>
+                    <br>
+                    <p>「こんなことを聞いていいのか」</p>
+                    <br>
+                    <p>1回聞いてみると、その遠慮はだいぶ薄くなります。答えの良し悪しより、返ってくる感覚のほうが先に効きます。</p>
+                    <br>
+                    <p><strong>触ったことがある、という事実が、次の一歩を軽くします。</strong></p>
+                    <br>
+                    <p>就職の場面でも同じです。使いこなしている必要はありません。触ったことがあり、確認しながら使える。それで十分に伝わるものがあります。</p>
+
+                    <h2 id="faq">よくある質問</h2>
+                    <div class="faq-box">
+                        <div class="faq-list-item">
+                            <div class="faq-q">生成AIを使ったことがないと、就職で不利ですか</div>
+                            <div class="faq-a"><p>働く一般社員の半分以上が業務でまだ使っていない調査結果があります。未経験そのものが不利というより、触っておくことで安心材料が増えます。</p></div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">何から始めればいいですか</div>
+                            <div class="faq-a"><p>短い文章の確認や、分からない言葉の説明からで十分です。個人が分かるものは入力せず、答えは自分で確かめてください。</p></div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">会社に入ってから教えてもらえますか</div>
+                            <div class="faq-a"><p>研修や学習の機会がある層は3割弱でした。会社によりますが、待つより先に1回触っておくほうが確実です。</p></div>
+                        </div>
+                    </div>
+
+                    <div class="summary-box">
+                        <h2 class="section-title--summary">まとめ｜まず1回、触ってみる</h2>
+                        <p>生成AIを使ったことがないのは、遅れている状態ではありません。</p>
+                        <ul>
+                            <li>一般社員の半分以上が、まだ使っていない</li>
+                            <li>使わない理由の一番は、使ったことがないこと</li>
+                            <li>会社で教えてもらえる機会は3割弱</li>
+                            <li>就職活動では、もう使われている</li>
+                            <li>使い道は、文章の確認と調べもの</li>
+                            <li>まず1回、触ってみる</li>
+                        </ul>
+                        <p>入口は、小さく開ければ十分です。</p>
+                    </div>
+
+                    <h2>この記事について</h2>
+                    <p>現役のパソコン講師が、公益財団法人産業雇用安定センターの「生成AIに対するホワイトカラー従業員の意識調査」をもとに整理した記事です。調査は2026年10月26〜29日に実施され、事務や営業などの仕事の管理職・一般社員1,500人が対象です。派遣・契約社員・パート・アルバイトの方は含まれていません。個人と企業の利用率は総務省「令和8年版情報通信白書」によるもので、企業の86.4％は従業員10名以上でデジタル化に取り組む企業の管理職以上が答えた数字です。就職・転職活動の数字は、CINCの調査とエン転職ユーザーのアンケート、学情の調査によるものです。詳しくは<a href="https://kyodonewsprwire.jp/release/202612172564" target="_blank" rel="noopener">産業雇用安定センター調査のリリース</a>と<a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r08/html/nd111110.html" target="_blank" rel="noopener">総務省 令和8年版情報通信白書</a>を確かめてください。企業の数字は帝国データバンクの調査によるものです。</p>
+
+                    </div>
+
+                    <div class="article-footer-nav">
+                        <p class="article-footer-nav__text">自己PRの直し方は、こちらで整理しています</p>
+                        <div class="summary-nav">
+                            <a href="column-ai-own-words.html" class="btn-main">自己PRの直し方へ</a>
+                            <a href="hub-ai.html" class="summary-btn">生成AIガイドへ</a>
+                            <a href="./" class="summary-btn">ホームへ戻る</a>
+                        </div>
+                    </div>
+
+
+                </div> <!-- content-body 終了 -->
+            </article> <!-- article 終了 -->
+                    <aside class="sidebar" data-category="ai">
+                <section class="sidebar-box sidebar-profile">
+                    <div class="sidebar-profile__head">
+                        <img class="sidebar-profile__icon" src="img/sidebar-icon.jpg" alt="">
+                        <p class="sidebar-profile__name">ぱそトレ！みい先生</p>
+                    </div>
+                    <p class="sidebar-profile__text">現役パソコン講師。初心者から転職を目指す方まで、タッチタイピング・AI研修・パソコン指導をしています。タイピング個別指導は400名以上。</p>
+                    <nav class="sidebar-profile__sns">
+                        <a href="https://x.com/pasotore_mii" target="_blank" rel="noopener">X</a>
+                        <a href="https://www.instagram.com/miiash1995go/" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.youtube.com/@pasotore_mii" target="_blank" rel="noopener">YouTube</a>
+                        <a href="https://note.com/pasotore" target="_blank" rel="noopener">note</a>
+                    </nav>
+                </section>
+
+                <section class="sidebar-box sidebar-search">
+                    <h2 class="sidebar-box__title">記事を探す</h2>
+                    <input class="sidebar-search__input" id="sidebar-search-input" type="search" placeholder="キーワードで探す" aria-label="記事をキーワードで探す">
+                    <ul class="sidebar-search__results" id="sidebar-search-results"></ul>
+                </section>
+
+                <section class="sidebar-box sidebar-popular">
+                    <h2 class="sidebar-box__title">人気記事</h2>
+                    <a class="sidebar-card" href="column-interview.html">
+                        <span class="sidebar-card__cat">就職・転職</span>
+                        <span class="sidebar-card__title">面接で行われるタイピングテストとは？｜評価基準と本番対策</span>
+                    </a>
+                    <a class="sidebar-card" href="column-vivant-typing.html">
+                        <span class="sidebar-card__cat">現場コラム</span>
+                        <span class="sidebar-card__title">VIVANTのブルーウォーカーは、なぜあんなに速く打てるように見えるのか｜「速く見える打ち方」と本当に速い打ち方</span>
+                    </a>
+                    <a class="sidebar-card" href="column-typing-speed.html">
+                        <span class="sidebar-card__cat">タイピング</span>
+                        <span class="sidebar-card__title">タイピング5分で何文字？｜目安は日本語入力300〜500文字</span>
+                    </a>
+                </section>
+
+                <section class="sidebar-box sidebar-category">
+                    <h2 class="sidebar-box__title">生成AIの記事</h2>
+                    <div id="sidebar-category-list"></div>
+                    <a class="sidebar-category__more" href="hub-ai.html">一覧を見る</a>
+                </section>
+            </aside>
+        </div>
+        </main>
+
+        <footer>
+            <div class="footer-links">
+                <a href="privacy.html">プライバシーポリシー</a>
+                <a href="contact.html">お問い合わせ</a>
+                <a href="about.html">運営者情報</a>
+            </div>
+            <p>&copy; 2026 ぱそトレ！ Produced by miitype - All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <!-- ページトップへ戻るボタン (v19.9.203 統一規格) -->
+    <a href="#" id="back-to-top" class="back-to-top">↑</a>
+    <script src="js/main.js"></script>
+    <script src="js/sidebar.js?v=20261217"></script>
+</body>
+</html>
+
