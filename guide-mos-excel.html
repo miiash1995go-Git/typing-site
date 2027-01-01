@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOS Excel 365（一般）｜出題関数20個の一覧｜ぱそトレ！</title>
+    <meta name="description" content="MOS Excel 365一般レベル（アソシエイト）の出題範囲5つと、関数20個の一覧を整理しました。計算、カウント、条件分け、文字列、結合、生成、並べ替えと一覧を、関数名と役割で結び付けて現役パソコン講師が解説します。">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="MOS Excel 365（一般）｜出題関数20個の一覧｜ぱそトレ！">
+    <meta property="og:description" content="MOS Excel 365一般レベル（アソシエイト）の出題範囲5つと、関数20個の一覧を整理しました。">
+    <meta property="og:url" content="https://miitype.com/guide-mos-excel.html">
+    <meta property="og:image" content="https://miitype.com/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://miitype.com/guide-mos-excel.html">
+    <link rel="icon" href="favicon.ico">
+
+    <!-- 1. アドセンス（審査合格のための最重要武装） -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6634013670088700" crossorigin="anonymous"></script>
+
+    <!-- 2. 管理者除外スクリプト -->
+    <script>
+        if (localStorage.getItem('pasotore_admin') === 'true') {
+            window['ga-disable-G-KWS4RPPBVV'] = true;
+            console.log("【ぱそトレ！管理者モード】GA4計測はオフです。");
+        }
+    </script>
+
+    <!-- 3. Googleアナリティクス（GA4） -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWS4RPPBVV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-KWS4RPPBVV');
+    </script>
+
+    <!-- 4. CSS資産の同期（正典・非要約） -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/portal-shared.css">
+    <link rel="stylesheet" href="css/sidebar.css?v=20261217">
+    <style>
+        /* v19.9.143 タイトル余白の最適化 */
+        body.portal-page article.static-page h1.page-title {
+            margin-top: 40px !important;
+            margin-right: 0px !important;
+            margin-bottom: 15px !important;
+            margin-left: 0px !important;
+        }
+
+    </style>
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "Article", "headline": "MOS Excel 365（一般）｜出題関数20個の一覧", "description": "MOS Excel 365一般レベル（アソシエイト）の出題範囲5つと、関数20個の一覧を整理しました。計算、カウント、条件分け、文字列、結合、生成、並べ替えと一覧を、関数名と役割で結び付けて現役パソコン講師が解説します。", "datePublished": "2027-01-03", "author": {"@type": "Person", "name": "パソコン講師"}, "publisher": {"@type": "Organization", "name": "ぱそトレ！"}, "mainEntityOfPage": "https://miitype.com/guide-mos-excel.html", "image": "https://miitype.com/img/og-image.jpg"}
+    </script>
+</head>
+
+<body class="portal-page sidebar-page">
+<div id="app">
+        <header>
+            <div class="header-inner">
+                <!-- 左：ロゴ（バッジ込み） -->
+                <a href="./" class="header-logo-link">
+                    <img src="img/logo.png" alt="ぱそトレ！" class="header-logo-img">
+                </a>
+
+                <!-- 右：ナビ -->
+                <nav class="header-nav">
+                    <div class="nav-grid">
+                        <!-- 上段3つ -->
+                        <a href="./" class="nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                        <a href="hub-typing.html" class="nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                        <a href="hub-pcskills.html" class="nav-item active"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                        <!-- 下段3つ -->
+                        <a href="hub-ai.html" class="nav-item"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                        <a href="hub-career.html" class="nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                        <a href="hub-column.html" class="nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                    </div>
+
+                    <!-- スマホ用メニューボタン：ハンバーガー ＋ メニューラベル -->
+                    <button class="mobile-menu-trigger" id="mobile-menu-btn">
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="menu-label">メニュー</span>
+                    </button>
+                </nav>
+            </div>
+
+            <!-- スマホ全画面メニュー本体：初期状態はCSSで非表示 -->
+            <div class="mobile-nav-overlay" id="mobile-menu-overlay">
+                <button class="menu-close-btn" id="menu-close-btn">×</button>
+                <div class="mobile-nav-grid">
+                    <a href="./" class="mobile-nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                    <a href="hub-typing.html" class="mobile-nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                    <a href="hub-pcskills.html" class="mobile-nav-item active"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                    <a href="hub-ai.html" class="mobile-nav-item"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                    <a href="hub-career.html" class="mobile-nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                    <a href="hub-column.html" class="mobile-nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                </div>
+            </div>
+        </header>
+
+        <main class="portal-main">
+        <div class="sidebar-layout">
+            <article class="static-page"><nav class="breadcrumb" id="dynamic-breadcrumb"></nav>
+
+                <h1 class="page-title">MOS Excel 365（一般）｜出題関数20個の一覧</h1>
+                <p class="page-subtitle">一般レベル（アソシエイト）、関数だけに絞ります</p>
+
+                <div class="content-body">
+                    <div class="article-body">
+                    <p>MOS Excelで問われるのは、表を作る操作だけではありません。</p>
+                    <p>数字をどう計算させ、どう分けて、どう取り出すか。関数を使う場面が、範囲の中にしっかり入っています。</p>
+                    <br>
+                    <p>関数を覚える理由は、関数名を暗記するためではありません。</p>
+                    <br>
+                    <p><strong><span class="marker-yellow">答えを打つのではなく、Excelに計算させる仕組みを作るためです。</span></strong></p>
+                    <br>
+                    <p>合計、平均、条件分け、文字列の取り出し。やりたいことが決まれば、使う関数は決まります。だから、関数名と役割を結び付けて覚えます。</p>
+                    <p>MOS Excel 365一般レベル（アソシエイト）で見られるのも、その結び付きです。</p>
+                    <p>この記事では、まず公式の出題範囲を全部示します。そのうえで、今回は関数のみに絞って解説します。関数は分野をまたいで出てくるので、ここでは分野で分けず、役割で分けます。</p>
+
+                    <div class="info-note-box">
+                        <p class="note-title">目次</p>
+                        <ul>
+                            <li><a href="#naming">「一般」と「アソシエイト」、呼称がややこしい</a></li>
+                            <li><a href="#scope">出題範囲は5つ</a></li>
+                            <li><a href="#functions">出題関数20個の一覧を、順番に見る</a></li>
+                            <li style="margin-left: 1.5em; line-height: 2;">計算する4つ<br><a href="#sum">SUM</a>　<a href="#average">AVERAGE</a>　<a href="#max">MAX</a>　<a href="#min">MIN</a></li>
+                            <li style="margin-left: 1.5em; line-height: 2;">カウントする3つ<br><a href="#count">COUNT</a>　<a href="#counta">COUNTA</a>　<a href="#countblank">COUNTBLANK</a></li>
+                            <li style="margin-left: 1.5em; line-height: 2;">条件で分ける1つ<br><a href="#if">IF</a></li>
+                            <li style="margin-left: 1.5em; line-height: 2;">文字列を扱う6つ<br><a href="#left">LEFT</a>　<a href="#right">RIGHT</a>　<a href="#mid">MID</a>　<a href="#upper">UPPER</a>　<a href="#lower">LOWER</a>　<a href="#len">LEN</a></li>
+                            <li style="margin-left: 1.5em; line-height: 2;">文字列を結合する2つ<br><a href="#concat">CONCAT</a>　<a href="#textjoin">TEXTJOIN</a></li>
+                            <li style="margin-left: 1.5em; line-height: 2;">数値データを生成する2つ<br><a href="#randbetween">RANDBETWEEN</a>　<a href="#sequence">SEQUENCE</a></li>
+                            <li style="margin-left: 1.5em; line-height: 2;">並べ替えと一覧の2つ<br><a href="#sort">SORT</a>　<a href="#unique">UNIQUE</a></li>
+                            <li><a href="#study">勉強の進め方</a></li>
+                            <li><a href="#classroom">教室で見てきたこと</a></li>
+                            <li><a href="#faq">よくある質問</a></li>
+                        </ul>
+                    </div>
+
+                    <h2 id="naming">「一般」と「アソシエイト」、呼称がややこしい</h2>
+                    <p>最初に、呼称のややこしさを整理しておきます。</p>
+                    <p>ここが分からないまま探すと、公式ページでも、テキストでも迷いやすいところです。</p>
+                    <br>
+                    <ul>
+                        <li style="margin-bottom: 1.2em; line-height: 1.9;"><strong>公式の科目ページ</strong><br>Excel 365（一般）</li>
+                        <li style="margin-bottom: 1.2em; line-height: 1.9;"><strong>公式の出題範囲</strong><br>一般レベル（アソシエイト）</li>
+                        <li style="line-height: 1.9;"><strong>FOMテキストの表紙</strong><br>「一般」とも「アソシエイト」とも書かれていません。一般レベル用は「MOS Excel 365対策テキスト＆問題集」で、上級用だけ表紙に「Expert」が入ります。</li>
+                    </ul>
+                    <br>
+                    <p><strong>この記事では、一般レベルを主にして、アソシエイトは同じレベルの呼び方として添えます。</strong></p>
+                    <br>
+                    <p>もう1つ、アソシエイトには称号の意味もあります。</p>
+                    <p>一般レベル4科目のうち3科目に合格すると、MOS Associateの認定が付きます。Excelの一般レベル1科目だけでは、称号までは付きません。</p>
+                    <br>
+                    <p>受ける科目を探すときは「Excel 365（一般）」。</p>
+                    <p>レベルの呼び方としては「一般レベル（アソシエイト）」。</p>
+                    <p>この2つを、同じものとして見てください。</p>
+
+                    <h2 id="scope">出題範囲は5つ</h2>
+                    <p>この記事で扱うのは、その一般レベルです。</p>
+                    <p>公式の出題範囲は、大きく5つに分かれています。</p>
+                    <ul>
+                        <li style="margin-bottom: 1.2em; line-height: 1.9;"><strong>ワークシートやブックの管理</strong><br>データのインポート、検索、名前付きの場所への移動、ページ設定、ヘッダーとフッター、行や列の固定、印刷範囲、別の形式での保存、コメントとメモ。</li>
+                        <li style="margin-bottom: 1.2em; line-height: 1.9;"><strong>セルやセル範囲のデータの管理</strong><br>形式を選択して貼り付け、オートフィル、行や列・セルの挿入と削除、セルの書式、名前付き範囲、スパークライン、条件付き書式。</li>
+                        <li style="margin-bottom: 1.2em; line-height: 1.9;"><strong>テーブルとテーブルのデータの管理</strong><br>テーブルの作成とスタイル、行や列の追加と削除、集計行、フィルター、複数の列での並べ替え。</li>
+                        <li style="margin-bottom: 1.2em; line-height: 1.9;"><strong>数式や関数を使用した演算の実行</strong><br>相対参照・絶対参照・複合参照、構造化参照、計算と条件分岐の関数、文字列の関数。</li>
+                        <li style="line-height: 1.9;"><strong>グラフの管理</strong><br>グラフとグラフシートの作成、データ範囲の追加、行と列の切り替え、グラフの要素、レイアウトとスタイル、代替テキスト。</li>
+                    </ul>
+                    <br>
+                    <p>公式には、出題範囲はこれらを含みますが、限定されるものではありません、と書かれています。範囲表に名前がない操作が、絶対に出ないという意味ではありません。</p>
+                    <p>例えばデータの入力規則は、この一覧には名前が見当たりません。条件付き書式は「データを視覚的にまとめる」の中に明記されています。</p>
+                    <p>5つの並びを見ると、流れが見えてきます。ブックを整え、セルにデータを入れ、テーブルでまとめ、数式で計算し、グラフで見せる。</p>
+                    <p><strong>入れる、まとめる、計算する、見せる。</strong></p>
+                    <br>
+                    <p>仕事の表作りと、同じ順番です。</p>
+                    <p>ワークシートやブックの管理も、仕事でそのまま使う操作が並んでいます。行や列を固定すれば、大きな表でも見出しを見失いません。印刷範囲とヘッダー・フッターを決めておけば、紙に出したときに崩れにくくなります。</p>
+                    <p>グラフの代替テキストは、画像が見えない環境でも内容が伝わるようにする説明です。相手に渡す資料では、こういう配慮も含めて整える力が見られます。</p>
+                    <p>範囲の細かい確認は、<a href="https://mos.odyssey-com.co.jp/outline/excel365.pdf" target="_blank" rel="noopener">MOS公式の出題範囲</a>でできます。受験の前に、公式の最新版を一度開いておくと安心です。</p>
+
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-magnifier.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 id="functions">出題関数20個の一覧を、順番に見る</h2>
+                    <p>公式の範囲表に名前が明記されている関数20個を、一覧として理解しやすい手順で見ていきます。計算する、カウントする、条件で分ける、文字列を扱う。その流れで進めます。</p>
+                    <p>名前だけを覚えるのではなく、<span class="marker-yellow">何を入れたら、何が返ってくるか</span>を一言で言える形にします。</p>
+                    <br>
+                    <p><strong><span class="marker-yellow">関数名と役割が結び付いているか。</span></strong></p>
+                    <br>
+                    <p>そこが、数式の分かれ目です。</p>
+
+                    <br>
+                    <h3>計算する4つ</h3>
+                    <br>
+                    <div id="sum" style="border: 2px solid #2563eb; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #2563eb;"><strong>SUM</strong></p>
+                        <p style="margin: 0;"><strong>範囲の合計を出す</strong></p>
+                    </div>
+                    <p>売上や点数の合計を、Excelへ計算させます。元の数字が変われば、合計も自動で変わります。</p>
+                    <br>
+                    <div id="average" style="border: 2px solid #2563eb; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #2563eb;"><strong>AVERAGE</strong></p>
+                        <p style="margin: 0;"><strong>範囲の平均を出す</strong></p>
+                    </div>
+                    <p>平均を出す関数です。合計を件数で割る計算を、1つの関数で任せられます。</p>
+                    <br>
+                    <div id="max" style="border: 2px solid #2563eb; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #2563eb;"><strong>MAX</strong></p>
+                        <p style="margin: 0;"><strong>範囲の中で一番大きい値を出す</strong></p>
+                    </div>
+                    <p>一番大きい値を見つけます。最高点や最大の売上を探すときに使います。</p>
+                    <br>
+                    <div id="min" style="border: 2px solid #2563eb; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #2563eb;"><strong>MIN</strong></p>
+                        <p style="margin: 0;"><strong>範囲の中で一番小さい値を出す</strong></p>
+                    </div>
+                    <p>一番小さい値を見つけます。MAXと対にして覚えると、役割が分かれます。</p>
+                    <br>
+                    <p><strong><span class="marker-yellow">計算する関数は、答えを打たずにExcelへ任せるためのものです。</span></strong></p>
+                    <br>
+
+                    <br>
+                    <h3>カウントする3つ</h3>
+                    <br>
+                    <div id="count" style="border: 2px solid #0e7490; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #0e7490;"><strong>COUNT</strong></p>
+                        <p style="margin: 0;"><strong>数値の入ったセルを数える</strong></p>
+                    </div>
+
+                    <br>
+                    <div id="counta" style="border: 2px solid #0e7490; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #0e7490;"><strong>COUNTA</strong></p>
+                        <p style="margin: 0;"><strong>空白でないセルを数える</strong></p>
+                    </div>
+
+                    <br>
+                    <div id="countblank" style="border: 2px solid #0e7490; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #0e7490;"><strong>COUNTBLANK</strong></p>
+                        <p style="margin: 0;"><strong>空白のセルを数える</strong></p>
+                    </div>
+                    <p>この3つは、似ていて混ざりやすいところです。</p>
+                    <p>違いは、<strong>数値のみを数えるか、文字列も含めて数えるか</strong>です。ここが曖昧なまま進む方が、教室でも少なくありません。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-mos-excel-count-counta.jpg" alt="同じ範囲でもCOUNTは数値のみで2、COUNTAは文字列も含めて4、COUNTBLANKは空白で1になる実例の図">
+                        <p class="small-text">▲ 同じ範囲でも、数える相手で答えが変わります</p>
+                    </div>
+                    <br>
+                    <p><strong><span class="marker-yellow">数える相手が違う、と押さえると分かれます。</span></strong></p>
+                    <br>
+
+                    <br>
+                    <h3>条件で分ける1つ</h3>
+                    <br>
+                    <div id="if" style="border: 2px solid #b45309; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #b45309;"><strong>IF</strong></p>
+                        <p style="margin: 0;"><strong>条件に合うときと合わないときで、返す値を分ける</strong></p>
+                    </div>
+                    <p>例えば80点以上なら「合格」と表示し、そうでない場合は空白にします。真の場合は「合格」、そうでない場合は空白、という分け方です。</p>
+                    <p>Excelでは、空白を「""」（ダブルクォーテーション2つ）で表記します。式の中では、真の場合の「"合格"」と並べて、偽の場合に「""」と書きます。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-mos-excel-if.jpg" alt="点数85、72、58、90に対して、80点以上は合格と表示し、そうでない場合は空白になるIF関数の図">
+                        <p class="small-text">▲ IFは、真の場合は「合格」、そうでない場合は空白です</p>
+                    </div>
+                    <br>
+                    <p><strong>実務では、申し込み期限を過ぎたものだけ「受付終了」と出す使い方もあります。</strong></p>
+                    <p>最終期限日を1つのセルに置き、ドルマークで絶対参照して比べます。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-mos-excel-if-jitsumu.jpg" alt="申し込み期限を過ぎたものだけ受付終了と表示するIF関数の実務使用例の図">
+                        <p class="small-text">▲ IFで、期限を過ぎたものだけ表示します</p>
+                    </div>
+                    <p>式は、まず1つのセルで作ります。そのあと、オートフィルで下へ引っ張ります。</p>
+                    <p>ドルマークで絶対参照を使うことで、式を下へコピーしても、比べる相手の最終期限日がずれません。<span class="marker-yellow">実際の実務でもある形です。</span></p>
+                    <p>IFに条件を重ねる使い方は、この一般レベルの出題範囲ではありませんが、仕事では出番があります。発展として、<a href="guide-excel-function-nest.html">関数の組み合わせ（ネスト）の記事</a>にまとめています。</p>
+
+                    <br>
+                    <h3>文字列を扱う6つ</h3>
+                    <br>
+                    <div id="left" style="border: 2px solid #15803d; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #15803d;"><strong>LEFT</strong></p>
+                        <p style="margin: 0;"><strong>文字列の左から、指定した文字数を取り出す</strong></p>
+                    </div>
+
+                    <br>
+                    <div id="right" style="border: 2px solid #15803d; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #15803d;"><strong>RIGHT</strong></p>
+                        <p style="margin: 0;"><strong>文字列の右から、指定した文字数を取り出す</strong></p>
+                    </div>
+
+                    <br>
+                    <div id="mid" style="border: 2px solid #15803d; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #15803d;"><strong>MID</strong></p>
+                        <p style="margin: 0;"><strong>文字列の途中から、指定した位置と文字数で取り出す</strong></p>
+                    </div>
+                    <p>LEFT、RIGHT、MIDは、文字列のどこから取るかの違いです。先頭から取るか、末尾から取るか、途中から取るか。</p>
+                    <p>指示の文面では、LEFTは<strong>「先頭から」</strong>、RIGHTは<strong>「末尾から」</strong>と書かれることがあります。その言葉を見たら、使う関数はこの2つだと結び付けておくと迷いません。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-mos-excel-left-mid-right.jpg" alt="元の文字列あいうえおかきくから、LEFTは左から3文字のあいう、MIDは4文字目から2文字のえお、RIGHTは右から3文字のかきくを取り出す図">
+                        <p class="small-text">▲ LEFT・MID・RIGHTは、取る場所の違いです</p>
+                    </div>
+                    <br>
+                    <div id="upper" style="border: 2px solid #15803d; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #15803d;"><strong>UPPER</strong></p>
+                        <p style="margin: 0;"><strong>英字を大文字に変える</strong></p>
+                    </div>
+
+                    <br>
+                    <div id="lower" style="border: 2px solid #15803d; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #15803d;"><strong>LOWER</strong></p>
+                        <p style="margin: 0;"><strong>英字を小文字に変える</strong></p>
+                    </div>
+
+                    <br>
+                    <div id="len" style="border: 2px solid #15803d; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #15803d;"><strong>LEN</strong></p>
+                        <p style="margin: 0;"><strong>文字列の文字数を調べる</strong></p>
+                    </div>
+                    <p>UPPERとLOWERは英字の形を変える2つで、LENは文字数を調べる1つです。同じ文字列でも、返すものが違います。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-mos-excel-upper-lower-len.jpg" alt="元の文字列Pasotoreを、UPPERは大文字のPASOTORE、LOWERは小文字のpasotoreに変え、LENは文字数の8を返す図">
+                        <p class="small-text">▲ UPPER・LOWERは形を変え、LENは長さを調べます</p>
+                    </div>
+                    <br>
+                    <p><strong>実務では、関数を重ねるネストも使います。</strong>この一般レベルではほぼ出てきませんが、仕事の表では出番があります。</p>
+                    <p>例えばLEFTとLENを組み合わせると、ファイル名から拡張子を除いて名前だけ取り出せます。「-5」は「.xlsx」の文字数で、拡張子が「.pdf」なら「-4」です。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-mos-excel-left-len-jitsumu.jpg" alt="LEFTとLENを組み合わせてファイル名から拡張子を除く実務使用例の図">
+                        <p class="small-text">▲ 関数を重ねて（ネスト）、必要な形にします</p>
+                    </div>
+                    <br>
+                    <h3>文字列を結合する2つ</h3>
+                    <br>
+                    <div id="concat" style="border: 2px solid #7c3aed; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #7c3aed;"><strong>CONCAT</strong></p>
+                        <p style="margin: 0;"><strong>複数の文字列や範囲をつなげる</strong></p>
+                    </div>
+
+                    <br>
+                    <div id="textjoin" style="border: 2px solid #7c3aed; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #7c3aed;"><strong>TEXTJOIN</strong></p>
+                        <p style="margin: 0;"><strong>区切り文字を入れて、複数の文字列をつなげる</strong></p>
+                    </div>
+                    <p>結合する2つの違いは1つです。<strong>CONCATはそのままつなげ、TEXTJOINは区切り文字を入れてつなげます。</strong></p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-mos-excel-concat-textjoin.jpg" alt="電話番号の部分090、1234、5678のセルを、CONCATはそのままつなげて09012345678、TEXTJOINは区切り文字「-」を入れて090-1234-5678にする図">
+                        <p class="small-text">▲ CONCAT・TEXTJOINは、区切りを入れるかどうかの違いです</p>
+                    </div>
+                    <br>
+                    <h3>数値データを生成する2つ</h3>
+                    <br>
+                    <div id="randbetween" style="border: 2px solid #be123c; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #be123c;"><strong>RANDBETWEEN</strong></p>
+                        <p style="margin: 0;"><strong>指定された範囲内の整数の乱数を返す</strong></p>
+                    </div>
+                    <p>範囲内の整数を、<strong>1つだけ</strong>返します。たくさん並べるのではなく、1つだけ出すところがポイントです。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-mos-excel-randbetween.jpg" alt="最小値のセルB3と最大値のセルB4を使って、範囲内の整数の乱数を1つ返すRANDBETWEEN関数の図">
+                        <p class="small-text">▲ RANDBETWEENは乱数を1つ返します</p>
+                    </div>
+                    <br>
+                    <p><strong>実務では、決められた範囲内から抽選で1つ出すときに使います。</strong></p>
+                    <p>出た数値はExcel内で行動を起こすごとに変化してしまうので、出た結果は値として貼り付けて残します。ホームタブの貼り付けグループから「値」を選ぶと、数値は変動しなくなります。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-mos-excel-randbetween-jitsumu.jpg" alt="決められた範囲内から抽選で当選番号を1つ出し、値として貼り付けて確定するRANDBETWEEN関数の実務使用例の図">
+                        <p class="small-text">▲ RANDBETWEENは、範囲内から1つだけ出します</p>
+                    </div>
+                    <br>
+                    <div id="sequence" style="border: 2px solid #be123c; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #be123c;"><strong>SEQUENCE</strong></p>
+                        <p style="margin: 0;"><strong>連続した数値の一覧を作成する</strong></p>
+                    </div>
+                    <p>行の数、列の数、開始する数、増える数を指定して、連続した数値の一覧を作ります。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-mos-excel-sequence.jpg" alt="行の数5、列の数2、開始する数10、増える数4で10から46までの一覧を作成するSEQUENCE関数の図">
+                        <p class="small-text">▲ SEQUENCEは連続した数値を並べます</p>
+                    </div>
+                    <br>
+                    <p><strong>実務では、時刻の一覧を作るときにも使えます。</strong>10:00から15分ごとに並べる形です。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-mos-excel-sequence-jitsumu.jpg" alt="10:00から15分ごとの時刻を自動で作るSEQUENCE関数の実務使用例の図">
+                        <p class="small-text">▲ SEQUENCEで、時刻の一覧を自動で作れます</p>
+                    </div>
+                    <p>時刻を表す場合は、「"10:00"」のように「""」（ダブルクォーテーション）で囲みます。囲まないと、時刻ではなく計算式として読まれてしまいます。</p>
+                    <p>増える数が1ではなく0.25なのは、<strong>15分が1時間の4分の1</strong>だからです。1時間増やすなら1、15分増やすなら0.25と書きます。</p>
+                    <p>最後に「/24」するのは、Excelが時刻を1日を1とした数で持っているからです。1日は24時間なので、時間の数を24で割って、時刻の形に直します。</p>
+
+                    <br>
+                    <h3>並べ替えと一覧の2つ</h3>
+                    <br>
+                    <div id="sort" style="border: 2px solid #0369a1; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #0369a1;"><strong>SORT</strong></p>
+                        <p style="margin: 0;"><strong>並べ替える</strong></p>
+                    </div>
+                    <p>並べ替えるだけなら、フィルター機能でもできます。違いは、<strong>元の表をどうするか</strong>です。</p>
+                    <p>フィルターで並べ替えると、元の表そのものの並びが変わります。SORTは、元の表はそのまま残して、並べ替えた結果を別の場所に出します。元の点数が変われば、結果の並びも自動で変わります。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-mos-excel-sort.jpg" alt="元の表を2列目の点数で降順に並べ替え、鈴木90、田中85、佐藤72の順になるSORT関数の図">
+                        <p class="small-text">▲ SORTは、何列目で昇順か降順かを指定します</p>
+                    </div>
+                    <br>
+                    <p><strong>入力する表と、見るための表を分けたいときに使う関数です。</strong></p>
+                    <p>例えば、入力は日付順のまま残し、売上の高い順の一覧だけを横に出す、という使い方ができます。</p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-mos-excel-sort-jitsumu.jpg" alt="入力の表を残して売上の高い順に出すSORT関数の実務使用例の図">
+                        <p class="small-text">▲ SORTで、入力と見るための表を分けます</p>
+                    </div>
+                    <br>
+                    <div id="unique" style="border: 2px solid #0369a1; border-radius: 14px; padding: 0.9em 1.1em; margin: 2em 0 1.2em; background: #ffffff;">
+                        <p style="margin: 0 0 0.35em; font-size: 1.2em; color: #0369a1;"><strong>UNIQUE</strong></p>
+                        <p style="margin: 0;"><strong>範囲内の一意の値（重複しない値）を取り出す</strong></p>
+                    </div>
+                    <p>重複の削除は、元の表から重なった行を消してしまいます。UNIQUEは元の表をそのまま残して、一覧だけを別の場所に取り出します。元の表に新しい部署が増えれば、一覧も自動で増えます。</p>
+                    <p>実際には、範囲を選ぶだけで使うことが多く、引数は省略できます。<strong>ただの一覧表を抜き出したいときに使う関数です。</strong></p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-mos-excel-unique.jpg" alt="元の表の部署から重複を除いて営業部と総務部の一覧を取り出すUNIQUE関数の図">
+                        <p class="small-text">▲ UNIQUEは、元の表を残して一覧だけを取り出します</p>
+                    </div>
+                    <br>
+                    <p><strong>部署を自分で数えなくても、部署リストがすぐ作れます。</strong></p>
+                    <div class="article-image article-image--full">
+                        <img src="img/Excel/guide-mos-excel-unique-jitsumu.jpg" alt="部署を数えなくても部署リストが作れるUNIQUE関数の実務使用例の図">
+                        <p class="small-text">▲ UNIQUEで、部署リストをすぐ作れます</p>
+                    </div>
+                    <br>
+                    <p>結果が広がる先のセルに何か入っていると、「#スピル!」と出て結果が出ません。広がる場所を空けておくのがコツです。</p>
+                    <p>注意点が1つあります。Excel 2019の範囲表では、名前のある関数は16個でした。</p>
+                    <p>365で増えたのは、次の4つです。</p>
+                    <ul>
+                        <li style="margin-bottom: 0.8em; line-height: 1.9;"><strong>SORT</strong></li>
+                        <li style="margin-bottom: 0.8em; line-height: 1.9;"><strong>UNIQUE</strong></li>
+                        <li style="margin-bottom: 0.8em; line-height: 1.9;"><strong>SEQUENCE</strong></li>
+                        <li style="margin-bottom: 1.2em; line-height: 1.9;"><strong>RANDBETWEEN</strong></li>
+                    </ul>
+                    <p>このうちSORT、UNIQUE、SEQUENCEの3つは、1つのセルに入れた式の結果が下や右のセルへあふれて並ぶ、<span class="marker-yellow">スピル</span>を使う関数です。</p>
+                    <p>古いテキストや2019向けの教材で勉強すると、この4つが抜けたままになります。</p>
+                    <p>手元の教材が365対応かどうか、最初に確かめてください。</p>
+                    <p>もう1つ大事なのは、練習する環境です。</p>
+                    <p>これまでExcel 2019を使ってきた方は、SORT、UNIQUE、SEQUENCEの3つを自分のパソコンで練習できません。</p>
+                    <br>
+                    <p><strong><span class="marker-yellow">2019で入力しても、エラーになって結果が出ない。</span></strong></p>
+                    <br>
+                    <p>365の試験を受けるなら、練習の段階でMicrosoft 365かExcel 2021以降の環境が要ります。</p>
+                    <p>自宅のExcelが2019以前のままなら、新しい関数は自宅では練習できません。</p>
+                    <p>その場合は、パソコンスクールや通信講座の環境で触る形も含めて、勉強を始める前に、どこで練習できるかを確かめておくところです。</p>
+
+
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-mouse.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 id="study">勉強の進め方</h2>
+                    <p>関数の勉強は、分類ごとに固めるのが進めやすいです。</p>
+                    <p>全部を一度に覚えようとせず、まとまりごとに見ていきます。</p>
+                    <br>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">
+                        <strong>1．計算する4つと、カウントする3つ</strong><br>
+                        <span style="display: block; margin-left: 1.5em;">SUM、AVERAGE、MAX、MINの4つは、基礎で触ってきた関数です。COUNT、COUNTA、COUNTBLANKの3つは、数える相手の違いを押さえます。まずはこの7つから始めます。</span>
+                    </p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">
+                        <strong>2．条件で分ける1つと、文字列を扱う6つ</strong><br>
+                        <span style="display: block; margin-left: 1.5em;">IFは条件で分ける1つです。LEFT、RIGHT、MID、UPPER、LOWER、LENの6つは、文字列を取り出す、形を変える、長さを調べる、という役割で分けます。</span>
+                    </p>
+                    <p style="margin-left: 1.5em; margin-bottom: 2em;">
+                        <strong>3．結合する2つ、数値データを生成する2つ、並べ替えと一覧の2つ</strong><br>
+                        <span style="display: block; margin-left: 1.5em;">CONCATとTEXTJOINは結合する2つです。RANDBETWEENとSEQUENCEは数値データを生成する2つ、SORTとUNIQUEは並べ替えと一覧の2つです。新しい関数は、練習できる環境を先に確かめてから触ります。</span>
+                    </p>
+                    <br>
+                    <div class="article-image article-image--w60">
+                        <img src="img/Excel/guide-mos-excel-functions-map.jpg" alt="MOS Excel 365一般レベル（アソシエイト）の出題関数を、計算する4つ、カウントする3つ、条件で分ける1つ、文字列を扱う6つ、結合する2つ、数値データを生成する2つ、並べ替えと一覧の2つに分けた図">
+                        <p class="small-text">▲ 分類ごとに見ると、覚える量が分かれて見えます（クリックで拡大）</p>
+                    </div>
+                    <br>
+                    <p>勉強の形は、テキストでの独学だけではありません。</p>
+                    <p>通信講座やパソコンスクールには、つまずいた場所をその場で聞ける良さがあります。参照のずれのような、答えを見ても理由が分からないところは、人に聞くと早く進みます。</p>
+                    <p>独学は、自分のペースで進められる良さがあります。どちらが合うかは、止まったときにどうするかで選ぶとよいと思います。</p>
+                    <br>
+                    <p>入力が苦手で受験をためらう方もいます。</p>
+                    <p>試験では、コピー＆ペーストで文字入力を簡単に行える機能があります。打つ速さだけで決まる試験ではないので、入力に自信がなくても受けやすい面があります。</p>
+                    <p>もちろん、基本の入力に慣れているほうが楽です。ただ、速さが理由で諦める必要はない、ということです。</p>
+                    <br>
+                    <p>WordとExcel、どちらから取るか迷ったら、私はWordからをおすすめしています。</p>
+                    <p>文書作成はどの仕事でも出てきて、履歴書作りと文章入力にもつながるからです。Word側の範囲は、<a href="guide-mos-word.html">MOS Word 365の記事</a>にまとめています。</p>
+                    <p>テキストは、出題範囲に沿った解説と模擬試験プログラムが付いたものが進めやすいと思います。定番は、FOM出版の「よくわかるマスター」シリーズです。</p>
+                    <br>
+                    <p>ここで1つ注意です。</p>
+                    <br>
+                    <p><strong>FOMの表紙には「一般」とも「アソシエイト」とも書かれていません。</strong></p>
+                    <br>
+                    <p>「MOS Excel 365対策テキスト＆問題集」が一般レベル用です。上級用は、表紙に「Expert」と入った「MOS Excel 365 Expert 対策テキスト＆問題集」です。買う前に、表紙にExpertが入っていないか確かめてください。</p>
+                    <a href="https://yahoo.jp/sot6b-M" target="_blank" rel="sponsored noopener" style="display: flex; gap: 16px; align-items: center; border: 1px solid #ddd; border-radius: 10px; padding: 14px; margin: 0 0 12px; text-decoration: none; color: inherit; background: #fff;">
+                            <img src="img/Career/guide-mos-associate-text-excel.jpg" alt="よくわかるマスター MOS Excel 365対策テキスト＆問題集の表紙" style="width: 80px; height: auto; flex-shrink: 0;">
+                            <span>
+                                <span style="display: block; font-weight: 800; line-height: 1.5;">よくわかるマスター<br>MOS Excel 365対策テキスト＆問題集</span>
+                                <span style="display: block; margin-top: 6px; font-size: 0.9em; color: #555;">FOM出版　2,310円（税込）</span>
+                                <span style="display: inline-block; margin-top: 8px; padding: 6px 14px; border-radius: 20px; background: #ff0033; color: #fff; font-size: 0.85em; font-weight: 700;">Yahoo!ショッピングで見る</span>
+                            </span>
+                        </a>
+                    <p style="font-size: 0.85em; color: #666;">価格は確認時点のものです。※PR</p>
+                    <p>MOS全体の意味や学習方法は、<a href="guide-mos-associate.html">MOSを取るとどう役立つか</a>の記事にまとめています。</p>
+
+                    <p style="text-align: center; margin: 2em 0 1em;"><img src="img/Common/accent-plant.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 id="classroom">教室で見てきたこと</h2>
+                    <p>MOS Excelの一般レベルで諦め始める方は、関数を覚える段階で出てきます。</p>
+                    <p>出題関数を見て、多いと感じてしまうのです。</p>
+                    <br>
+                    <p>ただ、Excelの基礎から学んでいる方は、ここにたどり着くまでに、すでに6つ、7つくらいは覚えて使っているケースが多いです。</p>
+                    <p>SUM、AVERAGE、MAX、MIN、COUNT、COUNTA。基礎の表作りで触ってきた関数が、そのまま土台になります。</p>
+                    <br>
+                    <p><strong><span class="marker-yellow">全部を新しく覚えるのではなく、使ってきたものに足していく形です。</span></strong></p>
+                    <br>
+<br>
+                    <h3>手が止まりやすい場所</h3>
+                    <p>手が止まりやすい場所は、いくつかあります。</p>
+                    <p>結合では、指示の文面に「区切って」という言葉があったら、TEXTJOINを疑うと判断しやすくなります。カウントでは、選ぶ範囲内に文字列が含まれていたら、COUNTAになります。範囲の中身を見てから選ぶ、という順番です。</p>
+                    <br>
+                    <h3>関数の出し方を決めておく</h3>
+                    <p>関数の出し方は、<strong>fxボタンから行く</strong>と決めておくと、入口が1つに絞れます。数式タブから分類名まで覚えていなくても、関数の頭文字のアルファベットだけ記憶に残しておけば、候補から選べます。</p>
+                    <p>頭文字は覚える材料になりやすいので、そこだけでも覚えるようにすると、関数がだんだん怖くなくなる方が多かったです。</p>
+                    <br>
+                    <h3>答えだけ見て進まない</h3>
+                    <p>関数の式を作ったら、元の数字を1つ変えてみてください。</p>
+                    <p>結果が思ったとおりに変われば、その関数は役割どおりに働いています。</p>
+                    <br>
+                    <p><span class="marker-yellow">計算は任せる、確認は自分でする。</span></p>
+                    <br>
+                    <p>今回は関数だけに絞りましたが、MOS Excel一般レベルの範囲はそれだけではありません。関数名と役割が結び付けば、残りの分野も同じように見ていけます。</p>
+
+                    <h2 id="faq">よくある質問</h2>
+                    <div class="faq-box">
+                        <div class="faq-list-item">
+                            <div class="faq-q">履歴書には、どう書けばいいですか</div>
+                            <div class="faq-a"><p>Excelの一般レベル1科目なら、「Microsoft Office Specialist Excel 365（一般）合格」と書く形が分かりやすいです。一般レベルを3科目取って認定が付いたら、「MOS Associate認定」と書けます。1科目の合格と、称号の認定は分けて書いてください。</p></div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">MOS Excelの一般レベルは、難しいですか</div>
+                            <div class="faq-a"><p>関数を覚える段階で、手が止まりやすくなります。ただ、Excelの基礎から学んでいる方は、SUM、AVERAGE、MAX、MIN、COUNT、COUNTAなど、すでに6つ、7つくらい使っていることが多いです。全部を新しく覚える形ではありません。365で増えた関数は、練習できる環境を先に確かめてください。</p></div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">自宅のExcelが古いままですが、勉強を始められますか</div>
+                            <div class="faq-a"><p>始められます。ただ、SORT、UNIQUE、SEQUENCEは2019以前では練習できません。勉強を始める前に、自宅で練習できる範囲と、スクールや通信講座の環境で触る範囲を分けておくと安心です。</p></div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">関数名は覚えたのに、式が作れません</div>
+                            <div class="faq-a"><p>名前と役割が結び付いていない形です。やりたいことを先に言葉にして、合計ならSUM、平均ならAVERAGE、条件分けならIF、と当てはめてみてください。関数名から入るより、やりたいことから入るほうが作れます。</p></div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">テキストは、古いものを使ってもいいですか</div>
+                            <div class="faq-a"><p>365対応かどうかを最初に確かめてください。2019向けの教材だと、365で増えた関数が抜けたままになります。手元の教材が古い場合は、公式の出題範囲と見比べて、足りない関数を補う形にします。</p></div>
+                        </div>
+                    </div>
+
+                    <div class="summary-box">
+                        <h2 class="section-title--summary">まとめ｜関数名と役割を結び付ける</h2>
+                        <p>今回は、出題範囲の中から関数だけに絞りました。</p>
+                        <ul>
+                            <li>出題範囲は5つ</li>
+                            <li>関数名と役割を結び付ける</li>
+                            <li>基礎で使ってきた6つが土台になる</li>
+                            <li>練習できる環境を先に確かめる</li>
+                            <li>計算は任せる、確認は自分でする</li>
+                        </ul>
+                        <p>関数名を暗記するのではなく、やりたいことと役割を結び付ける。そこが中心です。</p>
+                    </div>
+
+                    <h2>この記事について</h2>
+                    <p>現役のパソコン講師が、MOS Excel 365一般レベル（アソシエイト）の出題範囲を示し、今回は関数20個だけに絞って整理した記事です。</p>
+                    <p>出題範囲の5分野と関数20個は、<a href="https://mos.odyssey-com.co.jp/outline/excel365.pdf" target="_blank" rel="noopener">MOS公式の出題範囲（Excel 365）</a>で確認しました。公式には、範囲はこれらを含みますが限定されるものではない、と書かれています。</p>
+                    <p>範囲は変わることがあるため、受験の前に公式の最新版を確かめてください。</p>
+
+                    </div>
+                    <div class="article-footer-nav">
+                        <p class="article-footer-nav__text">Word側の出題範囲は、こちらで整理しています</p>
+                        <div class="summary-nav">
+                            <a href="guide-mos-word.html" class="btn-main">MOS Wordへ</a>
+                            <a href="hub-pcskills.html" class="summary-btn">PCスキルガイドへ</a>
+                            <a href="./" class="summary-btn">ホームへ戻る</a>
+                        </div>
+                    </div>
+
+
+                </div> <!-- content-body 終了 -->
+            </article> <!-- article 終了 -->
+                    <aside class="sidebar" data-category="pcskills">
+                <section class="sidebar-box sidebar-profile">
+                    <div class="sidebar-profile__head">
+                        <img class="sidebar-profile__icon" src="img/sidebar-icon.jpg" alt="">
+                        <p class="sidebar-profile__name">ぱそトレ！みい先生</p>
+                    </div>
+                    <p class="sidebar-profile__text">現役パソコン講師。初心者から転職を目指す方まで、タッチタイピング・AI研修・パソコン指導をしています。タイピング個別指導は400名以上。</p>
+                    <nav class="sidebar-profile__sns">
+                        <a href="https://x.com/pasotore_mii" target="_blank" rel="noopener">X</a>
+                        <a href="https://www.instagram.com/miiash1995go/" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.youtube.com/@pasotore_mii" target="_blank" rel="noopener">YouTube</a>
+                        <a href="https://note.com/pasotore" target="_blank" rel="noopener">note</a>
+                    </nav>
+                </section>
+
+                <section class="sidebar-box sidebar-search">
+                    <h2 class="sidebar-box__title">記事を探す</h2>
+                    <input class="sidebar-search__input" id="sidebar-search-input" type="search" placeholder="キーワードで探す" aria-label="記事をキーワードで探す">
+                    <ul class="sidebar-search__results" id="sidebar-search-results"></ul>
+                </section>
+
+                <section class="sidebar-box sidebar-popular">
+                    <h2 class="sidebar-box__title">人気記事</h2>
+                    <a class="sidebar-card" href="column-interview.html">
+                        <span class="sidebar-card__cat">就職・転職</span>
+                        <span class="sidebar-card__title">面接で行われるタイピングテストとは？｜評価基準と本番対策</span>
+                    </a>
+                    <a class="sidebar-card" href="column-vivant-typing.html">
+                        <span class="sidebar-card__cat">現場コラム</span>
+                        <span class="sidebar-card__title">VIVANTのブルーウォーカーは、なぜあんなに速く打てるように見えるのか｜「速く見える打ち方」と本当に速い打ち方</span>
+                    </a>
+                    <a class="sidebar-card" href="column-typing-speed.html">
+                        <span class="sidebar-card__cat">タイピング</span>
+                        <span class="sidebar-card__title">タイピング5分で何文字？｜目安は日本語入力300〜500文字</span>
+                    </a>
+                </section>
+
+                <section class="sidebar-box sidebar-category">
+                    <h2 class="sidebar-box__title">PCスキルの記事</h2>
+                    <div id="sidebar-category-list"></div>
+                    <a class="sidebar-category__more" href="hub-pcskills.html">一覧を見る</a>
+                </section>
+            </aside>
+        </div>
+        </main>
+
+        <footer>
+            <div class="footer-links">
+                <a href="privacy.html">プライバシーポリシー</a>
+                <a href="contact.html">お問い合わせ</a>
+                <a href="about.html">運営者情報</a>
+            </div>
+            <p>&copy; 2026 ぱそトレ！ Produced by miitype - All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <!-- ページトップへ戻るボタン (v19.9.203 統一規格) -->
+    <a href="#" id="back-to-top" class="back-to-top">↑</a>
+    <script src="js/main.js"></script>
+    <script src="js/sidebar.js?v=20261217"></script>
+</body>
+</html>
+
