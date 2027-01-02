@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOS Excel 365（一般）｜出題範囲と理解しにくい操作｜ぱそトレ！</title>
+    <meta name="description" content="MOS Excel 365一般（アソシエイト）の出題範囲は5つです。各分野で理解しにくい操作、データのインポート、ウィンドウ枠の固定、テーブルの見分け方、スパークライン、グラフの範囲選択を現役パソコン講師が解説します。関数は別の記事に分けています。">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="MOS Excel 365（一般）｜出題範囲と理解しにくい操作｜ぱそトレ！">
+    <meta property="og:description" content="MOS Excel 365一般（アソシエイト）の出題範囲は5つです。各分野で理解しにくい操作、データのインポート、ウィンドウ枠の固定、テーブルの見分け方、スパークライン、グラフの範囲選択を現役パソコン講師が解説します。関数は別の記事に分けています。">
+    <meta property="og:url" content="https://miitype.com/guide-mos-excel-scope.html">
+    <meta property="og:image" content="https://miitype.com/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://miitype.com/guide-mos-excel-scope.html">
+    <link rel="icon" href="favicon.ico">
+
+    <!-- 1. アドセンス（審査合格のための最重要武装） -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6634013670088700" crossorigin="anonymous"></script>
+
+    <!-- 2. 管理者除外スクリプト -->
+    <script>
+        if (localStorage.getItem('pasotore_admin') === 'true') {
+            window['ga-disable-G-KWS4RPPBVV'] = true;
+            console.log("【ぱそトレ！管理者モード】GA4計測はオフです。");
+        }
+    </script>
+
+    <!-- 3. Googleアナリティクス（GA4） -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWS4RPPBVV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-KWS4RPPBVV');
+    </script>
+
+    <!-- 4. CSS資産の同期（正典・非要約） -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/portal-shared.css">
+    <link rel="stylesheet" href="css/sidebar.css?v=20261217">
+    <style>
+        /* v19.9.143 タイトル余白の最適化 */
+        body.portal-page article.static-page h1.page-title {
+            margin-top: 40px !important;
+            margin-right: 0px !important;
+            margin-bottom: 15px !important;
+            margin-left: 0px !important;
+        }
+
+    </style>
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "Article", "headline": "MOS Excel 365（一般）｜出題範囲と理解しにくい操作", "description": "MOS Excel 365一般（アソシエイト）の出題範囲は5つです。各分野で理解しにくい操作、データのインポート、ウィンドウ枠の固定、テーブルの見分け方、スパークライン、グラフの範囲選択を現役パソコン講師が解説します。関数は別の記事に分けています。", "datePublished": "2027-01-02", "author": {"@type": "Person", "name": "パソコン講師"}, "publisher": {"@type": "Organization", "name": "ぱそトレ！"}, "mainEntityOfPage": "https://miitype.com/guide-mos-excel-scope.html", "image": "https://miitype.com/img/og-image.jpg"}
+    </script>
+</head>
+
+<body class="portal-page sidebar-page">
+<div id="app">
+        <header>
+            <div class="header-inner">
+                <!-- 左：ロゴ（バッジ込み） -->
+                <a href="./" class="header-logo-link">
+                    <img src="img/logo.png" alt="ぱそトレ！" class="header-logo-img">
+                </a>
+
+                <!-- 右：ナビ -->
+                <nav class="header-nav">
+                    <div class="nav-grid">
+                        <!-- 上段3つ -->
+                        <a href="./" class="nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                        <a href="hub-typing.html" class="nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                        <a href="hub-pcskills.html" class="nav-item active"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                        <!-- 下段3つ -->
+                        <a href="hub-ai.html" class="nav-item"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                        <a href="hub-career.html" class="nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                        <a href="hub-column.html" class="nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                    </div>
+
+                    <!-- スマホ用メニューボタン：ハンバーガー ＋ メニューラベル -->
+                    <button class="mobile-menu-trigger" id="mobile-menu-btn">
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="menu-label">メニュー</span>
+                    </button>
+                </nav>
+            </div>
+
+            <!-- スマホ全画面メニュー本体：初期状態はCSSで非表示 -->
+            <div class="mobile-nav-overlay" id="mobile-menu-overlay">
+                <button class="menu-close-btn" id="menu-close-btn">×</button>
+                <div class="mobile-nav-grid">
+                    <a href="./" class="mobile-nav-item"><img alt="" src="img/icon-home.png" class="nav-icon"><span>ホーム</span></a>
+                    <a href="hub-typing.html" class="mobile-nav-item"><img alt="" src="img/icon-typing.png" class="nav-icon"><span>タイピング</span></a>
+                    <a href="hub-pcskills.html" class="mobile-nav-item active"><img alt="" src="img/icon-windows.png" class="nav-icon"><span>PCスキル</span></a>
+                    <a href="hub-ai.html" class="mobile-nav-item"><img alt="" src="img/icon-ai.png" class="nav-icon"><span>生成AI</span></a>
+                    <a href="hub-career.html" class="mobile-nav-item"><img alt="" src="img/icon-career.png" class="nav-icon"><span>就職・転職</span></a>
+                    <a href="hub-column.html" class="mobile-nav-item"><img alt="" src="img/icon-genba.png" class="nav-icon"><span>現場コラム</span></a>
+                </div>
+            </div>
+        </header>
+
+        <main class="portal-main">
+        <div class="sidebar-layout">
+            <article class="static-page"><nav class="breadcrumb" id="dynamic-breadcrumb"></nav>
+
+                <h1 class="page-title">MOS Excel 365（一般）｜出題範囲と理解しにくい操作</h1>
+                <p class="page-subtitle">範囲の選び方と、置く場所</p>
+
+                <div class="content-body">
+                    <div class="article-body">
+                    <p>MOS Excel 365一般レベル（アソシエイト）の出題範囲は、大きく5つに分かれています。</p>
+                    <p>最初に、その5つを全部書いておきます。あとは分野ごとに、手が止まりやすい操作を1つずつ見ます。勉強の進め方も、後半に書いてあります。</p>
+                    <br>
+                    <p>関数については、別の記事に分けました。</p>
+                    <br>
+                    <p><strong><span class="marker-yellow">出題関数20個は、関数だけの記事に書いてあります。</span></strong></p>
+                    <br>
+                    <p>関数は分野をまたいで出てくるので、一覧にしたほうが見やすいからです。関数の名前と役割を確かめたい方は、<a href="guide-mos-excel.html">MOS Excel 365（一般）｜出題関数20個の一覧</a>を先に開いてください。</p>
+                    <p>こちらの記事で扱うのは、関数以外の操作です。</p>
+                    <br>
+                    <p><strong>範囲の選び方と、置く場所です。</strong></p>
+                    <br>
+                    <p>どこを選ぶか。どこに置くか。操作の名前を覚える前に、この2つを決めると、手順がぶれにくくなります。</p>
+
+                    <div class="info-note-box">
+                        <p class="note-title">目次</p>
+                        <ul>
+                            <li><a href="#scope">出題範囲は5つ</a></li>
+                            <li><a href="#workbook">ワークシートやブックの管理</a></li>
+                            <li style="margin-left: 1.5em; line-height: 2;"><a href="#import">データのインポート</a>　<a href="#freeze">ウィンドウ枠の固定</a></li>
+                            <li><a href="#cells">セルやセル範囲のデータの管理</a></li>
+                            <li style="margin-left: 1.5em; line-height: 2;"><a href="#named">名前付き範囲と貼り付け</a>　<a href="#sparkline">スパークライン</a></li>
+                            <li><a href="#table">テーブルとテーブルのデータの管理</a></li>
+                            <li><a href="#formula">数式や関数を使用した演算の実行</a></li>
+                            <li><a href="#chart">グラフの管理</a></li>
+                            <li><a href="#study">勉強の進め方とテキスト</a></li>
+                            <li><a href="#classroom">教室で見てきたこと</a></li>
+                            <li><a href="#faq">よくある質問</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="info-note-box">
+                        <p class="note-title">呼称の注意</p>
+                        <p>公式の科目ページでは「Excel 365（一般）」、出題範囲では「一般レベル（アソシエイト）」と書かれています。同じレベルの呼び方です。</p>
+                        <p>FOMテキストの表紙には、どちらも書かれていません。詳しくは<a href="column-mos365.html#naming">「MOS 365とは？」の呼称の節</a>に書いてあります。</p>
+                    </div>
+
+                    <h2 style="margin-top: 3.5em;" id="scope">出題範囲は5つ</h2>
+                    <p>公式の出題範囲は、次の5つです。中身も合わせて見てください。</p>
+                    <ul>
+                        <li style="margin-bottom: 1.2em; line-height: 1.9;"><strong>ワークシートやブックの管理</strong><br>データのインポート、検索、名前付きの場所への移動、ハイパーリンク、ページ設定、行の高さと列の幅、ヘッダーとフッター、クイックアクセスツールバー、表示の切り替え、行や列の固定、ドキュメントのプロパティ、数式の表示、印刷範囲、別の形式での保存、印刷の設定、ブックの検査、コメントとメモ。</li>
+                        <li style="margin-bottom: 1.2em; line-height: 1.9;"><strong>セルやセル範囲のデータの管理</strong><br>形式を選択して貼り付け、オートフィル、行や列・セルの挿入と削除、セルの結合、配置、インデント、書式のコピー、折り返し、数値の書式、セルのスタイル、書式のクリア、シートのグループ化、名前付き範囲、スパークライン、条件付き書式。</li>
+                        <li style="margin-bottom: 1.2em; line-height: 1.9;"><strong>テーブルとテーブルのデータの管理</strong><br>テーブルの作成、スタイルの変更、セル範囲への変換、行や列の追加と削除、テーブルスタイルのオプション、集計行、フィルター、複数の列での並べ替え。</li>
+                        <li style="margin-bottom: 1.2em; line-height: 1.9;"><strong>数式や関数を使用した演算の実行</strong><br>相対参照・絶対参照・複合参照、構造化参照、計算と条件分岐の関数、文字列の関数。</li>
+                        <li style="line-height: 1.9;"><strong>グラフの管理</strong><br>グラフとグラフシートの作成、データ範囲の追加、行と列の切り替え、グラフの要素の追加と変更、レイアウトとスタイル、代替テキスト。</li>
+                    </ul>
+                    <br>
+                    <p>上の5つは、MOS公式の出題範囲をもとに書いています。</p>
+                    <p>公式には、出題範囲はこれらを含みますが、限定されるものではありません、と書かれています。</p>
+                    <p>範囲表に名前がない操作が、絶対に出ないという意味ではありません。</p>
+                    <p>並びは、仕事で表を作る順番と同じです。ブックを整えて、データを入れて、テーブルでまとめて、計算して、グラフで見せる。</p>
+                    <br>
+                    <p><strong>入れる、まとめる、計算する、見せる。</strong></p>
+                    <br>
+                    <p>今やっている作業がどの分野の話なのかが分かれば、範囲表を丸暗記する必要はありません。</p>
+                    <p>範囲の細かい確認は、<a href="https://mos.odyssey-com.co.jp/outline/excel365.pdf" target="_blank" rel="noopener">MOS公式の出題範囲</a>でできます。受験の前に、公式の最新版を一度開いておくと安心です。</p>
+
+                    <p style="text-align: center; margin: 3.5em 0 2em;"><img src="img/Common/accent-magnifier.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 style="margin-top: 3.5em;" id="workbook">ワークシートやブックの管理</h2>
+                    <p>この分野は、表の中身より先に、ブック全体を整える操作が並びます。ページ設定や印刷範囲も出題範囲に入っていますが、ここでは手が止まりやすい2つに絞ります。</p>
+                    <p>データのインポートと、ウィンドウ枠の固定です。どちらも、置く場所を決める操作です。</p>
+                    <br>
+                    <h3 id="import">データのインポート</h3>
+                    <p>テキストファイルのデータを、Excelの表として読み込む操作です。分かれ目は、ファイルの1行目に項目名があるかどうかです。</p>
+                    <br>
+                    <p><strong>項目名があるときは、そのまま読み込み先を選びます。</strong></p>
+                    <br>
+                    <p>見出し行が項目名として認識されていれば、直すところはありません。</p>
+                    <div class="article-image" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-import-header.jpg" alt="項目名のあるテキストデータをインポートする画面。見出し行が項目名として認識されている">
+                        <p class="small-text">▲ 1行目が項目名として認識されています</p>
+                    </div>
+                    <p>このとき「データの変換」は押しません。右下の「読み込み先…」を押します。</p>
+                    <div class="article-image article-image--w80" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-import-load-to.jpg" alt="インポート画面で「読み込み先」を選ぶメニュー">
+                        <p class="small-text">▲ 「読み込み先…」を選びます</p>
+                    </div>
+                    <p>あとは、既存のワークシートのどこに置くかを決めるだけです。画面では、置き場所に$B$2を選んでいます。</p>
+                    <div class="article-image article-image--w80" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-import-destination.jpg" alt="データのインポート画面で、既存のワークシートと置き場所のセルを選んでいる">
+                        <p class="small-text">▲ 置く場所を選んで読み込みます</p>
+                    </div>
+                    <br>
+                    <p><strong>項目名がないときは、Power Queryへ進みます。</strong></p>
+                    <br>
+                    <p>1行目がデータそのものだと、列名はColumn1、Column2と自動で付きます。このまま読み込むと、項目名のない表になります。</p>
+                    <div class="article-image" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-import-no-header.jpg" alt="項目名のないテキストデータをインポートする画面。列名がColumn1からColumn6になっている">
+                        <p class="small-text">▲ 列名がColumn1〜Column6になっています</p>
+                    </div>
+                    <p>ここで「データの変換」を押して、Power Queryエディターを開きます。</p>
+                    <div class="article-image" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-powerquery.jpg" alt="Power Queryエディターで、列名がColumn1からColumn6のまま開いている画面">
+                        <p class="small-text">▲ Power Queryエディターが開きます</p>
+                    </div>
+                    <p>開いたら、<span class="marker-yellow">「1行目をヘッダーとして使用」を押します。</span>押さないと、列名がColumn1、Column2のままになります。</p>
+                    <p>1行目のデータが見出しに変わり、表の形が整います。</p>
+                    <div class="article-image" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-powerquery-header.jpg" alt="Power Queryで「1行目をヘッダーとして使用」を押したあとの画面">
+                        <p class="small-text">▲ 1行目が見出しになりました</p>
+                    </div>
+                    <p>直し終わったら、「閉じて次に読み込む」を選びます。ただ閉じて読み込むのではなく、置き場所を選べるほうです。</p>
+                    <div class="article-image article-image--w80" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-close-load-to.jpg" alt="Power Queryの「閉じて次に読み込む」メニュー">
+                        <p class="small-text">▲ 「閉じて次に読み込む」を選びます</p>
+                    </div>
+                    <p>最後に、既存のワークシートと置き場所のセルを選んで読み込みます。</p>
+                    <div class="article-image article-image--w80" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-import-destination2.jpg" alt="データのインポート画面で、既存のワークシートと置き場所のセルを選んでいる">
+                        <p class="small-text">▲ 置く場所を選んで読み込みます</p>
+                    </div>
+                    <br>
+                    <p>項目名があるかないかで、進み方が変わります。</p>
+                    <br>
+                    <p><strong>あるときは読み込み先へ。ないときはPower Queryへ。</strong></p>
+                    <br>
+                    <p>この分かれ目だけ覚えておくと、画面で迷いにくくなります。</p>
+                    <br>
+                    <h3 id="freeze">ウィンドウ枠の固定</h3>
+                    <p>大きな表をスクロールすると、項目名や会員番号のような、見続けたい部分が画面から消えます。ウィンドウ枠の固定は、それを残したままスクロールできるようにする操作です。</p>
+                    <p>例えば会員一覧で、B列の会員番号と、3行目の項目名を残したいとします。</p>
+                    <br>
+                    <p><strong>先に、C4を選択しておきます。</strong></p>
+                    <br>
+                    <div class="article-image article-image--w80" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-freeze-cursor.jpg" alt="会員一覧でC4のセルを選択している画面">
+                        <p class="small-text">▲ 残したい列の右、残したい行の下にあるC4を選びます</p>
+                    </div>
+                    <p>C4は、残したいB列の右で、残したい3行目の下にあるセルです。固定したいものの右下を選ぶ。ここだけ覚えれば大丈夫です。</p>
+                    <p>そのあと、表示タブの「ウィンドウ枠の固定」を押します。</p>
+                    <div class="article-image article-image--w80" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-freeze-menu.jpg" alt="表示タブの「ウィンドウ枠の固定」メニュー">
+                        <p class="small-text">▲ 「ウィンドウ枠の固定」を選びます</p>
+                    </div>
+                    <p>行だけ、列だけを残すときは、「先頭行の固定」「先頭列の固定」もあります。行と列を同時に残すときは、カーソルの置き場所で決まります。</p>
+                    <p>固定できると、下へスクロールしても項目名が残り、右へスクロールしても会員番号が残ります。</p>
+                    <div class="article-image" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-freeze-result.jpg" alt="ウィンドウ枠を固定したあと、会員番号と項目名を残したままスクロールしている画面">
+                        <p class="small-text">▲ 会員番号と項目名を残したまま見続けられます</p>
+                    </div>
+
+                    <p style="text-align: center; margin: 3.5em 0 2em;"><img src="img/Common/accent-mouse.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 style="margin-top: 3.5em;" id="cells">セルやセル範囲のデータの管理</h2>
+                    <p>この分野は、セルそのものの扱いです。書式や配置は日頃の表作りで触りますが、独学だと飛ばしやすい操作が混ざっています。</p>
+                    <br>
+                    <h3 id="named">名前付き範囲と、形式を選択して貼り付け</h3>
+                    <p>名前付き範囲は、セル範囲に名前を付けておく仕組みです。名前を付けておくと、その場所へすぐ移動できますし、数式の中でも名前で呼べます。</p>
+                    <p>範囲を選んで、名前ボックスに名前を入れる。それだけの操作ですが、知らないと手が止まります。</p>
+                    <br>
+                    <p>形式を選択して貼り付けも、同じです。</p>
+                    <br>
+                    <p>数式の結果だけを値として貼る。行と列を入れ替えて貼る。普通の貼り付けではできないことを、ここで選びます。</p>
+                    <p>コピーしたあとに貼り付けの種類を選ぶ場面では、この操作を使います。</p>
+                    <br>
+                    <h3 id="sparkline">スパークライン</h3>
+                    <p>スパークラインは、セル1つの中に小さなグラフを入れる機能です。支店ごとの売上の動きを、表の右端で一目で見るような使い方をします。</p>
+                    <p>作るときの注意点は、範囲の選び方です。</p>
+                    <br>
+                    <p><strong>まず、表示したいところを選択しておきます。</strong></p>
+                    <br>
+                    <div class="article-image" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-sparkline-location.jpg" alt="スパークラインの作成画面で、場所の範囲に売上推移の列が入っている">
+                        <p class="small-text">▲ 場所の範囲が先に入っています</p>
+                    </div>
+                    <p>表示したい列を先に選んでおくと、まとめて一気に作れます。</p>
+                    <p>あとは、データ範囲を選ぶだけです。</p>
+                    <p>データ範囲は、数字だけを選びます。</p>
+                    <div class="article-image" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-sparkline-data.jpg" alt="スパークラインのデータ範囲に、数字の部分だけが選ばれている画面">
+                        <p class="small-text">▲ データ範囲は数字だけです</p>
+                    </div>
+                    <p>通常のグラフでは、項目名も一緒に選ぶことが多いです。</p>
+                    <p>スパークラインはセルにグラフだけを入れるものなので、月や支店名のような項目名は入れません。</p>
+                    <p>合計を入れないのは、月ごとの動きを見たいときです。</p>
+                    <p>合計まで入れると、動きの比較がおかしくなります。</p>
+                    <div class="article-image" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-sparkline-complete.jpg" alt="支店別売上推移表の右端に、各支店のスパークラインが入った完成画面">
+                        <p class="small-text">▲ 各支店の動きが一目で見えます</p>
+                    </div>
+                    <p>種類は3つあります。</p>
+                    <p>折れ線と縦棒は見た目どおりで、「勝敗」はプラスの値とマイナスの値だけを上下の印で分けるものです。</p>
+                    <p>消すときは、セルを選んでDeleteキーを押しても消えません。</p>
+                    <p>スパークラインのタブにある「クリア」ボタンで消します。</p>
+                    <p>もう1つ、軸の話があります。</p>
+                    <p>各行のスパークラインは、それぞれの範囲で軸が自動調整されます。</p>
+                    <p>支店同士を比べたいときは、軸の最小値と最大値を、すべてのスパークラインで同じ値にそろえてください。</p>
+
+                    <p style="text-align: center; margin: 3.5em 0 2em;"><img src="img/Common/accent-checklist.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 style="margin-top: 3.5em;" id="table">テーブルとテーブルのデータの管理</h2>
+                    <p>MOSでは、表がすでにテーブル化していることが多いです。作業を始める前に、今触ろうとしているものがテーブルなのか、ただの表なのかを判断できたほうがいいです。</p>
+                    <p>見た目では判断できません。縞模様やフィルターボタンは、テーブルスタイルのオプションで消せるからです。</p>
+                    <br>
+                    <p><strong>中をクリックして、「テーブルデザイン」タブが出るかで確かめます。</strong></p>
+                    <br>
+                    <div class="article-image article-image--w80" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-table-tab.jpg" alt="テーブルの中を選択すると「テーブルデザイン」タブが出ている画面">
+                        <p class="small-text">▲ テーブルの中を選ぶとタブが出ます</p>
+                    </div>
+                    <p>テーブルの外のセルを選ぶと、このタブは出てきません。</p>
+                    <div class="article-image" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-table-outside.jpg" alt="テーブルの外のセルを選択していて、「テーブルデザイン」タブが出ていない画面">
+                        <p class="small-text">▲ 外を選ぶとタブは出ません</p>
+                    </div>
+                    <p>テーブルは、罫線を引いた表とは違います。</p>
+                    <p>データの範囲をExcelが覚えている機能です。</p>
+                    <p>だから、行を足せば範囲も広がりますし、集計行やフィルターも範囲に合わせて働きます。</p>
+                    <p>集計行は、フィルターで隠れた行を除いて計算します。見えている行だけの合計になるので、フィルターと組み合わせたときに意味が出ます。</p>
+                    <p>重複の削除は、列の選び方で結果が変わります。</p>
+                    <p>すべての列にチェックが入ったままだと、番号が違うだけで重複にならないことがあります。</p>
+                    <p>何をもって同じとみなすか、先に決めてから列を選んでください。</p>
+
+                    <h2 style="margin-top: 3.5em;" id="formula">数式や関数を使用した演算の実行</h2>
+                    <p>この分野には、参照の話と、関数の話が入っています。</p>
+                    <p>相対参照、絶対参照、複合参照は、数式をコピーしたときに、参照がどう動くかの決まりです。ドルマークを付ける場所で、行を止めるか、列を止めるかが変わります。</p>
+                    <p>構造化参照は、テーブルの列を名前で呼ぶ書き方です。</p>
+                    <p>テーブル化した表の中で数式を作ると、セル番地ではなく列名が入った形で出てくることがあります。</p>
+                    <p>例えば、同じ行の単価と入数を掛ける数式では、列名がそのまま数式の中に並びます。</p>
+                    <p>行が増えても列名で呼ぶので、範囲を直す手間がありません。</p>
+                    <p>知らないと「変な数式が出てきた」と止まりますが、列の名前で呼んでいるだけだと分かれば、そのまま使えます。</p>
+                    <div class="article-image" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-structured-reference.jpg" alt="テーブルの金額列に、単価と個数の列名を使った構造化参照の数式が入っている画面">
+                        <p class="small-text">▲ セル番地ではなく、列名で呼んでいます</p>
+                    </div>
+                    <div class="article-image" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-structured-reference-result.jpg" alt="構造化参照の数式で、金額列全体に計算結果が入った画面">
+                        <p class="small-text">▲ 金額列全体に結果が入ります</p>
+                    </div>
+                    <p>テーブルでは、項目ごとに計算が行われます。1つのセルに数式を入れると、オートフィルで下へ引っ張らなくても、列全体に自動で計算が入ります。</p>
+                    <br>
+                    <p>関数のほうは、冒頭でお伝えしたとおり、別の記事に分けています。</p>
+                    <br>
+                    <p><strong><span class="marker-yellow">出題関数20個の一覧は、関数だけの記事を見てください。</span></strong></p>
+                    <br>
+                    <p><a href="guide-mos-excel.html">MOS Excel 365（一般）｜出題関数20個の一覧</a>では、計算する、カウントする、条件で分ける、文字列を扱う、という役割ごとに書いてあります。</p>
+
+                    <p style="text-align: center; margin: 3.5em 0 2em;"><img src="img/Common/accent-coffee.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 style="margin-top: 3.5em;" id="chart">グラフの管理</h2>
+                    <p>グラフで迷うのは、ボタンの場所より、どのデータを選ぶかです。</p>
+                    <p>指示に合うデータの選択には、慣れが要ります。</p>
+                    <p>グラフの種類と、比べたい内容で、選ぶ範囲が変わります。</p>
+                    <p>月ごとの売上を棒グラフで比べたいときに合計まで入れると、合計も棒になってしまいます。</p>
+                    <p>反対に、円グラフで全体に占める割合を見たいときは、合計の列を使うこともあります。</p>
+                    <p>円グラフは、1つの項目に1つの数値が対応します。内訳を見せるグラフなので、選ぶのは1系列分だけです。</p>
+                    <br>
+                    <h3>足りないデータを、あとから追加する</h3>
+                    <p>グラフを作ったあとで、足りないデータに気づくことがあります。例えば、支店別売上推移のグラフに、福岡が入っていなかったとします。</p>
+                    <div class="article-image" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-chart-missing.jpg" alt="支店別売上推移のグラフに福岡が入っていない画面">
+                        <p class="small-text">▲ 福岡のデータが入っていないグラフ</p>
+                    </div>
+                    <p>このときは、足りない福岡の行を選択してコピーします。支店名から9月までで、合計は入れません。</p>
+                    <p>そのあと、グラフを選択し直して、貼り付けます。</p>
+                    <div class="article-image" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-chart-added.jpg" alt="福岡の行をコピーしてグラフに貼り付け、福岡の棒が追加された画面">
+                        <p class="small-text">▲ 貼り付けで福岡が追加されました</p>
+                    </div>
+                    <br>
+                    <p><strong>コピーして、グラフに貼り付ける。</strong></p>
+                    <br>
+                    <p>それだけで、足りない分が入ります。範囲を選び直すより、初心者には確実なやり方です。</p>
+                    <p>どうしてもうまくいかない場合は、「データソースの選択」から細かく修正もできます。グラフデータの範囲、凡例項目、軸ラベルを、1つずつ確認できる画面です。</p>
+                    <div class="article-image article-image--w80" style="margin: 4em 0;">
+                        <img src="img/Excel/guide-mos-excel-scope-chart-source.jpg" alt="データソースの選択画面で、グラフデータの範囲と凡例項目、軸ラベルを確認している">
+                        <p class="small-text">▲ 範囲と系列を細かく確認できます</p>
+                    </div>
+                    <p>横軸と凡例が逆になってしまったときは、行と列の切り替えを使います。</p>
+                    <p>Excelは行数と列数の大きいほうを横軸に置くので、思った向きと逆になることがあります。</p>
+                    <p>そのときの直し方です。</p>
+
+                    <h2 style="margin-top: 3.5em;" id="study">勉強の進め方とテキスト</h2>
+                    <p>5分野を全部見ると、量に圧倒されるかもしれません。ただ、操作の多くは、日頃の表作りで触ってきたものと重なります。</p>
+                    <p>進め方は、範囲表を横に置いて、分野ごとに1つずつ触っていく形がよいと思います。</p>
+                    <p>インポート、固定、テーブル、グラフ。</p>
+                    <p>画面で実際に動かすと、名前だけ見ていた操作が、手順として残ります。</p>
+                    <br>
+                    <p>関数の記事は別にあります。</p>
+                    <br>
+                    <p><a href="guide-mos-excel.html">MOS Excel 365（一般）｜出題関数20個の一覧</a>と合わせて、5分野を通して見てください。</p>
+                    <p>テキストは、出題範囲に沿った解説と模擬試験プログラムが付いたものが進めやすいと思います。定番は、FOM出版の「よくわかるマスター」シリーズです。</p>
+                    <br>
+                    <p>ここで1つ注意です。</p>
+                    <br>
+                    <p><strong>FOMの表紙には「一般」とも「アソシエイト」とも書かれていません。</strong></p>
+                    <br>
+                    <p>「MOS Excel 365対策テキスト＆問題集」が一般レベル用です。</p>
+                    <p>上級用は、表紙に「Expert」と入った「MOS Excel 365 Expert 対策テキスト＆問題集」です。</p>
+                    <p>買う前に、表紙にExpertが入っていないか確かめてください。</p>
+                    <a href="https://yahoo.jp/sot6b-M" target="_blank" rel="sponsored noopener" style="display: flex; gap: 16px; align-items: center; border: 1px solid #ddd; border-radius: 10px; padding: 14px; margin: 0 0 12px; text-decoration: none; color: inherit; background: #fff;">
+                            <img src="img/Career/guide-mos-associate-text-excel.jpg" alt="よくわかるマスター MOS Excel 365対策テキスト＆問題集の表紙" style="width: 80px; height: auto; flex-shrink: 0;">
+                            <span>
+                                <span style="display: block; font-weight: 800; line-height: 1.5;">よくわかるマスター<br>MOS Excel 365対策テキスト＆問題集</span>
+                                <span style="display: block; margin-top: 6px; font-size: 0.9em; color: #555;">FOM出版　2,310円（税込）</span>
+                                <span style="display: inline-block; margin-top: 8px; padding: 6px 14px; border-radius: 20px; background: #ff0033; color: #fff; font-size: 0.85em; font-weight: 700;">Yahoo!ショッピングで見る</span>
+                            </span>
+                        </a>
+                    <p style="font-size: 0.85em; color: #666;">価格は確認時点のものです。※PR</p>
+                    <p>WordとExcel、どちらから取るか迷ったら、私はWordからをおすすめしています。</p>
+                    <p>文書作成はどの仕事でも出てきて、履歴書作りと文章入力にもつながるからです。</p>
+                    <p>Word側の範囲は、<a href="guide-mos-word.html">MOS Word 365（一般）｜出題範囲と理解しにくい操作</a>に書いてあります。</p>
+
+                    <p style="text-align: center; margin: 3.5em 0 2em;"><img src="img/Common/accent-plant.png" alt="" width="110" height="110" loading="lazy"></p>
+
+                    <h2 style="margin-top: 3.5em;" id="classroom">教室で見てきたこと</h2>
+                    <p>この分野の操作で手が止まる方は、操作の名前を知らないから止まるのではありません。</p>
+                    <p>どこを選べばいいかが決まらないまま、ボタンを探し始めてしまうのです。</p>
+                    <br>
+                    <p>インポートでは、最初に項目名があるかどうかを見ます。</p>
+                    <p>ウィンドウ枠の固定では、残したいものの右下のセルを選びます。</p>
+                    <p>スパークラインでは、表示したい場所を先に選んでおきます。</p>
+                    <p>グラフでは、種類と比べたい内容に合わせて、選ぶ範囲を決めます。</p>
+                    <br>
+                    <p><strong><span class="marker-yellow">選ぶ場所と置く場所が決まれば、手順はあとから付いてきます。</span></strong></p>
+                    <br>
+                    <p>表がテーブルかどうかを確かめるのも、同じです。</p>
+                    <p>見た目で決めず、中をクリックしてタブが出るかを見る。</p>
+                    <p>確かめる場所を知っていると、作業の入り口で迷いません。</p>
+                    <p>計算は任せる、確認は自分でする。関数の記事で書いたこの見方は、操作の分野でも同じです。</p>
+
+                    <h2 style="margin-top: 3.5em;" id="faq">よくある質問</h2>
+                    <div class="faq-box">
+                        <div class="faq-list-item">
+                            <div class="faq-q">関数は、どこで勉強すればいいですか</div>
+                            <div class="faq-a"><p>関数だけの記事「MOS Excel 365（一般）｜出題関数20個の一覧」を見てください。関数は分野をまたいで出てくるので、一覧に分けてあります。</p></div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">表がテーブルかどうか、どうやって見分けますか</div>
+                            <div class="faq-a"><p>表の中をクリックして、「テーブルデザイン」タブが出るかどうかで確かめます。縞模様やフィルターボタンは消せるので、見た目では判断できません。</p></div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">スパークラインがDeleteキーで消えません</div>
+                            <div class="faq-a"><p>スパークラインはDeleteキーでは消えません。選んだ状態で、タブにある「クリア」ボタンを押してください。</p></div>
+                        </div>
+                        <div class="faq-list-item">
+                            <div class="faq-q">グラフに合計まで入ってしまいます</div>
+                            <div class="faq-a"><p>月ごと、支店ごとの数字を比べるグラフなら、合計は範囲から外します。円グラフのように割合を見る場合は合計を使うこともあるので、指示文で決めてください。</p></div>
+                        </div>
+                    </div>
+
+                    <div class="summary-box">
+                        <h2 class="section-title--summary">まとめ｜範囲の選び方と、置く場所</h2>
+                        <p>MOS Excel 365一般レベル（アソシエイト）の出題範囲は5つです。</p>
+                        <ul>
+                            <li>関数は、関数だけの記事で見る</li>
+                            <li>インポートは項目名の有無で進み方が変わる</li>
+                            <li>固定は、残したいものの右下を選ぶ</li>
+                            <li>テーブルは、タブが出るかで見分ける</li>
+                            <li>グラフは種類と比べたい内容で範囲を決める</li>
+                        </ul>
+                        <p>操作の名前より先に、範囲の選び方と置く場所を決めてください。</p>
+                    </div>
+
+                    <h2>この記事について</h2>
+                    <p>現役のパソコン講師が、MOS Excel 365一般レベル（アソシエイト）の出題範囲5つと、各分野で理解しにくい操作を書いた記事です。</p>
+                    <p>出題範囲の5分野は、<a href="https://mos.odyssey-com.co.jp/outline/excel365.pdf" target="_blank" rel="noopener">MOS公式の出題範囲（Excel 365）</a>で確認しました。公式には、範囲はこれらを含みますが限定されるものではない、と書かれています。</p>
+                    <p>関数については、MOS Excel 365（一般）｜出題関数20個の一覧に分けています。</p>
+                    <p>範囲は変わることがあるため、受験の前に公式の最新版を確かめてください。</p>
+                    </div>
+                    <div class="article-footer-nav">
+                        <p class="article-footer-nav__text">関数は、こちらに書いてあります</p>
+                        <div class="summary-nav">
+                            <a href="guide-mos-excel.html" class="btn-main">出題関数20個の一覧へ</a>
+                            <a href="hub-pcskills.html" class="summary-btn">PCスキルガイドへ</a>
+                            <a href="./" class="summary-btn">ホームへ戻る</a>
+                        </div>
+                    </div>
+
+
+                </div> <!-- content-body 終了 -->
+            </article> <!-- article 終了 -->
+                    <aside class="sidebar" data-category="pcskills">
+                <section class="sidebar-box sidebar-profile">
+                    <div class="sidebar-profile__head">
+                        <img class="sidebar-profile__icon" src="img/sidebar-icon.jpg" alt="">
+                        <p class="sidebar-profile__name">ぱそトレ！みい先生</p>
+                    </div>
+                    <p class="sidebar-profile__text">現役パソコン講師。初心者から転職を目指す方まで、タッチタイピング・AI研修・パソコン指導をしています。タイピング個別指導は400名以上。</p>
+                    <nav class="sidebar-profile__sns">
+                        <a href="https://x.com/pasotore_mii" target="_blank" rel="noopener">X</a>
+                        <a href="https://www.instagram.com/miiash1995go/" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.youtube.com/@pasotore_mii" target="_blank" rel="noopener">YouTube</a>
+                        <a href="https://note.com/pasotore" target="_blank" rel="noopener">note</a>
+                    </nav>
+                </section>
+
+                <section class="sidebar-box sidebar-search">
+                    <h2 class="sidebar-box__title">記事を探す</h2>
+                    <input class="sidebar-search__input" id="sidebar-search-input" type="search" placeholder="キーワードで探す" aria-label="記事をキーワードで探す">
+                    <ul class="sidebar-search__results" id="sidebar-search-results"></ul>
+                </section>
+
+                <section class="sidebar-box sidebar-popular">
+                    <h2 class="sidebar-box__title">人気記事</h2>
+                    <a class="sidebar-card" href="column-interview.html">
+                        <span class="sidebar-card__cat">就職・転職</span>
+                        <span class="sidebar-card__title">面接で行われるタイピングテストとは？｜評価基準と本番対策</span>
+                    </a>
+                    <a class="sidebar-card" href="column-vivant-typing.html">
+                        <span class="sidebar-card__cat">現場コラム</span>
+                        <span class="sidebar-card__title">VIVANTのブルーウォーカーは、なぜあんなに速く打てるように見えるのか｜「速く見える打ち方」と本当に速い打ち方</span>
+                    </a>
+                    <a class="sidebar-card" href="column-typing-speed.html">
+                        <span class="sidebar-card__cat">タイピング</span>
+                        <span class="sidebar-card__title">タイピング5分で何文字？｜目安は日本語入力300〜500文字</span>
+                    </a>
+                </section>
+
+                <section class="sidebar-box sidebar-category">
+                    <h2 class="sidebar-box__title">PCスキルの記事</h2>
+                    <div id="sidebar-category-list"></div>
+                    <a class="sidebar-category__more" href="hub-pcskills.html">一覧を見る</a>
+                </section>
+            </aside>
+        </div>
+        </main>
+
+        <footer>
+            <div class="footer-links">
+                <a href="privacy.html">プライバシーポリシー</a>
+                <a href="contact.html">お問い合わせ</a>
+                <a href="about.html">運営者情報</a>
+            </div>
+            <p>&copy; 2026 ぱそトレ！ Produced by miitype - All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <!-- ページトップへ戻るボタン (v19.9.203 統一規格) -->
+    <a href="#" id="back-to-top" class="back-to-top">↑</a>
+    <script src="js/main.js"></script>
+    <script src="js/sidebar.js?v=20261217"></script>
+</body>
+</html>
+
